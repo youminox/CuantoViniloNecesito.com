@@ -1,0 +1,181 @@
+{
+  "id": 121,
+  "slug": "como-hacer-prueba-corte-test-cut-vinilo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plotters-de-corte",
+  "title": "Cómo Hacer una Prueba de Corte (Test Cut) y No Arruinar un Rollo Entero",
+  "metaDescription": "Guía para crear un pequeño cuadrado con triángulo interior en una esquina del vinilo y clavar la profundidad antes de lanzar un trabajo grande.",
+  "primaryKeyword": "como hacer test cut prueba corte vinilo",
+  "secondaryKeywords": [
+    "guia como hacer test cut prueba corte vinilo",
+    "como calcular como hacer test cut prueba corte vinilo",
+    "Silhouette Cameo 5",
+    "Cricut Explore 3"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver como hacer test cut prueba corte vinilo con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Silhouette Cameo 5",
+    "Cricut Explore 3"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Calibración de presión, velocidad y profundidad de cuchilla (Test Cut)",
+    "rollWidthsCm": "Aplicable a cualquier ancho (30,5 cm, 38 cm, 50 cm) y formato de hoja",
+    "tempOrDurability": "Consume menos de 1,5 x 1,5 cm de esquina y evita perder metros completos",
+    "compatibleSurfaces": "Vinilo textil HTV, vinilo adhesivo permanente, glitter, flock y stickers",
+    "keyAlert": "Nunca lances un diseño grande usando solo el ajuste preestablecido del software sin probar antes: el desgaste de tu cuchilla y el grosor real del rollo varían entre lotes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para hacer una prueba de corte (Test Cut) eficaz, dibuja un cuadrado de 1 x 1 cm con un triángulo dentro en la esquina superior izquierda del vinilo y córtalo con tu ajuste inicial. Al pelarlo, el cuadrado exterior debe salir limpio sin arrastrar el triángulo interior y el papel o plástico soporte trasero debe quedar intacto, apenas marcado.",
+  "verdictBullets": [
+    "Un cuadrado con un triángulo interior evalúa dos cosas en 10 segundos: líneas rectas (cuadrado) y ángulos agudos en esquina (triángulo).",
+    "Silhouette Studio incluye un botón nativo de 'Prueba' en la pestaña Enviar; en Cricut Design Space basta con guardar un pequeño cuadrado + estrella en tus proyectos.",
+    "Si el triángulo se levanta al quitar el cuadrado, falta presión o la cuchilla está sucia/desafilada; si atraviesas el soporte trasero, sobra fuerza o profundidad.",
+    "Hacer un Test Cut de 1,5 cm cada vez que cambies de rollo o marca ahorra metros enteros de vinilo y evita estropear tapetes."
+  ],
+  "products": [
+    {
+      "name": "Silhouette Cameo 5 (Con Test Cut Integrado)",
+      "badge": "Prueba Nativa en 1 Clic",
+      "bestFor": "Usuarios que quieren ajustar cuchilla, fuerza y velocidad al milímetro con botón directo de prueba",
+      "materialOrTech": "Plotter de corte de 30,5 cm con AutoBlade Tipo B y ajuste manual en Silhouette Studio",
+      "rollSizeOrFormat": "Compatible con rollos de 30,5 cm sin tapete y tapetes de 30,5 x 30,5 cm",
+      "durabilityOrPower": "Hasta 5.000 gf en carro 2 y control granular de fuerza (1 a 33)",
+      "priceRange": "310 € - 350 € / $299 - $330 USD",
+      "keySpecs": [
+        "Botón 'Prueba' integrado en el panel Enviar que corta un cuadrado+triángulo de 1 cm en el origen",
+        "Control independiente de profundidad de cuchilla (1-10), fuerza (1-33) y velocidad (1-10)",
+        "Repetición de trabajos y ajustes personalizados guardables por marca de vinilo"
+      ],
+      "pros": [
+        "No necesitas crear manualmente figuras de prueba en cada archivo.",
+        "Permite bajar la velocidad a 3-4 para letras diminutas manteniendo fuerza exacta.",
+        "Evita dañar el tapete al calibrar por pasos de 1 en 1."
+      ],
+      "cons": [
+        "El software ofrece tantas opciones que requiere 2 días de práctica inicial.",
+        "La AutoBlade requiere verificar que no haya restos de vinilo dentro de la punta."
+      ],
+      "analysis": "Silhouette Studio destaca frente a otros programas domésticos porque integra el Test Cut de forma nativa en la pantalla de envío. Antes de cortar un lote de 20 camisetas o un rótulo de 2 metros, pulsas 'Prueba', revisas la esquina de 1 cm con el garfio y ajustas la fuerza un punto arriba o abajo hasta lograr el pelado perfecto.",
+      "queryES": "Silhouette Cameo 5 plotter corte",
+      "queryUS": "Silhouette Cameo 5 cutter"
+    },
+    {
+      "name": "Cricut Explore 3 (Ajustes Personalizados de Presión)",
+      "badge": "Flujo Sencillo por Materiales",
+      "bestFor": "Quienes buscan perfiles predefinidos fiables y perfiles personalizados guardados para sus marcas favoritas",
+      "materialOrTech": "Plotter de corte rápido de 30,5 cm con Smart Materials y cuchilla Fine-Point 45°",
+      "rollSizeOrFormat": "Admite tapetes de 30,5 cm y rollos Smart hasta 3,6 m",
+      "durabilityOrPower": "Corte 2x más rápido que Explore Air 2",
+      "priceRange": "280 € - 330 € / $249 - $299 USD",
+      "keySpecs": [
+        "Permite crear materiales personalizados en Design Space con fuerza exacta (ej. 115 para HTV)",
+        "Sensor de longitud automático para Smart Vinyl antes de iniciar el corte",
+        "Cambio rápido entre presión 'Menor', 'Predeterminada' y 'Mayor'"
+      ],
+      "pros": [
+        "Muy intuitivo para principiantes gracias a sus perfiles por material.",
+        "Permite guardar tu propio perfil 'Siser EasyWeed' con la fuerza exacta tras hacer el test."
+      ],
+      "cons": [
+        "Design Space no tiene un botón nativo de 'Test Cut' de 1 clic (debes añadir un mini icono en el lienzo).",
+        "Menor control sobre la velocidad de corte que Silhouette."
+      ],
+      "analysis": "Aunque Cricut Design Space no trae un botón dedicado de Test Cut, crear tu propio proyecto llamado 'Test Cut 1cm' con un cuadrado y un triángulo dentro lleva 30 segundos. Una vez encuentres la fuerza exacta para tu rollo (por ejemplo, 118 en lugar de los 130 estándar), guárdala como material personalizado en el menú y olvidarás los cortes fallidos.",
+      "queryES": "Cricut Explore 3 plotter vinilo",
+      "queryUS": "Cricut Explore 3 cutting machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-lectura-resultados-test-cut",
+      "heading": "Cómo interpretar el resultado de tu Test Cut en 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Tras cortar el cuadrado de 1 x 1 cm con el triángulo en su interior, usa el garfio de depilar para levantar una esquina del cuadrado exterior. Lo que sientas en la mano te dirá exactamente qué parámetro corregir:"
+      ],
+      "table": {
+        "caption": "Guía de interpretación del Test Cut y ajuste inmediato en el plotter",
+        "headers": [
+          "Qué ocurre al pelar el Test Cut",
+          "Diagnóstico",
+          "Ajuste exacto a realizar"
+        ],
+        "rows": [
+          [
+            "El cuadrado sale fácil y el triángulo queda pegado; soporte trasero intacto o apenas marcado",
+            "Corte perfecto (Kiss Cut ideal)",
+            "No toques nada; lanza tu diseño completo"
+          ],
+          [
+            "El cuadrado no se separa o se lleva el triángulo detrás al tirar",
+            "Falta presión o cuchilla desafilada",
+            "Sube la fuerza +10/+15 puntos (Cricut) o +2/+3 (Silhouette); limpia la punta"
+          ],
+          [
+            "Las esquinas del triángulo se levantan o rasgan durante el corte",
+            "Exceso de velocidad en detalles finos",
+            "Baja la velocidad del plotter a 3-4 y reduce ligeramente la fuerza"
+          ],
+          [
+            "El corte atraviesa el transportador transparente o el papel trasero",
+            "Exceso de fuerza o demasiada profundidad",
+            "Baja la fuerza -15/-20 puntos o reduce 1 punto la profundidad de cuchilla"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-hacer-test-cut-cricut-y-silhouette",
+      "heading": "Cómo ejecutar la prueba paso a paso en Silhouette y en Cricut",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo del software de tu máquina, el procedimiento cambia ligeramente pero el objetivo es el mismo:"
+      ],
+      "bullets": [
+        "En Silhouette Studio: ve a la pestaña 'Enviar', selecciona tu material (por ejemplo 'Vinilo brillante' o 'Transferencia térmica lisa'), carga el material en la esquina superior izquierda y pulsa el botón 'Prueba' abajo a la derecha. La máquina cortará automáticamente un cuadrado de 1 cm con un triángulo dentro sin mover tu diseño principal.",
+        "En Cricut Design Space: inserta un cuadrado de 1 x 1 cm y un triángulo de 0,6 cm centrado dentro, agrúpalos ('Adjuntar') y colócalos en la esquina superior izquierda antes de pulsar 'Hacerlo'. Si el corte falla, ajusta la fuerza en 'Configuración de materiales personalizados' y repite moviendo el cuadrado 1,5 cm a la derecha en la vista previa del tapete."
+      ],
+      "callout": {
+        "label": "No confundas el grosor del vinilo con el del transportador",
+        "text": "Un vinilo textil HTV tiene un transportador plástico muy duro debajo, mientras que el vinilo adhesivo tiene un papel encerado blando detrás. Si en HTV ves una ligera marca blanca en el plástico transparente sin llegar a cortarlo, es normal y ayuda a pelar rápido; en vinilo adhesivo intenta apenas rozar el papel trasero."
+      }
+    },
+    {
+      "id": "cuando-repetir-el-test-cut",
+      "heading": "Cuándo es obligatorio repetir el Test Cut antes de cortar",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta probar en cada camiseta si estás cortando el mismo rollo el mismo día. Pero haz siempre un Test Cut de 1 cm cuando cambies de marca de vinilo (por ejemplo, de Siser a HTVRONT o a un rollo glitter), cuando estrenes una cuchilla nueva (corta mucho más que la vieja y puede atravesar el tapete) o cuando vayas a cortar tipografías muy pequeñas de menos de 8 mm de altura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué a veces el Test Cut sale perfecto pero luego mi diseño grande falla en un lado?",
+      "answer": "Suele ocurrir por dos motivos: el tapete ha perdido adherencia en una zona (el vinilo se levanta ligeramente al pasar la cuchilla) o el diseño tiene trazos mucho más pequeños y cerrados que el triángulo de 0,6 cm, lo que exige bajar la velocidad."
+    },
+    {
+      "question": "¿Es normal que se marque un poco el tapete debajo del papel soporte en stickers Die Cut?",
+      "answer": "En cortes totales (Die Cut) para stickers sueltos es inevitable marcar suavemente la superficie del tapete, pero no debes hundir la cuchilla. Si dejas surcos profundos en el tapete, reduce la presión o usa 2 pasadas con menor fuerza."
+    },
+    {
+      "question": "¿Cuánto vinilo se gasta haciendo una prueba de corte?",
+      "answer": "Apenas un cuadrado de 1,5 x 1,5 cm en una esquina del rollo o del retal. Es menos del 0,1 % de un rollo estándar de 1 metro y te protege frente a perder 30 o 50 cm de golpe."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plotters-corte-vinilo-calidad-precio",
+    "cricut-maker-4-analisis-opiniones",
+    "cricut-joy-xtra-analisis-opiniones",
+    "mejores-prensas-termicas-camisetas-vinilo"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 198,
+  "slug": "mantenimiento-limpieza-rodillos-plotter-corte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plotters-de-corte",
+  "title": "Mantenimiento de tu Plotter de Corte: Rodillos, Carro y Sensor Óptico",
+  "metaDescription": "Cómo evitar que el vinilo patine o se desvíe al cortar tiradas largas limpiando restos de adhesivo de los rodillos de arrastre.",
+  "primaryKeyword": "mantenimiento limpieza rodillos plotter",
+  "secondaryKeywords": [
+    "guia mantenimiento limpieza rodillos plotter",
+    "como calcular mantenimiento limpieza rodillos plotter",
+    "Cricut Maker 3",
+    "Silhouette Cameo 5"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver mantenimiento limpieza rodillos plotter con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Cricut Maker 3",
+    "Silhouette Cameo 5"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Mantenimiento preventivo de plotters de corte domésticos y de taller",
+    "rollWidthsCm": "Aplicable a máquinas de 30,5 cm, 38 cm y 61 cm con rodillos de goma",
+    "tempOrDurability": "Limpieza cada 20-30 cortes largos evita desviaciones de arrastre y errores de sensor",
+    "compatibleSurfaces": "Rodillos de goma, barra metálica guía, porta-cuchillas y lente óptica Print & Cut",
+    "keyAlert": "Nunca uses acetona ni disolventes fuertes sobre los rodillos de goma negra del plotter: resecan y agrietan la goma, haciendo que el tapete o el vinilo patinen para siempre."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para mantener tu plotter de corte preciso y evitar que el vinilo se desvíe en tiradas largas, limpia los rodillos de goma con un bastoncillo y alcohol isopropílico (o cinta adhesiva para quitar pelusas), retira los restos de vinilo del riel del carro con aire comprimido y limpia suavemente la lente del sensor óptico con un paño seco de microfibra.",
+  "verdictBullets": [
+    "El 75 % de los fallos de alineación al cortar rollos largos sin tapete vienen de restos de pegamento acumulados en los rodillos de goma.",
+    "La barra guía metálica por donde desliza el cabezal acumula polvo de cartulina y purpurina de glitter, provocando tirones y saltos de línea.",
+    "En Print & Cut, una simple mota de polvo sobre la lente LED inferior provoca lecturas falsas de las marcas de registro.",
+    "Dedicar 5 minutos de limpieza cada mes alarga años la vida de los motores paso a paso y evita arruinar metros de vinilo."
+  ],
+  "products": [
+    {
+      "name": "Cricut Maker 3 (Mantenimiento de Rodillos y Sensor)",
+      "badge": "Arquitectura Cerrada Precisa",
+      "bestFor": "Talleres domésticos que alternan Smart Materials sin tapete con tapetes estándar y cartulina",
+      "materialOrTech": "Plotter de corte con rodillos laterales de goma y sensor Print & Cut",
+      "rollSizeOrFormat": "30,5 cm de ancho con guías integradas para Smart Vinyl",
+      "durabilityOrPower": "4 kgf de fuerza de corte y corte continuo hasta 3,6 metros",
+      "priceRange": "330 € - 400 € / $299 - $369 USD",
+      "keySpecs": [
+        "Rodillos de goma laterales con guías plásticas que requieren estar libres de pegamento",
+        "Sensor óptico bajo el cabezal sensible a polvo de cartulina",
+        "Engranaje superior Adaptative Tool System que debe mantenerse libre de hilos"
+      ],
+      "pros": [
+        "Sistema muy estable si se mantienen limpios los rodillos de goma.",
+        "Cubierta superior que protege el carro del polvo cuando está cerrada."
+      ],
+      "cons": [
+        "Si un rodillo de goma pierde adherencia por pegamento, el Smart Vinyl se desvía en cortes de más de 1 metro.",
+        "Los rodillos laterales son menos accesibles para desmontar que los de un plotter abierto."
+      ],
+      "analysis": "En la Cricut Maker 3, al trabajar con Smart Materials sin tapete, todo el peso de tracción recae sobre los dos rodillos de goma laterales. Si cortas cartulina con purpurina o dejas que el borde pegajoso de un tapete viejo toque los rodillos, se crea una banda lisa sin agarre y el rollo empieza a torcerse a los 40 cm. Una limpieza mensual con alcohol isopropílico devuelve el agarre original en segundos.",
+      "queryES": "Cricut Maker 3 plotter",
+      "queryUS": "Cricut Maker 3 machine"
+    },
+    {
+      "name": "Silhouette Cameo 5 (Limpieza de Rodillos Ajustables)",
+      "badge": "Fácil Acceso al Carro y Barra",
+      "bestFor": "Quienes cortan rollos largos en bobina y quieren ajustar o limpiar fácilmente cada rodillo",
+      "materialOrTech": "Plotter con barra de rodillos de arrastre móviles y carro doble abierto",
+      "rollSizeOrFormat": "30,5 cm de ancho con portarrollos y cuchilla trasera",
+      "durabilityOrPower": "Hasta 4,8 m de corte continuo sin tapete",
+      "priceRange": "310 € - 350 € / $299 - $330 USD",
+      "keySpecs": [
+        "Rodillo derecho desplazable con muescas visibles fáciles de limpiar",
+        "AutoBlade desmontable en 2 segundos desenroscando la capucha para sacar pelusa",
+        "Sensor óptico inferior de fácil acceso"
+      ],
+      "pros": [
+        "Muy fácil inspeccionar y limpiar toda la barra de arrastre sin desmontar carcasas.",
+        "Desenroscar la punta de la AutoBlade permite limpiar restos de vinilo al instante."
+      ],
+      "cons": [
+        "Al tener el riel más expuesto, acumula polvo si no se tapa tras usar.",
+        "Los muelles de los rodillos de presión deben mantenerse libres de trocitos de vinilo."
+      ],
+      "analysis": "La mecánica abierta de la Silhouette Cameo 5 facilita muchísimo el mantenimiento preventivo. Desbloquear la palanca lateral, limpiar las ruedas de goma girándolas con el dedo y desenroscar la capucha de la cuchilla automática lleva menos de 3 minutos y resuelve la mayoría de problemas de arrastre y cortes incompletos.",
+      "queryES": "Silhouette Cameo 5 plotter",
+      "queryUS": "Silhouette Cameo 5 cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-calendario-mantenimiento-plotter",
+      "heading": "Plan de mantenimiento por componentes: frecuencia y qué producto usar",
+      "level": 2,
+      "paragraphs": [
+        "No todas las partes del plotter se limpian igual. Aplicar alcohol o aceite donde no toca puede dañar gomas o plásticos ópticos. Usa esta guía rápida como referencia:"
+      ],
+      "table": {
+        "caption": "Frecuencia y método seguro de limpieza para cada parte del plotter",
+        "headers": [
+          "Componente",
+          "Frecuencia",
+          "Producto recomendado",
+          "Qué evitar siempre"
+        ],
+        "rows": [
+          [
+            "Rodillos de goma (pinch rollers)",
+            "Cada 20-30 cortes / mensual",
+            "Alcohol isopropílico en bastoncillo o cinta adhesiva",
+            "Acetona, disolvente universal o aceites"
+          ],
+          [
+            "Riel metálico y correa del carro",
+            "Cada 2-3 meses",
+            "Paño microfibra seco o aire comprimido suave",
+            "Grasa espesa o spray multiusos (WD-40) que atraen polvo"
+          ],
+          [
+            "Lente del sensor óptico",
+            "Mensual o si falla Print & Cut",
+            "Bastoncillo seco o paño de gafas sin pelusa",
+            "Líquidos abrasivos o rascar con objetos duros"
+          ],
+          [
+            "Interior de la cuchilla / cabezal",
+            "Cada 10-15 trabajos",
+            "Soplado suave + bola de papel de aluminio",
+            "Agua directa sobre el muelle metálico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-limpiar-rodillos-paso-a-paso",
+      "heading": "Cómo limpiar los rodillos de arrastre sin desmontar la máquina",
+      "level": 2,
+      "paragraphs": [
+        "Si notas que tu tapete entra recto pero a mitad del corte se tuerce unos milímetros, o que un rollo de vinilo patina haciendo ruido al cargar, sigue estos pasos:"
+      ],
+      "bullets": [
+        "Apaga y desenchufa el plotter para poder mover el carro y girar los rodillos suavemente sin forzar los motores.",
+        "Envuelve un trozo de cinta de carrocero o cinta adhesiva fuerte alrededor de tus dedos con el pegamento hacia fuera y presiónalo contra las ruedas de goma mientras las giras a mano para recoger pelusa y polvo.",
+        "Si hay pegamento endurecido del tapete, humedece ligeramente un bastoncillo de algodón con alcohol isopropílico (sin que gotee) y frota el rodillo hasta recuperar el color negro mate uniforme.",
+        "Deja secar 5 minutos antes de volver a cargar un tapete o un rollo."
+      ],
+      "callout": {
+        "label": "Por qué se manchan de pegamento los rodillos",
+        "text": "Muchos usuarios reaplican spray adhesivo a sus tapetes viejos sin tapar los márgenes laterales blancos donde apoyan los rodillos de la máquina. Ese borde lateral debe estar siempre libre de pegamento para no contaminar las ruedas de tracción."
+      }
+    },
+    {
+      "id": "cuidado-tapetes-y-cuchilla",
+      "heading": "Limpieza de la cuchilla y el tapete de corte para evitar saltos",
+      "level": 2,
+      "paragraphs": [
+        "A veces el problema no está en los rodillos sino en un tapete lleno de fibra de cartulina que hace que el vinilo se levante en las esquinas al paso de la cuchilla. Lava tus tapetes periódicamente con agua tibia y unas gotas de jabón neutro frotando suavemente con las yemas de los dedos (sin estropajo) y déjalos secar al aire boca arriba: recuperarán gran parte de su adherencia original."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es recomendable poner aceite WD-40 en la barra metálica por donde corre el carro?",
+      "answer": "No uses WD-40 estándar porque es un limpiador/desplazante de humedad que disuelve la lubricación de fábrica y deja una película que atrae pelusa de papel. Si la barra está completamente seca tras años de uso, aplica una gota mínima de aceite sintético fino para máquinas de coser o PTFE seco en un paño."
+    },
+    {
+      "question": "¿Por qué hace un ruido fuerte de carraca (clac-clac-clac) al encender el plotter?",
+      "answer": "Casi siempre significa que un trocito de vinilo cortado o un recorte de cartulina ha caído dentro del engranaje lateral o debajo de la correa del carro, impidiendo que llegue al tope inicial. Apaga de inmediato, revisa ambos extremos con una linterna y retira el obstáculo con pinzas."
+    },
+    {
+      "question": "¿Se pueden comprar rodillos de goma de repuesto si los míos ya están agrietados?",
+      "answer": "Sí, en Amazon existen kits de rodillos de goma de repuesto (pinch rollers) compatibles tanto para Cricut Maker/Explore como para Silhouette Cameo, aunque cambiarlos en Cricut requiere desmontar la carcasa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plotters-corte-vinilo-calidad-precio",
+    "cricut-maker-4-analisis-opiniones",
+    "cricut-joy-xtra-analisis-opiniones",
+    "mejores-prensas-termicas-camisetas-vinilo"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": 46,
+  "slug": "cuanto-vinilo-textil-necesito-para-10-50-100-camisetas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "insumos-preparacion-emprendimiento",
+  "title": "¿Cuánto Vinilo Textil Necesito para 10, 25, 50 o 100 Camisetas?",
+  "metaDescription": "Tabla exacta de metros de vinilo textil HTV para lotes de camisetas según ancho de bobina (30,5 cm y 50 cm), tamaño de logo y merma real.",
+  "primaryKeyword": "cuanto vinilo necesito para camisetas",
+  "secondaryKeywords": [
+    "guia cuanto vinilo necesito para camisetas",
+    "como calcular cuanto vinilo necesito para camisetas",
+    "Siser EasyWeed",
+    "HTVRONT Vinilo Textil PU"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver cuanto vinilo necesito para camisetas con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Siser EasyWeed",
+    "HTVRONT Vinilo Textil PU"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Cálculo de consumo para vinilo textil PU/PVC en bobina",
+    "rollWidthsCm": "Rollos domésticos de 30,5 cm (12\") y bobinas de taller de 50 cm",
+    "tempOrDurability": "Incluye margen de seguridad del 10 % por merma, márgenes y pruebas",
+    "compatibleSurfaces": "Camisetas, playeras, poleras, sudaderas y bolsas tote",
+    "keyAlert": "Un ancho útil real de 30,5 cm en tapete suele limitarse a 29,2 cm efectivos; tenlo en cuenta antes de encajar dos logos por fila."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1277,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para 10 camisetas con un diseño frontal estándar de 24 x 20 cm necesitas aproximadamente 2,2 metros lineales en un rollo de 30,5 cm de ancho, o 1,3 metros en una bobina de 50 cm. Para 50 camisetas calcula 11 metros (30,5 cm) o 6 metros (50 cm), y para 100 camisetas necesitarás entre 22 metros (30,5 cm) y 11,5 metros (50 cm), incluyendo un 10 % de merma real.",
+  "verdictBullets": [
+    "En un rollo de 30,5 cm (ancho útil real ~29 cm), un diseño frontal de pecho completo (22-25 cm) solo cabe de uno en uno por fila.",
+    "Pasar a una bobina de 50 cm permite colocar dos diseños frontales de 23 cm lado a lado, reduciendo a la mitad los metros lineales necesarios.",
+    "Para escudos pequeños en el pecho izquierdo (9 x 9 cm), un rollo de 30,5 cm rinde 3 unidades por fila (~33 escudos por metro lineal).",
+    "Suma siempre entre un 8 % y un 12 % extra sobre el cálculo matemático para cubrir pruebas de corte, márgenes de tapete y posibles errores de pelado."
+  ],
+  "products": [
+    {
+      "name": "HTVRONT Vinilo Textil PU (Bobina Larga 10-15 m)",
+      "badge": "Mejor Coste por Camiseta",
+      "bestFor": "Lotes de 25 a 100 camisetas en colores base (blanco o negro) con presupuesto ajustado",
+      "materialOrTech": "Poliuretano (PU) mate de ~95-100 micras para pelado en frío",
+      "rollSizeOrFormat": "Rollos de 30,5 cm x 10 m y 15 m listos para Cricut y Silhouette",
+      "durabilityOrPower": "Resiste más de 40 lavados a 40 °C sin agrietarse",
+      "priceRange": "22 € - 34 € / $19 - $29 USD",
+      "keySpecs": [
+        "Rinde aproximadamente 45 a 65 estampados frontales por rollo de 15 metros",
+        "Ancho estándar de 30,5 cm compatible con corte sin tapete en Cameo 5",
+        "Fácil almacenamiento en bobina continua sin desperdiciar recortes de láminas"
+      ],
+      "pros": [
+        "Reduce drásticamente el coste de material por camiseta en pedidos de 50 o 100 unidades.",
+        "Permite aprovechar nesting continuo sin cortes intermedios de lámina.",
+        "Buena opacidad sobre algodón oscuro."
+      ],
+      "cons": [
+        "Exige pelado en frío (Cold Peel), lo que añade unos segundos en lotes grandes.",
+        "No disponible habitualmente en ancho industrial de 50 cm en Amazon."
+      ],
+      "analysis": "Cuando presupuestamos un lote de 50 o 100 camisetas, comprar láminas sueltas encarece el proyecto sin necesidad. Las bobinas largas de 10 y 15 metros de HTVRONT en 30,5 cm permiten encadenar diseños en fila continua mediante nesting y aprovechar prácticamente cada centímetro del rollo. Su poliuretano de 95-100 micras ofrece un equilibrio muy sólido entre precio por metro y resistencia al lavado doméstico, siendo la referencia más práctica para talleres con plotters de escritorio.",
+      "queryES": "HTVRONT vinilo textil 15m blanco negro",
+      "queryUS": "HTVRONT HTV vinyl roll 50ft"
+    },
+    {
+      "name": "Siser EasyWeed HTV (Rollo Profesional)",
+      "badge": "Más Rápido en Producción",
+      "bestFor": "Pedidos con diseños detallados o plazos ajustados donde el pelado en caliente ahorra tiempo",
+      "materialOrTech": "Poliuretano (PU) ultrafino de ~90 micras con Hot Peel",
+      "rollSizeOrFormat": "Rollos de 30,5 cm y bobinas de 50 cm x 5 m / 25 m",
+      "durabilityOrPower": "Más de 50 lavados manteniendo adherencia en bordes finos",
+      "priceRange": "28 € - 55 € / $25 - $49 USD",
+      "keySpecs": [
+        "Admite pelado inmediato en caliente (Hot Peel) al abrir la prensa",
+        "Transportador con adherencia alta que evita perder piezas en letras finas",
+        "Disponible en ancho de 50 cm para optimizar diseños dobles por fila"
+      ],
+      "pros": [
+        "Ahorra tiempo real de pelado y planchado en lotes de más de 50 prendas.",
+        "Minimiza desperdicios por errores al descartar tipografías pequeñas.",
+        "Tacto muy ligero sobre la prenda."
+      ],
+      "cons": [
+        "Mayor inversión inicial por metro lineal que las marcas económicas.",
+        "El ancho de 50 cm requiere un plotter comercial o recortar la bobina."
+      ],
+      "analysis": "En producciones medianas donde la mano de obra pesa tanto como el material, Siser EasyWeed compensa su mayor coste por metro gracias a dos factores: un liner adherente que perdona fallos al pelar letras pequeñas y la posibilidad de retirar el plástico en caliente nada más terminar el ciclo de prensa. Si además dispones de un plotter de 60 cm o más, su formato en bobina de 50 cm duplica el rendimiento por metro lineal.",
+      "queryES": "Siser EasyWeed rollo vinilo textil",
+      "queryUS": "Siser EasyWeed HTV roll"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-metros-vinilo-camisetas",
+      "heading": "Tabla real de metros de vinilo textil para 10, 25, 50 y 100 camisetas",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular con exactitud cuánto vinilo textil necesitas, no basta con multiplicar el área del dibujo. El factor que manda es cuántas copias caben por fila dentro del ancho útil real de tu plotter (aproximadamente 29,2 cm en un rollo de 30,5 cm y 48,5 cm en una bobina de 50 cm), dejando 5 mm de separación entre piezas.",
+        "La siguiente tabla contempla un margen de seguridad del 10 % para cubrir cortes de prueba, márgenes iniciales de arrastre y posibles incidencias durante el pelado."
+      ],
+      "table": {
+        "caption": "Metros lineales necesarios (incluye 10 % de merma real) según tamaño del diseño y ancho del rollo",
+        "headers": [
+          "Tamaño de diseño",
+          "Ancho rollo",
+          "10 camisetas",
+          "25 camisetas",
+          "50 camisetas",
+          "100 camisetas"
+        ],
+        "rows": [
+          [
+            "Escudo pecho (9 x 9 cm)",
+            "30,5 cm (3/fila)",
+            "0,45 m",
+            "0,90 m",
+            "1,70 m",
+            "3,40 m"
+          ],
+          [
+            "Escudo pecho (9 x 9 cm)",
+            "50 cm (5/fila)",
+            "0,25 m",
+            "0,55 m",
+            "1,05 m",
+            "2,05 m"
+          ],
+          [
+            "Frontal adulto (24 x 20 cm)",
+            "30,5 cm (1/fila)",
+            "2,25 m",
+            "5,60 m",
+            "11,20 m",
+            "22,30 m"
+          ],
+          [
+            "Frontal adulto (24 x 20 cm)",
+            "50 cm (2/fila)",
+            "1,15 m",
+            "2,90 m",
+            "5,70 m",
+            "11,30 m"
+          ],
+          [
+            "Espalda grande (28 x 30 cm)",
+            "30,5 cm (1/fila)",
+            "3,40 m",
+            "8,40 m",
+            "16,70 m",
+            "33,40 m"
+          ],
+          [
+            "Espalda grande (28 x 30 cm)",
+            "50 cm (1/fila vertical)*",
+            "2,70 m",
+            "6,60 m",
+            "13,20 m",
+            "26,40 m"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Nota sobre diseños de espalda en 50 cm",
+        "text": "Si giras un diseño de 28 x 30 cm y lo combinas con un escudo pequeño o un dorsal numérico en el espacio sobrante lateral de la bobina de 50 cm, puedes ahorrar hasta un 25 % adicional frente al cálculo en fila simple."
+      }
+    },
+    {
+      "id": "formula-rapida-calcular-consumo",
+      "heading": "Fórmula paso a paso para calcular cualquier pedido personalizado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un cliente te pida un tamaño distinto al estándar —por ejemplo, camisetas infantiles combinadas con tallas XL o dorsales deportivos—, aplica esta fórmula en tres pasos para no quedarte corto a mitad del trabajo ni comprar rollos de más."
+      ],
+      "bullets": [
+        "Paso 1 (Copias por fila): divide el ancho útil de tu rollo (29 cm o 48,5 cm) entre el ancho de tu diseño más 0,5 cm de margen. Quédate solo con el número entero.",
+        "Paso 2 (Filas necesarias): divide el total de camisetas entre las copias por fila y redondea hacia arriba.",
+        "Paso 3 (Metros totales con merma): multiplica el número de filas por el alto del diseño (en metros) y multiplica el resultado por 1,10 para añadir el 10 % de margen operativo."
+      ]
+    },
+    {
+      "id": "tecnicas-nesting-ahorrar-vinilo",
+      "heading": "Cómo usar el nesting para ahorrar hasta un 20 % de vinilo en cada lote",
+      "level": 2,
+      "paragraphs": [
+        "El nesting o anidado consiste en encajar las piezas unas dentro de otras aprovechando los huecos vacíos en lugar de dejar cajas rectangulares rígidas alrededor de cada logotipo. Si tu diseño frontal tiene forma circular o triangular, rotar una de cada dos copias 180 grados permite acercar las filas varios centímetros.",
+        "También es muy útil desagrupar textos largos o separar el logotipo del eslogan cuando vayas a cortarlos: ocupan mucho menos espacio en el rollo si los organizas por bloques compactos y luego los alineas directamente sobre la camiseta con una regla de centrado o plantilla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas camisetas salen exactamente de un rollo de 1 metro por 30,5 cm?",
+      "answer": "Con un diseño frontal estándar de 24 x 20 cm, de un rollo de 1 metro salen 4 camisetas (y sobran unos 18 cm aprovechables para detalles). Si el diseño es un escudo de pecho de 9 x 9 cm, obtendrás hasta 30 unidades en ese mismo metro."
+    },
+    {
+      "question": "¿Por qué no puedo usar los 30,5 cm completos del rollo para calcular?",
+      "answer": "Porque los rodillos de arrastre de plotters como Cricut o Silhouette necesitan un margen lateral de unos 5 a 6 mm por cada lado para sujetar el material sin invadir la zona de corte. El ancho útil real sobre el que puedes colocar trazados es de 29 cm a 29,2 cm."
+    },
+    {
+      "question": "¿Qué porcentaje de merma debo incluir en el presupuesto para el cliente?",
+      "answer": "Lo recomendable en taller es sumar un 10 % de merma en pedidos de más de 25 camisetas y un 15 % en pedidos pequeños de 10 unidades, donde un solo error de corte o de planchado representa un porcentaje mayor del rollo total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-emprender-vinilo-amazon",
+    "reglas-alineacion-centrado-camisetas-vinilo",
+    "como-optimizar-nesting-ahorrar-vinilo-cricut-silhouette",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

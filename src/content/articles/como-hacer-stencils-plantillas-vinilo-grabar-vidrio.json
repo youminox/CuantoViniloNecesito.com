@@ -1,0 +1,193 @@
+{
+  "id": 108,
+  "slug": "como-hacer-stencils-plantillas-vinilo-grabar-vidrio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vinilo-adhesivo-rotulacion",
+  "title": "Cómo Hacer Stencils con Vinilo Removible para Grabar Vidrio y Pintar Madera",
+  "metaDescription": "Evita filtraciones de pintura usando sellador base transparente o crema de grabado al ácido sobre plantillas cortadas en Oracal 631.",
+  "primaryKeyword": "hacer stencils vinilo grabar vidrio madera",
+  "secondaryKeywords": [
+    "guia hacer stencils vinilo grabar vidrio madera",
+    "como calcular hacer stencils vinilo grabar vidrio madera",
+    "Oracal 631",
+    "Cricut Explore 3"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver hacer stencils vinilo grabar vidrio madera con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Oracal 631",
+    "Cricut Explore 3"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Vinilo removible mate (Oracal 631 / vinilo stencil azul) + papel transfer de agarre medio",
+    "rollWidthsCm": "Rollos de 30,5 cm (12\") compatibles con Cricut y Silhouette",
+    "tempOrDurability": "Plantilla de un solo uso para líneas nítidas sin sangrado | Tiempo crema ácido: 3-5 min",
+    "compatibleSurfaces": "Copas, jarras de cristal, espejos, carteles de madera lijada y lienzos",
+    "keyAlert": "En madera con veta abierta, aplica una capa fina de barniz o pintura base del mismo color de fondo sobre los bordes del stencil antes de pintar: sellará los poros y evitará filtraciones."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1162,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para hacer stencils sin filtraciones, corta la plantilla en vinilo removible mate como Oracal 631 (pelando el interior del diseño), transfiérela con papel transportador y sella bien los bordes con espátula. En vidrio aplica crema de grabado al ácido durante 3-5 minutos; en madera sella primero el borde con barniz transparente.",
+  "verdictBullets": [
+    "Al hacer un stencil se pela al revés que una pegatina normal: retiras las letras o dibujo del centro y dejas el marco exterior como máscara.",
+    "El vinilo removible mate (Oracal 631) se adapta mejor a las curvas de copas y se despega sin arrancar la pintura base de la madera.",
+    "En madera, el 'truco del sellado previo' (pintura del color de fondo o Mod Podge mate) bloquea los microcanales de la veta para lograr bordes quirúrgicos.",
+    "Para grabar vidrio, utiliza siempre crema al ácido (como Armour Etch) con guantes y sobre cristal limpio con alcohol isopropílico."
+  ],
+  "products": [
+    {
+      "name": "Oracal 631 Vinilo Removible Mate (Ideal Stencils)",
+      "badge": "Estándar para Plantillas y Madera",
+      "bestFor": "Carteles de madera pintada, paredes, copas de cristal y proyectos donde la plantilla se retira después",
+      "materialOrTech": "PVC monomérico mate de 75 micras con adhesivo acrílico removible de fuerza controlada",
+      "rollSizeOrFormat": "Rollos de 30,5 cm x 3 m / 5 m y láminas surtidas",
+      "durabilityOrPower": "Adhesión limpia durante la aplicación; retirada sin residuos ni arranque de pintura",
+      "priceRange": "14 € - 25 € / $13 - $23 USD",
+      "keySpecs": [
+        "Acabado mate flexible que se adapta a superficies ligeramente curvas como vasos y jarras",
+        "Adhesivo suave que no levanta la pintura acrílica o chalk paint de la madera al retirar el stencil",
+        "Grosor fino de 75 micras que corta letras pequeñas limpiamente en cualquier plotter"
+      ],
+      "pros": [
+        "Mucho más fácil de retirar tras pintar que un vinilo permanente Oracal 651.",
+        "Evita desperdiciar vinilos caros usando cualquier color económico en stock como plantilla."
+      ],
+      "cons": [
+        "En copas con doble curvatura muy pronunciada requiere hacer pequeños cortes de alivio en el margen exterior."
+      ],
+      "analysis": "Aunque existen vinilos específicos de color azul translúcido etiquetados como 'vinilo stencil', el Oracal 631 mate ofrece exactamente la adherencia equilibrada que necesitas a mejor precio por metro. Su pegamento removible sella el contorno contra el vidrio o la madera el tiempo suficiente para grabar o pintar, pero suelta limpio al tirar sin dejar restos pegajosos ni arrancar la imprimación de la madera.",
+      "queryES": "Oracal 631 vinilo removible mate",
+      "queryUS": "Oracal 631 matte removable vinyl"
+    },
+    {
+      "name": "Cricut Explore 3 (Plotter Preciso para Stencils)",
+      "badge": "Corte Rápido de Plantillas",
+      "bestFor": "Cortar tipografías finas y diseños complejos en Oracal 631 o vinilo stencil sin levantar bordes",
+      "materialOrTech": "Plotter de 30,5 cm con cuchilla Fine-Point de 45°",
+      "rollSizeOrFormat": "Compatible con tapetes de 30,5 x 30,5 cm y 30,5 x 61 cm",
+      "durabilityOrPower": "Corte limpio en vinilo de 75 micras con perfil predefinido",
+      "priceRange": "280 € - 350 € / $269 - $329 USD",
+      "keySpecs": [
+        "Perfil específico para vinilo removible y stencil dentro de Cricut Design Space",
+        "Corta fuentes finas y ornamentos detallados para copas y carteles de madera",
+        "Conectividad rápida desde ordenador o tablet"
+      ],
+      "pros": [
+        "Configuración directa sin tener que calibrar manualmente profundidades de cuchilla.",
+        "Permite preparar varias plantillas idénticas en un tapete para pedidos de bodas o eventos."
+      ],
+      "cons": [
+        "Para Oracal 631 de 30,5 cm necesitarás usar tapete StandardGrip."
+      ],
+      "analysis": "Cortar plantillas de stencil exige que todos los trazos cierren bien, porque un solo hilo de vinilo mal cortado puede rasgar el puente de una letra 'A' o 'O' al pelar. Con el perfil estándar de vinilo removible en la Cricut Explore 3, los contornos quedan nítidos y el descarte invertido se hace rápido y sin tirones.",
+      "queryES": "Cricut Explore 3 plotter corte",
+      "queryUS": "Cricut Explore 3 cutting machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-pelado-stencil-vs-pegatina",
+      "heading": "Cómo diseñar y pelar una plantilla stencil (pelado invertido)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un vinilo decorativo normal, en un stencil el vinilo NO es el producto final, sino la máscara temporal que protege la superficie. Por eso debes añadir un rectángulo exterior alrededor de tu diseño con al menos 2 a 3 cm de margen de seguridad por cada lado.",
+        "Al terminar el corte en el plotter, NO retires el fondo exterior: pela únicamente el interior de las letras y dibujos (dejando en su sitio los centros de letras como la 'a', 'e', 'o' o 'B'). Luego aplica papel transfer sobre toda la plantilla para trasladar esos centros sin que se muevan."
+      ]
+    },
+    {
+      "id": "tecnica-madera-vs-vidrio",
+      "heading": "Madera vs Vidrio: cómo evitar el sangrado y las filtraciones",
+      "level": 2,
+      "paragraphs": [
+        "Cada material presenta un reto distinto para conseguir bordes afilados sin manchas por debajo del vinilo."
+      ],
+      "table": {
+        "caption": "Protocolo técnico para stencils en vidrio al ácido y madera pintada",
+        "headers": [
+          "Superficie",
+          "Preparación previa",
+          "Sellado anti-sangrado",
+          "Producto y tiempo",
+          "Retirada del stencil"
+        ],
+        "rows": [
+          [
+            "Vidrio / Copas / Espejos",
+            "Limpiar con alcohol isopropílico",
+            "Presión fuerte con rasqueta en bordes",
+            "Crema grabado al ácido (3 - 5 min)",
+            "Aclarar bajo grifo y retirar vinilo con agua"
+          ],
+          [
+            "Madera natural o pintada",
+            "Lijado fino (grano 220) y quitar polvo",
+            "Capa fina de barniz mate o color base",
+            "Pintura acrílica en 2 capas muy finas",
+            "Retirar en ángulo de 45° antes de secado total"
+          ],
+          [
+            "Lienzo / Tela decorativa",
+            "Planchar liso sobre cartón rígido",
+            "Sellador textil transparente ligero",
+            "Pintura acrílica con esponja a toques",
+            "Retirar inmediatamente al terminar"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "El secreto de la madera perfecta",
+        "text": "Si pintas directamente sobre madera con veta, la pintura se colará por capilaridad bajo el vinilo. Da primero una pincelada muy seca del mismo color de fondo (o barniz acrílico transparente mate) sobre los bordes del stencil y deja secar 15 minutos antes de aplicar el color final."
+      }
+    },
+    {
+      "id": "paso-a-paso-grabar-vidrio-crema-acido",
+      "heading": "Paso a paso para grabar copas y frascos de vidrio con crema al ácido",
+      "level": 2,
+      "paragraphs": [
+        "El grabado al ácido es permanente: no se borra en el lavavajillas porque corroe microscópicamente la superficie del cristal dejando un acabado esmerilado elegante."
+      ],
+      "bullets": [
+        "1. Limpia la copa con alcohol isopropílico y no la vuelvas a tocar con los dedos en la zona del diseño.",
+        "2. Coloca el stencil de Oracal 631 con papel transfer. Si la copa es curva, haz pequeños cortes en tijera en los bordes exteriores sobrantes para que asiente sin arrugas.",
+        "3. Cubre el exterior alrededor de la plantilla con cinta de carrocero para evitar salpicaduras accidentales.",
+        "4. Con guantes de nitrilo, aplica una capa generosa de crema de grabado (como Armour Etch) dando toques suaves con pincel sintético para no empujar crema bajo el vinilo.",
+        "5. Espera exactamente 3 a 5 minutos, aclara con abundante agua templada mientras retiras la crema y despega el vinilo bajo el grifo."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-pintar-con-stencil",
+      "heading": "Cómo aplicar la pintura en madera para que no se filtre",
+      "level": 2,
+      "paragraphs": [
+        "Nunca cargues mucho la brocha ni des brochazos largos arrastrando hacia los bordes del vinilo. Utiliza una esponja de estarcido o pincel redondo casi seco (descargando el exceso en papel absorbente) y aplica la pintura dando toques verticales suaves. Dos o tres capas muy finas secando 10 minutos entre sí quedan infinitamente más limpias que una sola capa gruesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi crema de grabado al ácido dejó manchas irregulares en el vidrio?",
+      "answer": "Suele pasar por dos motivos: el cristal tenía grasa de huellas dactilares o aplicaste una capa demasiado fina de crema sin removerla ligeramente a mitad del tiempo. Aplica una capa opaca uniforme y asegúrate de que el vidrio esté desengrasado con alcohol."
+    },
+    {
+      "question": "¿Puedo reutilizar un stencil hecho con Oracal 631?",
+      "answer": "No, los stencils de vinilo adhesivo son de un solo uso porque al despegarlos se estiran y pierden el adhesivo. Su ventaja frente a las plantillas rígidas reutilizables de Mylar es que sellan al 100 % contra la superficie evitando borrones."
+    },
+    {
+      "question": "¿Sirve la crema de grabado al ácido en botellas de plástico o acrílico?",
+      "answer": "No. La crema de grabado al ácido solo reacciona químicamente con vidrio real (y no funciona en ciertos vidrios templados tipo Pyrex). En acrílico o plástico no hará ningún efecto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vinilos-adhesivos-permanentes-exterior",
+    "mejores-papel-vinilo-imprimible-impermeable-stickers",
+    "oracal-651-vinilo-adhesivo-permanente-analisis",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

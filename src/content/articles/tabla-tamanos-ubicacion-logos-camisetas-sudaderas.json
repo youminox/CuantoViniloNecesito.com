@@ -1,0 +1,211 @@
+{
+  "id": 128,
+  "slug": "tabla-tamanos-ubicacion-logos-camisetas-sudaderas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "insumos-preparacion-emprendimiento",
+  "title": "Tabla Oficial de Tamaños y Ubicación de Logos en Camisetas y Sudaderas",
+  "metaDescription": "Guía de medidas exactas (pecho izquierdo, frontal adulto, espalda, bolsillo, manga y ropa infantil) para centrar tus diseños de vinilo a la primera.",
+  "primaryKeyword": "tabla tamanos logos camisetas vinilo",
+  "secondaryKeywords": [
+    "guia tabla tamanos logos camisetas vinilo",
+    "como calcular tabla tamanos logos camisetas vinilo",
+    "Kit 8 Reglas Centrado Camisetas",
+    "Siser EasyWeed"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver tabla tamanos logos camisetas vinilo con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Kit 8 Reglas Centrado Camisetas",
+    "Siser EasyWeed"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Guía dimensional de estampado para vinilo textil (HTV), DTF y serigrafía",
+    "rollWidthsCm": "Compatible con cortes estándar de 30,5 cm (12\") y bobinas de 50 cm",
+    "tempOrDurability": "Referencia de distancia bajo cuello: 7-9 cm en frontal adulto | 3-5 cm en infantil",
+    "compatibleSurfaces": "Camisetas (playeras) cuello redondo/pico, polos, sudaderas con capucha y ropa infantil",
+    "keyAlert": "No midas la distancia del logo respecto al borde superior de la prenda doblada: toma siempre como referencia la costura inferior del cuello (rib) y las costuras de las axilas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1416,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para centrar diseños de vinilo textil sin que parezcan caídos hacia el abdomen, coloca los logos frontales grandes de adulto (24–28 cm de ancho) a 7–9 cm por debajo de la costura del cuello. Para escudos en pecho izquierdo (8–10 cm), alinea el centro del logo con la línea vertical del cuello lateral y unos 15–18 cm bajo la costura del hombro.",
+  "verdictBullets": [
+    "El error número uno de los principiantes es bajar demasiado el diseño frontal: por encima de 10-11 cm desde el cuello, el gráfico parece caer sobre la tripa.",
+    "Un diseño de 26 cm queda equilibrado en tallas M y L, pero en una talla S conviene reducir a 22-24 cm y en una XXL subir a 28-30 cm.",
+    "En sudaderas con capucha (hoodies), la capucha tapa la parte alta de la espalda: baja el gráfico dorsal a 10-13 cm debajo de la costura de la capucha.",
+    "Usar un kit de reglas acrílicas de centrado ahorra minutos valiosos en cada prenda y elimina el efecto óptico torcido."
+  ],
+  "products": [
+    {
+      "name": "Kit 8 Reglas Centrado Camisetas",
+      "badge": "Ahorro Máximo de Tiempo",
+      "bestFor": "Centrar diseños frontales y traseros en camisetas de bebé, niño, adulto y cuello en V en segundos",
+      "materialOrTech": "Reglas guía de PVC o acrílico transparente grabadas con escala métrica/pulgadas",
+      "rollSizeOrFormat": "Set de 8 piezas (tallas Infant, Youth, Adult, V-Neck y guía lateral)",
+      "durabilityOrPower": "Reutilizable indefinidamente; recuerda retirar la regla siempre antes de bajar la prensa",
+      "priceRange": "8 € - 15 € / $8 - $14 USD",
+      "keySpecs": [
+        "Encajan directamente sobre la curva del cuello redondo o en pico para hallar el eje vertical exacto",
+        "Marcas de referencia centradas para alinear con el centro doblado del transportador",
+        "Incluye tamaños específicos para bodies de bebé, ropa juvenil y tallas grandes"
+      ],
+      "pros": [
+        "Elimina tener que doblar cada camiseta por la mitad y marcarla con la plancha.",
+        "Reduce drásticamente errores de alineación en pedidos de 20 o 50 prendas.",
+        "Muy barato frente al coste de estropear una sola sudadera."
+      ],
+      "cons": [
+        "Si bajas la prensa térmica olvidando retirar la regla de PVC, se derretirá encima de la prenda.",
+        "En pecho izquierdo sigue siendo útil comprobar visualmente la distancia respecto a la sisa."
+      ],
+      "analysis": "Cuando estampas una sola camiseta puedes permitirte doblarla por la mitad, marcar una línea vertical de referencia con 2 segundos de plancha y medir con cinta métrica. En cuanto recibes un pedido de 15 camisetas con distintas tallas de la S a la XL, un kit de reglas de centrado reduce el tiempo de colocación a 10 segundos por prenda. La regla se apoya en el cuello, alineas el centro del transportador con el cero de la escala, retiras la regla y planchas.",
+      "queryES": "kit 8 reglas centrado camisetas vinilo",
+      "queryUS": "t-shirt alignment ruler guide 8 pack"
+    },
+    {
+      "name": "Siser EasyWeed (Rollos 30,5 / 50 cm)",
+      "badge": "Aprovechamiento Óptimo de Ancho",
+      "bestFor": "Cortar logos frontales de 25-29 cm de ancho sin desperdiciar material en bobinas de 30,5 cm",
+      "materialOrTech": "Vinilo textil PU de 90 micras con transportador de alta adherencia",
+      "rollSizeOrFormat": "Ancho útil de corte de ~29 cm en rollos de 30,5 cm (12\") y 48 cm en bobinas de 50 cm",
+      "durabilityOrPower": "Admite doblez central en el transportador para marcar el eje de centrado con precisión",
+      "priceRange": "24 € - 45 € / $22 - $39 USD",
+      "keySpecs": [
+        "Su liner firme permite hacer un pequeño pellizco en el centro superior e inferior para alinear",
+        "Ancho estándar de 30,5 cm compatible con todos los tamaños frontales habituales de adulto",
+        "Fácil reposicionamiento si al apoyar sobre el pecho izquierdo notas una ligera inclinación"
+      ],
+      "pros": [
+        "Permite despegar y recolocar antes de planchar si el logo quedó 2 mm torcido.",
+        "Excelente rendimiento en letras pequeñas de bolsillo y mangas.",
+        "Gran consistencia de corte en tiradas multi-talla."
+      ],
+      "cons": [
+        "En diseños extragrandes de espalda de más de 30 cm necesitas bobina de 50 cm o plotter de 24\".",
+        "Precio por metro superior al de vinilos económicos."
+      ],
+      "analysis": "A la hora de diseñar tamaños, el ancho de tu plotter manda tanto como la prenda: en una Cricut Maker o Silhouette Cameo estándar (30,5 cm de ancho de rollo), el ancho máximo real de corte ronda los 29 cm, que coincide justamente con el ancho ideal de un diseño frontal adulto de talla L-XL. Además, el transportador rígido y pegajoso de Siser EasyWeed te permite doblar ligeramente los extremos del plástico para marcar una pequeña muesca en el centro exacto del diseño antes de apoyarlo sobre la camiseta.",
+      "queryES": "Siser EasyWeed vinilo textil",
+      "queryUS": "Siser EasyWeed HTV"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-tamanos-y-ubicacion",
+      "heading": "Tabla maestra de tamaños y distancias para camisetas y sudaderas",
+      "level": 2,
+      "paragraphs": [
+        "Las medidas de la siguiente tabla funcionan como estándar comercial en talleres de personalización para que los diseños se vean proporcionados en cuerpo humano real (no solo planos sobre la mesa). Ten en cuenta que la altura de un diseño varía según su proporción, por lo que siempre mandará el ancho máximo combinado con la distancia desde el cuello:"
+      ],
+      "table": {
+        "caption": "Medidas estándar de ubicación y tamaño en prendas (en cm)",
+        "headers": [
+          "Ubicación en prenda",
+          "Ancho recomendado",
+          "Distancia desde costura cuello",
+          "Referencia lateral / notas"
+        ],
+        "rows": [
+          [
+            "Frontal completo adulto (M-L)",
+            "24 - 28 cm",
+            "7 - 9 cm bajo el rib",
+            "Centrado respecto a ejes de axilas"
+          ],
+          [
+            "Pecho izquierdo (escudo/logo)",
+            "8 - 10 cm",
+            "15 - 18 cm bajo costura hombro",
+            "Centro alineado con borde lateral del cuello"
+          ],
+          [
+            "Espalda completa adulto",
+            "26 - 30 cm",
+            "10 - 12 cm bajo costura cuello",
+            "En sudadera con capucha: 10-13 cm bajo capucha"
+          ],
+          [
+            "Sobre bolsillo delantero",
+            "7 - 9 cm",
+            "1 - 1,5 cm encima del bolsillo",
+            "Usar almohadilla térmica dentro si hay grosor"
+          ],
+          [
+            "Manga corta / puño",
+            "6 - 9 cm",
+            "2,5 - 4 cm sobre el dobladillo",
+            "Centrado con la costura superior del hombro"
+          ],
+          [
+            "Camiseta infantil (4-10 años)",
+            "15 - 20 cm",
+            "4 - 6 cm bajo el rib",
+            "Pecho izquierdo infantil: 6 - 7,5 cm"
+          ],
+          [
+            "Body de bebé",
+            "10 - 13 cm",
+            "3 - 4 cm bajo el rib",
+            "Cuidar que no monte sobre broches inferiores"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-pecho-izquierdo-perfecto",
+      "heading": "Cómo ubicar el logo en el pecho izquierdo sin que acabe en la axila",
+      "level": 2,
+      "paragraphs": [
+        "El pecho izquierdo es la ubicación que más quebraderos de cabeza da porque cambia mucho entre una talla S y una XXL. Un truco infalible utilizado en talleres profesionales es la intersección de dos líneas imaginarias: traza una línea vertical hacia abajo desde la costura donde se une el cuello con el hombro, y crúzala con una línea horizontal imaginaria que una la parte inferior de ambas axilas (o 2-3 cm por encima en tallas grandes).",
+        "El centro exacto de tu logo de 8 a 10 cm debe caer justo en ese punto de cruce (o ligeramente por encima de la línea de axila). Así te aseguras de que el escudo quede sobre el pectoral y no escondido debajo del brazo."
+      ],
+      "callout": {
+        "label": "Cuidado con el cuello en V y sudaderas",
+        "text": "En camisetas con cuello de pico (V-neck), mide los 7-9 cm desde el pico inferior del cuello solo si es un pico discreto; si el escote es profundo, reduce la distancia a 3-5 cm bajo la punta de la V para que el diseño no baje demasiado."
+      }
+    },
+    {
+      "id": "escalar-por-tallas-o-tamano-unico",
+      "heading": "¿Conviene escalar el diseño por tallas o usar un tamaño único?",
+      "level": 2,
+      "paragraphs": [
+        "En pedidos comerciales estándar de camisetas unisex (S a XL), usar un único tamaño intermedio de unos 25-26 cm de ancho agiliza enormemente el corte y la producción sin que se vea desproporcionado. Sin embargo, si el pedido incluye tallas infantiles junto a adultos o tallas 3XL, sí debes escalar el archivo al menos en dos grupos: uno infantil/XS (18-20 cm) y otro adulto estándar (26-29 cm).",
+        "Recuerda también que en diseños verticales muy altos (por ejemplo un póster estrecho de 18 × 32 cm), debes limitar la altura total a 28-30 cm en talla M para no invadir la zona del ombligo."
+      ]
+    },
+    {
+      "id": "alinear-con-pliego-central-o-regla",
+      "heading": "Método rápido sin reglas: pliegue de referencia en frío",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes una regla de centrado a mano, dobla la camiseta a lo largo haciendo coincidir perfectamente las costuras de los hombros y las axilas, y presiona 2 segundos con la prensa térmica caliente para marcar una línea vertical tenue en el centro del pecho. Haz un pequeño pliegue en la parte superior e inferior del plástico transportador del vinilo para marcar su centro y haz coincidir ambas líneas antes de planchar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida estándar de un logo en el pecho izquierdo de un polo o camiseta?",
+      "answer": "Entre 8 y 10 cm de ancho máximo para adultos (o entre 7 y 9 cm si el logotipo es cuadrado o redondo y muy compacto). Por encima de 11 cm empieza a verse demasiado grande para un escudo lateral."
+    },
+    {
+      "question": "¿A qué distancia del cuello se pone un diseño en la espalda?",
+      "answer": "En camisetas de cuello redondo, entre 10 y 12 cm por debajo de la costura trasera del cuello. En sudaderas con capucha (hoodies), mide 10 a 13 cm por debajo de la costura donde nace la capucha caída para que esta no tape el texto al llevarla puesta."
+    },
+    {
+      "question": "¿Cómo mido el tamaño máximo que corta mi Cricut o Silhouette sin desperdiciar vinilo?",
+      "answer": "Aunque el rollo mide 30,5 cm de ancho, el área máxima de corte sobre tapete estándar es de 29,2 cm (11,5 pulgadas). Si diseñas gráficos frontales de hasta 28 cm de ancho aprovecharás el 100 % del ancho del rollo sin desperdicios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-emprender-vinilo-amazon",
+    "reglas-alineacion-centrado-camisetas-vinilo",
+    "cuanto-vinilo-textil-necesito-para-10-50-100-camisetas",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 188,
+  "slug": "diferencia-vinilo-fundido-cast-vs-calandrado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vinilo-coches-wrapping",
+  "title": "Vinilo Fundido (Cast) vs Calandrado (Monomérico y Polimérico): Guía",
+  "metaDescription": "Comprende el proceso de fabricación que determina si un vinilo encoge al sol, aguanta curvas 3D de un parachoques o solo sirve para rótulos planos.",
+  "primaryKeyword": "vinilo fundido vs calandrado diferencias",
+  "secondaryKeywords": [
+    "guia vinilo fundido vs calandrado diferencias",
+    "como calcular vinilo fundido vs calandrado diferencias",
+    "3M Wrap Film Serie 2080",
+    "Oracal 651"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver vinilo fundido vs calandrado diferencias con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "3M Wrap Film Serie 2080",
+    "Oracal 651"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Clasificación técnica de vinilo PVC: Monomérico, Polimérico y Fundido (Cast)",
+    "rollWidthsCm": "30,5 cm / 61 cm (rotulación) y 152 cm (wrapping automotriz)",
+    "tempOrDurability": "Monomérico (1-3 años) | Polimérico (4-6 años) | Fundido/Cast (7-10 años)",
+    "compatibleSurfaces": "Superficies planas, curvas 2D simples (polimérico) y curvas 3D complejas (cast)",
+    "keyAlert": "Usar vinilo calandrado en hendiduras profundas o parachoques de coche provoca que el film encoja por su memoria elástica y se levante a los pocos días de sol."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 951,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "El vinilo calandrado (monomérico o polimérico) se fabrica estirando una pasta de PVC entre rodillos, por lo que conserva memoria elástica, es más grueso y solo sirve para superficies planas o curvas suaves. El vinilo fundido (Cast) se vierte líquido sobre un molde sin tensión, ofreciendo mínimo encogimiento y máxima adaptabilidad 3D.",
+  "verdictBullets": [
+    "Vinilo Monomérico: el más barato y grueso; ideal para campañas cortas en interiores, ferias o carteles temporales de 1-2 años.",
+    "Vinilo Polimérico (como Oracal 651): el equilibrio perfecto para escaparates, tazas, rótulos planos y furgonetas sin curvas extremas (4-6 años).",
+    "Vinilo Fundido o Cast (como 3M 2080): sin memoria elástica, más fino (~50-90 micras) e imprescindible para parachoques, retrovisores y canales profundos.",
+    "Cuanto mayor es la calidad de los plastificantes (polimérico o fundido), menor es el encogimiento que deja un cerco pegajoso en los bordes al sol."
+  ],
+  "products": [
+    {
+      "name": "3M Wrap Film Serie 2080 (Vinilo Fundido Cast)",
+      "badge": "Estándar Fundido 3D",
+      "bestFor": "Car wrapping completo, retrovisores, parachoques con curvas pronunciadas y canales profundos",
+      "materialOrTech": "Vinilo fundido (Cast) multicapa con adhesivo Controltac y microcanales Comply",
+      "rollSizeOrFormat": "Rollos de 152 cm de ancho (y tiras precortadas en Amazon)",
+      "durabilityOrPower": "Hasta 7-8 años en exterior con mínima retracción térmica",
+      "priceRange": "32 € - 85 € (tiras/metros) / $29 - $79 USD",
+      "keySpecs": [
+        "Fabricación por colada sin tensión mecánica interna",
+        "Se adapta a curvas 3D complejas sin intentar volver a su forma plana",
+        "Capa protectora removible en acabados brillantes para evitar marcas de espátula"
+      ],
+      "pros": [
+        "La instalación más permisiva y estable en piezas curvas de coche.",
+        "No encoge en hendiduras si se realiza un post-heating básico."
+      ],
+      "cons": [
+        "Precio por metro cuadrado muy superior al de un vinilo calandrado."
+      ],
+      "analysis": "3M 2080 ejemplifica por qué el vinilo fundido vale lo que cuesta en automoción: al no haber sido estirado por rodillos durante su fabricación, acompaña las formas más difíciles del coche sin sufrir fatiga ni despegarse en verano.",
+      "queryES": "3M Wrap Film 2080 vinilo coche",
+      "queryUS": "3M 2080 vinyl wrap"
+    },
+    {
+      "name": "Oracal 651 (Vinilo Calandrado Polimérico)",
+      "badge": "Estándar Calandrado Exterior",
+      "bestFor": "Rótulos planos, escaparates, pegatinas de corte, tazas y gráficos laterales rectos",
+      "materialOrTech": "PVC calandrado intermedio de 64 micras con adhesivo solvente permanente",
+      "rollSizeOrFormat": "Rollos de 30,5 cm y 61 cm",
+      "durabilityOrPower": "Hasta 6 años en exterior (blanco/negro) en superficies planas o curvas 2D",
+      "priceRange": "12 € - 25 € / $10 - $22 USD",
+      "keySpecs": [
+        "Plastificantes poliméricos que frenan el encogimiento frente a vinilos monoméricos baratos",
+        "Excelente estabilidad al cortar letras finas en plotter",
+        "Apto para exterior en cristales, cartelería y carrocerías planas"
+      ],
+      "pros": [
+        "Relación coste-durabilidad imbatible para rotulación y plotter.",
+        "Amplísima gama de colores brillantes y mates."
+      ],
+      "cons": [
+        "No es apto para moldear curvas 3D cerradas como carcasas de retrovisores."
+      ],
+      "analysis": "Oracal 651 demuestra que el vinilo calandrado polimérico sigue siendo el rey cuando no hay curvas 3D complejas. Para rótulos de tiendas, vasos y letras de corte, ofrece años de servicio a una fracción del coste de un film fundido.",
+      "queryES": "Oracal 651 vinilo permanente",
+      "queryUS": "Oracal 651 permanent vinyl"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-fabrica-cada-vinilo",
+      "heading": "Por qué el método de fabricación cambia por completo el resultado",
+      "level": 2,
+      "paragraphs": [
+        "El vinilo calandrado nace como una masa sólida caliente que se aplasta y estira a través de rodillos metálicos (calandras) hasta conseguir una lámina fina. Ese estiramiento mecánico deja tensión atrapada dentro del plástico: cuando el vinilo recibe calor del sol o de una pistola decapadora, tiende a encoger intentando recuperar su estado original.",
+        "El vinilo fundido (Cast) parte de una mezcla líquida (organosol) que se vierte sobre una banda transportadora lisa y se hornea para evaporar los disolventes sin aplicar ninguna presión mecánica. Al no haber sido estirado nunca, no tiene memoria elástica y resulta mucho más fino, blando y estable."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas entre Monomérico, Polimérico y Fundido (Cast)",
+        "headers": [
+          "Propiedad",
+          "Calandrado Monomérico",
+          "Calandrado Polimérico",
+          "Fundido (Cast)"
+        ],
+        "rows": [
+          [
+            "Grosor típico",
+            "80 - 100 micras",
+            "65 - 80 micras",
+            "50 - 90 micras"
+          ],
+          [
+            "Memoria / Encogimiento",
+            "Alto (deja cerco de cola)",
+            "Bajo-medio",
+            "Mínimo / Casi nulo"
+          ],
+          [
+            "Adaptación a curvas",
+            "Solo plano",
+            "Plano y curva suave (2D)",
+            "Curvas complejas y huecos (3D)"
+          ],
+          [
+            "Durabilidad exterior",
+            "1 a 3 años",
+            "4 a 6 años",
+            "7 a 10 años"
+          ],
+          [
+            "Precio orientativo",
+            "Muy bajo",
+            "Medio",
+            "Alto"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "monomerico-vs-polimerico-cuando-ahorrar",
+      "heading": "Monomérico vs Polimérico: cuándo ahorrar y cuándo no",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de los calandrados, la diferencia está en la química del plastificante. Los vinilos monoméricos usan moléculas cortas que migran rápido hacia la superficie con el calor, volviendo quebradizo el vinilo y haciendo que encoja en pocos meses si se expone al sol.",
+        "Usa monomérico únicamente para promociones de rebajas de un mes en escaparates, ferias o decoración interior de paredes. Para cualquier rótulo exterior permanente o vasos lavables, da el salto mínimo a un polimérico como Oracal 651."
+      ],
+      "callout": {
+        "label": "Cómo reconocer un vinilo calandrado al tacto",
+        "text": "Si despegas una esquina y al estirarla suavemente notas resistencia elástica o ves que el borde intenta enrollarse sobre sí mismo con fuerza, estás ante un vinilo calandrado. Un vinilo fundido (Cast) cede suave como una tela fina y apenas opone resistencia."
+      }
+    },
+    {
+      "id": "el-peligro-de-usar-calandrado-en-wrapping",
+      "heading": "Qué ocurre si usas vinilo calandrado en curvas de coche",
+      "level": 2,
+      "paragraphs": [
+        "Muchos rollos económicos de Amazon que se anuncian para coche son en realidad calandrados poliméricos gruesos (120-150 micras). En capós o techos planos funcionan bien, pero si los estiras en el hueco de una matrícula o un retrovisor, la tensión acumulada vencerá al adhesivo en el primer verano."
+      ]
+    },
+    {
+      "id": "resumen-eleccion-rapida",
+      "heading": "Regla rápida para acertar en tu próximo pedido",
+      "level": 2,
+      "paragraphs": [
+        "Elige calandrado monomérico para eventos temporales, calandrado polimérico para rotulación plana, tazas y escaparates duraderos, y vinilo fundido (Cast) siempre que haya curvas 3D o quieras que un vehículo aguante años impecable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cortar vinilo fundido (Cast) en una Cricut o Silhouette?",
+      "answer": "Sí, aunque al ser más fino y blando requiere una cuchilla de 45° muy afilada y poca presión para no cortar el papel respaldo ni levantar las esquinas pequeñas."
+    },
+    {
+      "question": "¿Por qué algunos vinilos de fibra de carbono son calandrados si se venden para coche?",
+      "answer": "Por coste y porque las texturas gruesas en relieve 3D/5D suelen fabricarse laminando capas calandradas. Funcionan bien en capós o molduras interiores, pero exigen post-heating riguroso a 95-100 °C en cualquier borde curvado."
+    },
+    {
+      "question": "¿Cuál dura más sin perder color bajo el sol de verano?",
+      "answer": "El vinilo fundido (Cast) mantiene su pigmentación y flexibilidad entre 7 y 10 años según color, frente a los 4-6 años de un buen polimérico y apenas 1-2 años de un monomérico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vinilos-coches-car-wrapping-amazon",
+    "3m-wrap-film-serie-2080-vinilo-coche-analisis",
+    "mejores-peliculas-ppf-transparente-coche-moto",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

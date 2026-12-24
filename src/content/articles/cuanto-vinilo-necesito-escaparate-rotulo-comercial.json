@@ -1,0 +1,189 @@
+{
+  "id": 144,
+  "slug": "cuanto-vinilo-necesito-escaparate-rotulo-comercial",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "insumos-preparacion-emprendimiento",
+  "title": "¿Cuánto Vinilo Necesito para un Escaparate Comercial o Rótulo?",
+  "metaDescription": "Aprende a medir escaparates con letras de corte, horarios, logos troquelados y franjas al ácido calculando ancho de bobina de 60 o 122 cm.",
+  "primaryKeyword": "cuanto vinilo necesito para escaparate",
+  "secondaryKeywords": [
+    "guia cuanto vinilo necesito para escaparate",
+    "como calcular cuanto vinilo necesito para escaparate",
+    "Oracal 651",
+    "Oracal 8510 Ácido"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver cuanto vinilo necesito para escaparate con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Oracal 651",
+    "Oracal 8510 Ácido"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Vinilo calandrado polimérico (Oracal 651) y vinilo al ácido (Oracal 8510)",
+    "rollWidthsCm": "Bobinas de 30,5 cm, 61 cm (24\") y 122 cm (48\")",
+    "tempOrDurability": "5 a 7 años en exterior; ancho útil real ~3-5 cm menor al de la bobina",
+    "compatibleSurfaces": "Escaparates de vidrio, puertas comerciales, rótulos de dibond/aluminio y metacrilato",
+    "keyAlert": "Descuenta siempre 3 a 4 cm del ancho nominal del rollo por los márgenes de los rodillos del plotter antes de distribuir letras."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para rotular un escaparate comercial con logotipo, texto principal y horario necesitas entre 1,5 y 3 metros lineales de bobina de 61 cm (ancho útil ~57 cm), más un 15 % de margen de seguridad. Si añades una franja continua de privacidad al ácido de 90 cm de altura, calcula exactamente el ancho del cristal más 5 cm por lado.",
+  "verdictBullets": [
+    "En bobinas de 61 cm el ancho máximo de corte sin empalmes ronda los 57-58 cm; en plotters de 30,5 cm el límite útil baja a 29 cm.",
+    "Separar el texto por líneas (nombre arriba, horario abajo) y anidarlas en el software ahorra hasta un 40 % de vinilo frente a cortar el bloque entero.",
+    "Las franjas continuas al ácido (Oracal 8510) se calculan por metro lineal horizontal de cristal, evitando uniones visibles en el centro.",
+    "Calcula siempre la misma cantidad de cinta transfer (papel o transparente) que de vinilo de corte final."
+  ],
+  "products": [
+    {
+      "name": "Oracal 651 (Bobina 61 cm / 30,5 cm)",
+      "badge": "Estándar para Rótulos y Horarios",
+      "bestFor": "Logotipos, textos de ofertas, teléfonos y horarios comerciales en cristal o dibond",
+      "materialOrTech": "PVC polimérico calandrado de 75 micras con adhesivo solvente permanente",
+      "rollSizeOrFormat": "Rollos de 30,5 cm y bobinas de 61 cm × 3 m / 5 m / 10 m",
+      "durabilityOrPower": "Hasta 6 años en exterior (blanco/negro) y 5 años en colores",
+      "priceRange": "18 € - 42 € (según largo y ancho) / $19 - $45 USD",
+      "keySpecs": [
+        "No encoge con el sol directo en escaparates evitando cercos negros de pegamento",
+        "Adhesivo solvente que soporta lluvia y limpieza frecuente de cristales",
+        "Compatible con aplicación en seco y en húmedo para letras grandes"
+      ],
+      "pros": [
+        "Durabilidad real de años en calle sin levantar las puntas de las letras.",
+        "Acabado brillo limpio y opaco incluso con luz interior encendida."
+      ],
+      "cons": [
+        "En vinilo blanco sobre escaparate muy iluminado, si quieres máxima opacidad nocturna conviene combinar con diseño bien contrastado."
+      ],
+      "analysis": "Oracal 651 es la opción más fiable para rotulación comercial porque combina 75 micras estables con un adhesivo solvente que resiste cambios de temperatura en el vidrio. Si solo tienes un plotter de 30,5 cm, puedes dividir el logotipo en piezas independientes y alinearlas en el cristal con cinta de pintor y nivel láser; si tienes un plotter de 60-72 cm, la bobina de 61 cm reduce los empalmes a cero.",
+      "queryES": "Oracal 651 bobina vinilo rotulacion",
+      "queryUS": "Oracal 651 24 inch vinyl roll"
+    },
+    {
+      "name": "Oracal 8510 Efecto Ácido (Etched Glass)",
+      "badge": "Referencia Privacidad Comercial",
+      "bestFor": "Franjas corporativas, despachos, clínicas y peluquerías con efecto cristal chorreado",
+      "materialOrTech": "PVC polimérico translúcido con partículas metálicas de 80 micras",
+      "rollSizeOrFormat": "Rollos de 30,5 cm, 61 cm y 122 cm por metros",
+      "durabilityOrPower": "Hasta 7 años en exterior; acabado plata fino o grueso sin reflejos",
+      "priceRange": "22 € - 55 € / $24 - $59 USD",
+      "keySpecs": [
+        "Aspecto idéntico al vidrio grabado al ácido dejando pasar el 80 % de la luz natural",
+        "Se corta en plotter para calar el logotipo de la tienda en negativo dentro de la franja",
+        "Instalación muy limpia en húmedo para eliminar burbujas en tramos largos"
+      ],
+      "pros": [
+        "Aspecto arquitectónico elegante muy superior al vinilo esmerilado doméstico barato.",
+        "No amarillea ni se despega con el sol directo de la fachada."
+      ],
+      "cons": [
+        "Exige instalación en húmedo cuidadosa si no compras la versión con canales de aire."
+      ],
+      "analysis": "En oficinas, clínicas dentales o tiendas a pie de calle, las franjas de Oracal 8510 permiten mantener la luminosidad del local aportando privacidad a la altura de la vista. Al poder cortarlo en plotter, puedes troquelar el logotipo de la empresa en el centro de la banda para que el cristal transparente forme las letras.",
+      "queryES": "Oracal 8510 vinilo acido cristal",
+      "queryUS": "Oracal 8510 etched glass vinyl"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-escaparate-paso-a-paso",
+      "heading": "Cómo medir el escaparate y descontar márgenes de carpintería",
+      "level": 2,
+      "paragraphs": [
+        "Mide siempre la luz visible del cristal (de goma a goma interior), nunca el marco de aluminio exterior. Si el escaparate tiene dos o tres hojas de vidrio separadas por junquillos, anota el ancho exacto de cada paño y el hueco de separación entre ellos para que ningún texto importante quede partido por un perfil metálico.",
+        "Antes de calcular metros de bobina, recuerda que un rollo de 61 cm no corta 61 cm de alto: los rodillos de presión del plotter ocupan entre 1,5 y 2 cm por cada lado, dejando un ancho útil real de 56-57 cm. En un plotter de 30,5 cm, tu techo de corte seguro es de 28,5-29 cm."
+      ],
+      "table": {
+        "caption": "Consumo orientativo de vinilo según tipo de rotulación en escaparate",
+        "headers": [
+          "Trabajo habitual",
+          "Ancho de bobina",
+          "Metros lineales estimados",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Horario puerta + teléfono + redes (35×45 cm)",
+            "30,5 cm o 61 cm",
+            "0,6 m - 1 m",
+            "Cinta transfer media para no mover letras finas"
+          ],
+          [
+            "Logotipo central (80×50 cm) + subtítulo",
+            "61 cm (útil 57 cm)",
+            "1,2 m - 1,5 m",
+            "Anidar subtítulo debajo ahorra 0,5 m"
+          ],
+          [
+            "Campaña 'Rebajas / Ofertas' (140×45 cm)",
+            "61 cm",
+            "1,6 m - 1,8 m",
+            "Cortar en horizontal a lo largo del rollo"
+          ],
+          [
+            "Franja privacidad al ácido (2 paños de 110×90 cm)",
+            "122 cm (o 90 cm)",
+            "2,4 m (con 5 cm margen/paño)",
+            "Recortar sobrante con margen de 2 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "optimizacion-nesting-letras-corte",
+      "heading": "El truco del nesting para ahorrar hasta un 40 % de bobina en textos largos",
+      "level": 2,
+      "paragraphs": [
+        "Si el diseño del escaparate ocupa 120 cm de ancho por 80 cm de alto con mucho espacio vacío entre el logotipo superior y la línea de teléfono inferior, nunca envíes todo el bloque separado tal cual al plotter: estarías desperdiciando casi medio metro cuadrado de vinilo vacío.",
+        "Agrupa cada palabra o línea por separado en tu programa de corte (Silhouette Studio, SignMaster o Illustrator), acércalas dejando solo 1 cm de margen entre ellas y añade marcas de registro o simplemente mídelas después con cinta métrica y nivel directamente sobre el cristal. Así reduces el consumo de material a casi la mitad."
+      ],
+      "callout": {
+        "label": "No olvides la cinta transfer",
+        "text": "Necesitarás prácticamente los mismos metros cuadrados de papel o cinta transfer que de vinilo cortado. Para letras grandes de escaparate, el papel transfer (tipo R-Tape) es más rígido y fácil de manejar que el transfer plástico transparente."
+      }
+    },
+    {
+      "id": "instalacion-exterior-o-interior-espejo",
+      "heading": "¿Pegado por fuera o en modo espejo por el interior del cristal?",
+      "level": 2,
+      "paragraphs": [
+        "Si el escaparate está a pie de calle en una zona con riesgo de vandalismo o lluvia constante, puedes cortar el vinilo en espejo (horizontal flip) y pegarlo por la cara interior del cristal usando vinilo blanco o de color (el adhesivo de Oracal 651 tiene el mismo color por ambas caras). Ten en cuenta que si el cristal tiene un tintado verdoso grueso, los blancos se verán ligeramente apagados desde la calle; en vidrios oscuros o reflectantes instala siempre por el exterior."
+      ]
+    },
+    {
+      "id": "margen-de-seguridad-presupuesto",
+      "heading": "Cuánto margen extra sumar al presupuestar al cliente",
+      "level": 2,
+      "paragraphs": [
+        "Suma siempre entre un 15 % y un 20 % al metraje neto calculado. Ese colchón cubre la tira inicial de prueba de corte en el plotter, el desperdicio de los márgenes laterales y la repetición de una letra si se rasga o se pega mal durante el montaje en obra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo rotular un escaparate de 1,5 metros usando un plotter doméstico de 30,5 cm?",
+      "answer": "Sí. Aunque el ancho útil del plotter sea de 29 cm, la mayoría de máquinas (como Silhouette Cameo 5 o Cricut con Smart Vinyl) cortan de largo hasta 3 metros seguidos. Si el diseño supera los 29 cm de alto, divídelo por líneas de texto o divide el logotipo en dos franjas horizontales que luego alineas en el cristal."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Oracal 651 y un vinilo de impresión digital para escaparate?",
+      "answer": "Oracal 651 es vinilo de color sólido recortado (solo quedan las letras y formas, dejando ver la tienda a través del cristal). Si el cliente quiere fotografías a todo color o cubrir todo el vidrio opaco, necesitarás vinilo de impresión digital o microperforado."
+    },
+    {
+      "question": "¿Cómo se retira un rótulo viejo del escaparate antes de poner el nuevo?",
+      "answer": "Calienta ligeramente con pistola de calor o secador, levanta con rasqueta de cuchilla plana en ángulo muy tumbado y limpia los restos de pegamento antiguo con alcohol isopropílico o disolvente cítrico antes de medir y pegar el nuevo diseño."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-emprender-vinilo-amazon",
+    "reglas-alineacion-centrado-camisetas-vinilo",
+    "cuanto-vinilo-textil-necesito-para-10-50-100-camisetas",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

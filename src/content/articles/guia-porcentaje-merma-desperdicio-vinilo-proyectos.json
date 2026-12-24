@@ -1,0 +1,200 @@
+{
+  "id": 204,
+  "slug": "guia-porcentaje-merma-desperdicio-vinilo-proyectos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "insumos-preparacion-emprendimiento",
+  "title": "Qué Porcentaje de Desperdicio (Merma) Añadir al Comprar Vinilo",
+  "metaDescription": "Valores reales de merma por tipo de proyecto: 10% en lotes simples, 15% en muebles/ventanas, 20% en paredes con rapport y car wrapping principiante.",
+  "primaryKeyword": "porcentaje desperdicio merma vinilo",
+  "secondaryKeywords": [
+    "guia porcentaje desperdicio merma vinilo",
+    "como calcular porcentaje desperdicio merma vinilo",
+    "Fiskars Base Corte A2",
+    "Oracal 651"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver porcentaje desperdicio merma vinilo con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Fiskars Base Corte A2",
+    "Oracal 651"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Cálculo de merma operativa (HTV textil, rotulación adhesiva, muebles, ventanas y car wrap)",
+    "rollWidthsCm": "Aplicable a bobinas de 30,5 cm, 50 cm, 67,5 cm, 90 cm y 152 cm",
+    "tempOrDurability": "Rango de seguridad real: del 10 % (lotes repetitivos) al 25 % (wrapping principiante)",
+    "compatibleSurfaces": "Camisetas, rótulos, puertas de cocina, mamparas, paredes y carrocerías",
+    "keyAlert": "Comprar los metros matemáticos exactos sin añadir merma te obliga a pedir otro rollo a mitad del proyecto, arriesgándote a que el nuevo lote tenga una ligera variación de tono."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Al comprar vinilo debes añadir un 10 % de merma en lotes repetitivos de camisetas o pegatinas, un 15 % en muebles, encimeras y ventanas para envolver cantos y recortes, y un 20-25 % en paredes con patrón (rapport) o car wrapping si eres principiante para cubrir errores de moldeo.",
+  "verdictBullets": [
+    "En lotes de vinilo textil HTV o stickers en plotter, el 10 % cubre los márgenes de tapete, pruebas de cuchilla y algún error puntual de pelado.",
+    "En muebles y ventanas, el 15 % absorbe los 2-3 cm extra por canto para doblar bordes y el recorte de escuadra en hojas torcidas.",
+    "En vinilos decorativos de pared con dibujo que debe casar (rapport de 30-50 cm), la merma real sube al 20 % porque cada tira desperdicia parte del patrón.",
+    "En car wrapping profesional se calcula un 15 %; si es tu primer coche o pieza compleja (paragolpes), suma un 25-30 % para repetir el paño si hace falta."
+  ],
+  "products": [
+    {
+      "name": "Fiskars Base de Corte Autocicatrizante A2 (Control de Retales)",
+      "badge": "Reduce la Merma a la Mitad",
+      "bestFor": "Escuadrar sobrantes de bobina y aprovechar franjas estrechas para próximos proyectos",
+      "materialOrTech": "Alfombrilla PVC autocicatrizante de 45 x 60 cm con cuadrícula métrica",
+      "rollSizeOrFormat": "Formato A2 (45 x 60 cm)",
+      "durabilityOrPower": "Doble cara resistente para cortes rectos repetitivos",
+      "priceRange": "24 € - 36 € / $22 - $34 USD",
+      "keySpecs": [
+        "Permite medir y recortar retales limpios a 90° en lugar de desecharlos",
+        "Evita cortes torcidos que luego obligan a tirar 5 cm de cabecera en el plotter",
+        "Ideal para organizar stock por tamaños aprovechables"
+      ],
+      "pros": [
+        "Amortiza su precio recuperando metros de vinilo que antes acababan en la basura.",
+        "Protege la mesa y mantiene la precisión de corte."
+      ],
+      "cons": [
+        "Debe guardarse plana lejos de fuentes de calor."
+      ],
+      "analysis": "La diferencia entre un taller con un 10 % de merma real y otro que pierde el 25 % de cada rollo suele estar en cómo trata los sobrantes. Con la base Fiskars A2 y un cortador rotatorio, cada franja sobrante de 10 x 30 cm se escuadra en segundos y pasa a la caja de retales útiles para escudos, iniciales y pruebas de corte.",
+      "queryES": "Fiskars base de corte autocicatrizante A2",
+      "queryUS": "Fiskars self healing cutting mat 18x24"
+    },
+    {
+      "name": "Oracal 651 (Bobinas Económicas de Larga Duración)",
+      "badge": "Referencia para Calcular Costes",
+      "bestFor": "Rotulación exterior, copas, buzones y stickers donde comprar bobina larga reduce el coste por metro",
+      "materialOrTech": "Vinilo PVC calandrado polimérico de 70 micras con adhesivo permanente",
+      "rollSizeOrFormat": "Rollos de 30,5 cm x 3 m, 5 m y 15 m",
+      "durabilityOrPower": "Hasta 6 años en exterior en blanco/negro y 4-5 años en colores",
+      "priceRange": "14 € - 38 € / $13 - $35 USD",
+      "keySpecs": [
+        "Ancho útil real de ~29,2 cm sobre tapete estándar",
+        "Estabilidad dimensional que permite aprovechar el nesting al milímetro",
+        "Fácil reposición de colores estándar con mínima variación de lote"
+      ],
+      "pros": [
+        "Comprar rollos de 5 a 15 metros reduce la merma por finales de bobina.",
+        "Pelado limpio que minimiza piezas dañadas por error."
+      ],
+      "cons": [
+        "Al ser permanente, si pegas mal un rótulo sin agua jabonosa toca repetir la pieza."
+      ],
+      "analysis": "Cuando trabajas con un material fiable y consistente como Oracal 651, la merma por fallos de corte o pelado baja drásticamente. Comprar bobinas de 5 o 10 metros en los colores base (blanco y negro) reduce además las pérdidas de cabecera que sufres cuando compras láminas sueltas de 30 x 30 cm.",
+      "queryES": "Oracal 651 vinilo adhesivo rollo",
+      "queryUS": "Oracal 651 permanent vinyl roll"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-mermas-vinilo",
+      "heading": "Tabla real de porcentaje de merma según tipo de proyecto",
+      "level": 2,
+      "paragraphs": [
+        "No todos los trabajos desperdician lo mismo. Un diseño geométrico repetitivo en plotter aprovecha casi toda la superficie de la bobina, mientras que forrar una cocina con puertas de distintos anchos deja franjas laterales inevitables."
+      ],
+      "table": {
+        "caption": "Porcentaje de desperdicio (merma) recomendado al presupuestar y comprar vinilo",
+        "headers": [
+          "Tipo de proyecto",
+          "Merma recomendada",
+          "Principal causa de desperdicio",
+          "Ejemplo de cálculo real"
+        ],
+        "rows": [
+          [
+            "Camisetas HTV / Stickers (lote)",
+            "10 %",
+            "Márgenes de tapete, pruebas y algún fallo de pelado",
+            "10 m netos -> comprar 11 m"
+          ],
+          [
+            "Muebles, puertas y encimeras",
+            "15 %",
+            "Márgenes de 2-3 cm para envolver cantos + recorte esquinas",
+            "4 m² netos -> comprar 4,6 m²"
+          ],
+          [
+            "Ventanas y mamparas (estático)",
+            "10 - 15 %",
+            "Ajuste de ancho de rollo a hojas distintas",
+            "3 m lineales -> comprar 3,5 m"
+          ],
+          [
+            "Paredes con patrón (rapport)",
+            "20 %",
+            "Descarte superior/inferior para casar el dibujo",
+            "10 m² netos -> comprar 12 m²"
+          ],
+          [
+            "Car wrapping (principiante)",
+            "25 - 30 %",
+            "Solapes, cortes de seguridad y repetición de piezas curvas",
+            "15 m coche -> comprar 19-20 m"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Peligro de cambiar de lote a mitad",
+        "text": "Si te quedas corto por 40 cm y pides otro rollo dos días después, los vinilos de color sólido, metalizados o efecto madera pueden variar ligeramente de tono entre lotes de fabricación (batch). Compra siempre con la merma incluida en un solo pedido."
+      }
+    },
+    {
+      "id": "como-calcular-merma-presupuesto-clientes",
+      "heading": "Cómo incluir la merma en el precio final que cobras al cliente",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos financieros más frecuentes al emprender con vinilo es calcular el coste multiplicando únicamente los centímetros cuadrados del logotipo por el precio del metro cuadrado del rollo.",
+        "Si un rollo de 30,5 cm x 5 m (1,52 m²) te costó 25 €, su coste real no es 16,40 €/m², sino aproximadamente 18,00 €/m² tras sumar el 10 % de merma operativa (y hasta 20 €/m² si el diseño tiene formas irregulares que dejan huecos entre copias). Carga siempre esa merma en tu hoja de escandallo antes de dar presupuesto."
+      ]
+    },
+    {
+      "id": "como-reducir-desperdicio-plotter",
+      "heading": "Cuatro hábitos sencillos para bajar tu desperdicio por debajo del 8 %",
+      "level": 2,
+      "paragraphs": [
+        "Pequeños ajustes en la preparación diaria ahorran varios rollos enteros a final de año:"
+      ],
+      "bullets": [
+        "Agrupa pedidos (Nesting): antes de cortar un solo logo en medio de una lámina nueva, rellena los huecos laterales con nombres pequeños o etiquetas de marca.",
+        "Haz el corte de prueba en 1 x 1 cm en la esquina superior izquierda, nunca en el centro de la lámina.",
+        "Escuadra todos los retales en tu base autocicatrizante y guárdalos clasificados por ancho mínimo útil (ej. tiras de 5-10 cm vs piezas de 15+ cm).",
+        "En muebles y ventanas, dibuja un plano rápido en papel (despiece) para encajar las puertas pequeñas en el sobrante ancho de las puertas grandes."
+      ]
+    },
+    {
+      "id": "merma-en-bobinas-30-vs-50-cm",
+      "heading": "Por qué el ancho de bobina cambia tu porcentaje de merma",
+      "level": 2,
+      "paragraphs": [
+        "Si tu diseño frontal mide 22 cm de ancho y compras bobinas de 30,5 cm, te queda cada metro una tira lateral de 7 cm de ancho que muchas veces acaba desperdiciada. Si tu volumen crece y pasas a un plotter de 60 cm con bobinas de 50 cm, caben dos diseños de 22 cm por fila y el desperdicio lateral baja a apenas 4 cm entre ambos, reduciendo la merma real casi a la mitad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo cobrar al cliente el vinilo sobrante de la merma si es un color raro que no volveré a usar?",
+      "answer": "Sí. Si un cliente pide un vinilo especial (por ejemplo, rosa flúor o cromo dorado) para un solo pedido pequeño y tienes que comprar un rollo entero de 1 o 3 metros, debes repercutir el coste completo del material necesario en el presupuesto o establecer un pedido mínimo."
+    },
+    {
+      "question": "¿Cuánto desperdicia exactamente el margen del tapete en Cricut o Silhouette?",
+      "answer": "Aproximadamente 0,6 a 1 cm por cada borde si aprovechas bien el área máxima de corte (unos 29,2 x 29,2 cm útiles en un tapete de 30,5 x 30,5 cm), lo que supone en torno a un 6-8 % del área total de la lámina."
+    },
+    {
+      "question": "¿Los retales de vinilo textil caducan si los guardo meses?",
+      "answer": "Guardados en plano o enrollados en un sitio fresco, seco y sin sol directo, tanto el vinilo textil PU como el adhesivo se conservan en perfecto estado durante 1 a 2 años sin perder propiedades."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-emprender-vinilo-amazon",
+    "reglas-alineacion-centrado-camisetas-vinilo",
+    "cuanto-vinilo-textil-necesito-para-10-50-100-camisetas",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

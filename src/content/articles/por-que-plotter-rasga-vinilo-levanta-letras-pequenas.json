@@ -1,0 +1,197 @@
+{
+  "id": 29,
+  "slug": "por-que-plotter-rasga-vinilo-levanta-letras-pequenas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plotters-de-corte",
+  "title": "Por Qué Mi Plotter Rasga el Vinilo o Levanta Letras Pequeñas (Solución)",
+  "metaDescription": "Ajusta presión en gramos, velocidad reducida, limpieza de virutas en el portacuchillas y configuración de overcut/offset en Cricut y Silhouette.",
+  "primaryKeyword": "por que plotter rasga vinilo",
+  "secondaryKeywords": [
+    "guia por que plotter rasga vinilo",
+    "como calcular por que plotter rasga vinilo",
+    "Cricut Premium Fine-Point Blade",
+    "Silhouette Cameo 5"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver por que plotter rasga vinilo con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Cricut Premium Fine-Point Blade",
+    "Silhouette Cameo 5"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Diagnóstico de corte en vinilo textil PU/PVC y vinilo adhesivo calandrado",
+    "rollWidthsCm": "Compatible con plotters de 30,5 cm (Cricut, Silhouette Cameo) y bobinas comerciales",
+    "tempOrDurability": "Presión óptima habitual: 105-135 gf en PU estándar | Velocidad recomendada: 3-5 en microtexto",
+    "compatibleSurfaces": "Letras finas (< 8 mm), tipografías serif/script y logotipos con esquinas agudas",
+    "keyAlert": "El 70 % de los desgarros en letras pequeñas no se deben a falta de fuerza, sino a exceso de presión, velocidad alta o virutas de adhesivo atrapadas dentro del portacuchillas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1303,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Tu plotter rasga el vinilo o levanta letras pequeñas por cuatro causas: exceso de presión o cuchilla muy salida, velocidad alta en curvas cerradas, virutas de adhesivo dentro del portacuchillas o un tapete sin agarre. Reduce la velocidad a 3-5, limpia la punta en aluminio y ajusta la presión en tramos de 10 gf.",
+  "verdictBullets": [
+    "Una cuchilla de 45° con restos de pegamento en el rodamiento interno no gira en las esquinas y rasga la lámina.",
+    "Bajar la velocidad a 3 o 4 en Silhouette (o usar ajuste Washi/Intricate Cuts en Cricut) evita que la inercia levante puntos y tildes.",
+    "Si la cuchilla traspasa el liner transparente, el vinilo pierde su base de sujeción y se enrolla alrededor del cabezal.",
+    "Un tapete sucio sin agarre deja vibrar las letras pequeñas justo cuando la cuchilla cambia de dirección."
+  ],
+  "products": [
+    {
+      "name": "Cricut Premium Fine-Point Blade (Pack Repuesto)",
+      "badge": "Repuesto Esencial Cricut",
+      "bestFor": "Recuperar cortes limpios en letras finas de vinilo textil PU y vinilo adhesivo sin marcar el liner",
+      "materialOrTech": "Acero al carburo alemán de 45° diseñado para cortes detallados de larga duración",
+      "rollSizeOrFormat": "Cuchilla compatible con carcasas doradas y plateadas de Cricut Maker y Explore",
+      "durabilityOrPower": "Hasta 3x más vida útil que cuchillas genéricas económicas",
+      "priceRange": "12 € - 18 € / $11 - $17 USD",
+      "keySpecs": [
+        "Filo calibrado para cortar entre 80 y 120 micras sin morder el transportador",
+        "Reduce los tirones en fuentes cursivas menores de 6 mm",
+        "Cambio rápido en 10 segundos presionando el émbolo superior del portacuchillas"
+      ],
+      "pros": [
+        "Mantiene la geometría exacta de la punta, evitando tener que subir la presión artificialmente.",
+        "Evita desgarros en curvas cerradas de logotipos complejos."
+      ],
+      "cons": [
+        "Si se usa sobre purpurina (glitter) o cartulina gruesa pierde el filo para vinilo fino.",
+        "Requiere mantener limpio el portacuchillas original."
+      ],
+      "analysis": "Cuando un plotter Cricut empieza a levantar las esquinas de las letras tras meses de uso, subir la presión en Design Space solo empeora el problema porque aplasta el vinilo contra el liner. Cambiar a una cuchilla Cricut Premium Fine-Point nueva —y reservarla exclusivamente para vinilo— devuelve de inmediato el corte limpio con presión estándar o ligera, protegiendo además el tapete de corte.",
+      "queryES": "Cricut Premium Fine Point Blade cuchilla repuesto",
+      "queryUS": "Cricut Premium Fine-Point Blade replacement"
+    },
+    {
+      "name": "Silhouette Cameo 5 (Control Manual de Velocidad y Overcut)",
+      "badge": "Máximo Control en Microtexto",
+      "bestFor": "Talleres que cortan tipografías pequeñas de 4 a 8 mm y necesitan ajustar fuerza, velocidad y overcut al milímetro",
+      "materialOrTech": "Cabezal compatible con AutoBlade, cuchilla manual de 1 mm y ajuste Line Segment Overcut",
+      "rollSizeOrFormat": "Ancho de corte de 30,5 cm (12\") con tapete estándar o electrostático",
+      "durabilityOrPower": "Ajuste fino de fuerza en 33 niveles y velocidad de 1 a 10",
+      "priceRange": "300 € - 360 € / $299 - $349 USD",
+      "keySpecs": [
+        "Permite activar Line Segment Overcut (0,1 mm) para cerrar perfectamente esquinas sin tirar al pelar",
+        "Velocidad reducible hasta nivel 2-3 para microtextos complejos",
+        "Compatible con tapete electrostático que sujeta el vinilo plano sin pegamento"
+      ],
+      "pros": [
+        "Control total sobre la profundidad de salida de la cuchilla y la aceleración en curvas.",
+        "El overcut configurable evita que las letras se queden unidas por un hilo al pelar."
+      ],
+      "cons": [
+        "Exige realizar un corte de prueba rápido cuando cambias de marca de vinilo."
+      ],
+      "analysis": "La ventaja técnica de Silhouette Cameo 5 frente a plotters totalmente automatizados está en poder separar la fuerza de la velocidad y activar el Line Segment Overcut. Cuando cortas letras de 5 mm en vinilo textil PU, bajar la velocidad a 3 y dejar una profundidad mínima (nivel 2 en AutoBlade) impide que la cuchilla arrastre el poliuretano blando en los giros de 90 grados.",
+      "queryES": "Silhouette Cameo 5 plotter corte",
+      "queryUS": "Silhouette Cameo 5 cutting machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-principales-plotter-rasga-vinilo",
+      "heading": "Por qué ocurre el desgarro: diagnóstico rápido en cuatro pasos",
+      "level": 2,
+      "paragraphs": [
+        "Un plotter de corte no corta como una tijera; arrastra una microcuchilla pivotante que debe girar libremente sobre su eje en cada cambio de ángulo. Si la punta encuentra demasiada resistencia o el vinilo se mueve un milímetro sobre el tapete, la cuchilla engancha el borde del corte anterior y levanta la letra entera.",
+        "Antes de tirar un rollo de vinilo pensando que está defectuoso, revisa de forma ordenada estos cuatro puntos mecánicos en tu máquina."
+      ],
+      "bullets": [
+        "Virutas en el portacuchillas: desenrosca la tapa o presiona el émbolo, sopla el interior y clava la punta suavemente en una bola de papel de aluminio para limpiar restos de pegamento.",
+        "Cuchilla demasiado expuesta: la punta solo debe asomar lo justo para atravesar las 90-100 micras del vinilo, nunca para hacer surcos profundos en el transportador.",
+        "Velocidad excesiva: en textos menores de 10 mm, la fuerza centrífuga del carro en curvas cerradas arranca las letras del liner.",
+        "Tapete sin agarre o vinilo abombado: si el material se levanta al pasar el carro, la cuchilla choca contra el borde en lugar de deslizarse."
+      ]
+    },
+    {
+      "id": "tabla-solucion-problemas-corte",
+      "heading": "Tabla técnica de diagnóstico y ajuste en Cricut y Silhouette",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta tabla de referencia rápida para identificar el síntoma exacto que ves en tu tapete y aplicar la corrección adecuada en el software o en el cabezal."
+      ],
+      "table": {
+        "caption": "Guía de solución según el fallo de corte en vinilo textil y adhesivo",
+        "headers": [
+          "Síntoma en el vinilo",
+          "Causa probable",
+          "Ajuste en Cricut Design Space",
+          "Ajuste en Silhouette Studio"
+        ],
+        "rows": [
+          [
+            "Levanta puntos de la 'i' y tildes",
+            "Velocidad alta y presión excesiva",
+            "Usar perfil 'Washi Sheet' (presión ~90-105 gf)",
+            "Bajar Velocidad a 2-3; Fuerza 7-9"
+          ],
+          [
+            "Rasga esquinas en ángulos rectos",
+            "Portacuchillas sucio o punta mellada",
+            "Limpiar punta en papel aluminio / cambiar cuchilla",
+            "Limpiar capuchón; revisar Offset (0,10 mm)"
+          ],
+          [
+            "Corta el liner transparente de lado a lado",
+            "Cuchilla muy salida o demasiada fuerza",
+            "Cambiar presión de 'Más' a 'Menos'",
+            "Reducir profundidad de cuchilla de 3 a 2"
+          ],
+          [
+            "Las letras no cierran y se arrastran al pelar",
+            "Falta de cierre en el trazo final",
+            "Verificar filo; hacer doble corte suave si es grueso",
+            "Activar Line Segment Overcut (0,1 mm)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Prueba del triángulo antes de cada rollo",
+        "text": "Haz siempre un corte de prueba de un triángulo o cuadrado pequeño (1 cm) en una esquina del material. El corte perfecto debe permitir pelar el interior sin esfuerzo, dejando apenas una marca visual muy tenue sobre el transportador, sin atravesarlo."
+      }
+    },
+    {
+      "id": "configuracion-overcut-offset-letras-pequenas",
+      "heading": "El papel del Offset y el Overcut en tipografías menores de 8 mm",
+      "level": 2,
+      "paragraphs": [
+        "En Silhouette Studio y software profesional de corte, el parámetro Offset compensa la distancia entre el eje central de la cuchilla y su punta afilada (normalmente 0,10 mm para cuchillas de 45°). Si está desactivado o mal configurado, los vértices de letras como 'A', 'V' o 'M' quedan redondeados o sin cerrar.",
+        "Por su parte, el Line Segment Overcut hace que la cuchilla entre y salga 0,1 mm más allá del punto de inicio y fin de cada trazo. Eso corta limpiamente el último hilo de poliuretano que suele unir la letra con el sobrante y evita que arranques la letra entera con el garfio al pelar."
+      ]
+    },
+    {
+      "id": "cuidado-tapete-y-rodillos",
+      "heading": "Cómo evitar que el tapete y los rodillos arruinen el corte",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un tapete StandardGrip pierde adherencia por pelusas de papel o fibras textiles, el vinilo se desliza microscópicamente bajo la presión de la cuchilla. Lávalo con agua tibia y unas gotas de jabón neutro sin alcohol, aclara bien y déjalo secar al aire boca arriba: recuperará hasta el 80 % de su agarre original.",
+        "Por último, revisa los rodillos blancos o de goma de la barra principal: si uno de los extremos del vinilo pasa por debajo de un rodillo sucio o mal encajado en su muesca, el material se abombará en el centro y la cuchilla acabará rasgando la lámina en mitad del diseño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo debo cambiar la cuchilla si corto solo vinilo?",
+      "answer": "En uso doméstico o taller pequeño, una cuchilla de carburo de 45° dura entre 3 y 6 meses cortando exclusivamente vinilo PU y adhesivo. Si notas que necesitas subir la presión cada semana para lograr el mismo resultado, la punta ya está mellada."
+    },
+    {
+      "question": "¿Sirve el truco de clavar la cuchilla en una bola de papel de aluminio?",
+      "answer": "Sí, pero solo para limpiar restos de pegamento y microvirutas adheridas al filo (no afila el metal). Clava la punta suavemente 15 o 20 veces en una bola compacta de aluminio y verás cómo vuelve a girar sin atascos."
+    },
+    {
+      "question": "¿Qué tamaño mínimo de letra puedo cortar en vinilo textil sin que se levante?",
+      "answer": "Con vinilo PU de buena calidad (como Siser EasyWeed), cuchilla limpia y velocidad baja, puedes cortar letras limpias de hasta 4 o 5 mm de altura. Por debajo de 4 mm, el adhesivo del propio vinilo tiene poca superficie de agarre y conviene simplificar la fuente o pasar a DTF."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plotters-corte-vinilo-calidad-precio",
+    "cricut-maker-4-analisis-opiniones",
+    "cricut-joy-xtra-analisis-opiniones",
+    "mejores-prensas-termicas-camisetas-vinilo"
+  ]
+}

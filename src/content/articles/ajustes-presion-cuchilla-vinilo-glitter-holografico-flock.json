@@ -1,0 +1,204 @@
+{
+  "id": 153,
+  "slug": "ajustes-presion-cuchilla-vinilo-glitter-holografico-flock",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plotters-de-corte",
+  "title": "Ajustes de Corte para Vinilo Glitter, Holográfico, Puff y Flock",
+  "metaDescription": "Tabla de presión orientativa, velocidad y número de pasadas en Cricut y Silhouette para materiales gruesos que no cortan en modo estándar.",
+  "primaryKeyword": "ajustes corte vinilo glitter holografico",
+  "secondaryKeywords": [
+    "guia ajustes corte vinilo glitter holografico",
+    "como calcular ajustes corte vinilo glitter holografico",
+    "Siser Glitter HTV",
+    "Cricut Deep-Point Blade"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver ajustes corte vinilo glitter holografico con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Siser Glitter HTV",
+    "Cricut Deep-Point Blade"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Parámetros de corte para vinilos especiales de alto espesor (150-500 micras)",
+    "rollWidthsCm": "Compatible con tapete StandardGrip o StrongGrip según rigidez",
+    "tempOrDurability": "Cuchilla 45° estándar o 60° (Deep-Point) | 1 a 2 pasadas según densidad",
+    "compatibleSurfaces": "Cricut Maker/Explore, Silhouette Cameo 4/5 y plotters de escritorio",
+    "keyAlert": "No aumentes la presión al máximo de golpe: en vinilos gruesos como Glitter o Flock es mucho más limpio hacer 2 pasadas con fuerza media que 1 pasada forzada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Los vinilos especiales como Glitter (325 micras) o Flock (500 micras) fallan con el ajuste estándar porque su capa decorativa es mucho más gruesa que un PU normal. Para cortarlos limpio, reduce la velocidad, sube la presión entre 220 y 320 gf (o fuerza 18-28 en Silhouette) y activa doble pasada.",
+  "verdictBullets": [
+    "Haz siempre un corte de prueba pequeño (un triángulo de 1 cm con un círculo dentro) en una esquina antes de lanzar el diseño completo.",
+    "En vinilo Glitter, las partículas metálicas desgastan rápido el filo: dedica una cuchilla exclusiva para glitter y otra para PU liso.",
+    "Para Flock (terciopelo) o Glitter grueso superior a 350 micras, cambia a una cuchilla de ángulo más agudo de 60° (Deep-Point) para evitar arrastres en curvas.",
+    "Reduce la velocidad de corte en materiales holográficos rígidos para que la cuchilla no patine ni levante esquinas agudas."
+  ],
+  "products": [
+    {
+      "name": "Siser Glitter HTV (Vinilo Purpurina 325 micras)",
+      "badge": "Referencia en Vinilo Grueso",
+      "bestFor": "Comprobar ajustes de corte en vinilos texturizados de purpurina sin desprendimiento de escarcha",
+      "materialOrTech": "Película de poliuretano/poliéster encapsulada con partícula brillante (~325 micras)",
+      "rollSizeOrFormat": "Rollos de 30,5 cm y 50 cm / Láminas surtidas",
+      "durabilityOrPower": "Resiste múltiples lavados sin perder brillo; requiere corte firme",
+      "priceRange": "22 € - 38 € / $19 - $34 USD",
+      "keySpecs": [
+        "Espesor aproximado de 325 micras frente a las 90 micras de un EasyWeed normal",
+        "Transportador transparente ligeramente más rígido para soportar mayor presión de cuchilla",
+        "Admite corte con cuchilla de 45° nueva o cuchilla de 60° para ángulos cerrados",
+        "Fácil pelado cuando el corte atraviesa limpiamente la base del adhesivo"
+      ],
+      "pros": [
+        "No se deshilacha ni suelta purpurina sobre el tapete al cortar.",
+        "Liner resistente que aguanta presiones altas sin cortarse por completo.",
+        "Acabado muy limpio en letras medianas y grandes."
+      ],
+      "cons": [
+        "Desgasta el filo de las cuchillas estándar más rápido que el vinilo liso.",
+        "No es apto para tipografías muy finas menores de 8 mm."
+      ],
+      "analysis": "Siser Glitter HTV es el mejor ejemplo de por qué el ajuste predeterminado de 'Everyday Iron-On' se queda corto. Con 325 micras de espesor y partículas minerales encapsuladas, una cuchilla estándar a 120 gramos apenas araña la superficie. Subiendo la fuerza a unos 240-260 gf en Cricut (o profundidad 3-4 y fuerza 20-24 en Silhouette Cameo) y manteniendo la cuchilla dedicada solo a materiales abrasivos, obtienes bordes definidos que se pelan de una pieza.",
+      "queryES": "Siser Glitter HTV vinilo",
+      "queryUS": "Siser Glitter HTV roll"
+    },
+    {
+      "name": "Cricut Deep-Point Blade + Housing (Cuchilla 60°)",
+      "badge": "Cuchilla Recomendada para Flock y Gruesos",
+      "bestFor": "Cortar vinilo Flock grueso, imán imprimible, goma EVA fina y materiales de más de 0,4 mm",
+      "materialOrTech": "Cuchilla de carburo de acero con ángulo pronunciado de 60° y carcasa negra",
+      "rollSizeOrFormat": "Compatible con Cricut Maker, Maker 3/4, Explore 3/4 y anteriores",
+      "durabilityOrPower": "Mayor vida útil en materiales densos y fibrosos que la punta de 45°",
+      "priceRange": "18 € - 29 € / $16 - $26 USD",
+      "keySpecs": [
+        "Ángulo de corte más vertical (60°) que reduce la fricción lateral en láminas gruesas",
+        "Carcasa negra diferenciada para no mezclarla con la cuchilla fina estándar",
+        "Ideal para vinilo flocado (terciopelo) de 400-500 micras y cartulinas pesadas",
+        "Minimiza los tirones en esquinas de 90 grados"
+      ],
+      "pros": [
+        "Corta materiales densos en menos pasadas sin desgarrar fibras.",
+        "Prolonga la vida de tu cuchilla estándar de 45° al no forzarla con glitter o flock.",
+        "Fácil cambio rápido en la abrazadera B de Cricut."
+      ],
+      "cons": [
+        "No es necesaria para vinilo PU normal ni Oracal 651.",
+        "En trazos diminutos muy finos, una cuchilla de 45° nueva sigue siendo más ágil."
+      ],
+      "analysis": "La cuchilla Deep-Point de 60° es el accesorio que marca la diferencia cuando pasas de vinilos finos a materiales especiales como el Flock aterciopelado o láminas imantadas. Mientras la hoja estándar de 45° tiende a empujar las fibras gruesas hacia adelante en las curvas cerradas, el ángulo más agudo de 60° penetra limpiamente y reduce la resistencia de avance.",
+      "queryES": "Cricut Deep Point Blade cuchilla",
+      "queryUS": "Cricut Deep Point Blade housing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-ajustes-corte-vinilos-especiales",
+      "heading": "Tabla orientativa de ajustes en Cricut y Silhouette por tipo de vinilo",
+      "level": 2,
+      "paragraphs": [
+        "Cada cuchilla pierde filo con el uso, por lo que ningún ajuste universal sustituye al corte de prueba. Aun así, estos valores sirven como punto de partida fiable para los cuatro vinilos especiales que más problemas dan en plotter:"
+      ],
+      "table": {
+        "caption": "Parámetros de partida en Cricut Design Space y Silhouette Studio",
+        "headers": [
+          "Tipo de vinilo",
+          "Grosor típico",
+          "Cricut (Ajuste / Presión)",
+          "Silhouette (Cuchilla / Fuerza / Vel.)",
+          "Pasadas"
+        ],
+        "rows": [
+          [
+            "Holográfico (Adhesivo / HTV)",
+            "110 - 150 µm",
+            "Holographic Vinyl / ~160-190 gf",
+            "Cuchilla 2-3 / Fuerza 14-18 / Vel. 4",
+            "1 pasada"
+          ],
+          [
+            "Puff 3D (Vinilo hinchable)",
+            "130 - 160 µm",
+            "Everyday Iron-On (Más) / ~150-175 gf",
+            "Cuchilla 2-3 / Fuerza 12-16 / Vel. 5",
+            "1 pasada"
+          ],
+          [
+            "Glitter HTV (Purpurina)",
+            "300 - 350 µm",
+            "Glitter Iron-On / ~240-270 gf",
+            "Cuchilla 3-4 / Fuerza 20-25 / Vel. 4",
+            "1 o 2 pasadas"
+          ],
+          [
+            "Flock (Terciopelo textil)",
+            "450 - 520 µm",
+            "Flock / ~280-320 gf (cuchilla 60°)",
+            "Cuchilla 4-5 / Fuerza 24-30 / Vel. 3",
+            "2 pasadas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-usar-doble-pasada-en-lugar-de-fuerza-bruta",
+      "heading": "Por qué es mejor bajar la fuerza y activar 2 pasadas en materiales gruesos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un vinilo Glitter o Flock no termina de cortar, el impulso habitual es subir la fuerza al máximo. Sin embargo, aplicar 350 gf de golpe hace que la punta de la cuchilla se hunda demasiado en el primer milímetro, arrastrando el material, levantando las esquinas del tapete o cortando el transportador transparente trasero.",
+        "La técnica profesional consiste en usar una presión media-alta acompañada de 2 pasadas (2x). En la primera pasada la cuchilla marca y corta la mitad superior de la capa; en la segunda pasada atraviesa el adhesivo restante sin deformar el trazo ni arruinar el liner."
+      ]
+    },
+    {
+      "id": "particularidades-holografico-puff-y-flock",
+      "heading": "Trucos específicos para Holográfico, Puff 3D y Flock",
+      "level": 2,
+      "paragraphs": [
+        "Cada uno de estos acabados reacciona de forma distinta bajo los rodillos del plotter:"
+      ],
+      "bullets": [
+        "Vinilo Holográfico: su película de poliéster es más rígida y resbaladiza que el PVC. En Silhouette, asegura bien las esquinas del tapete con cinta de carrocero para que no se desplace y baja la velocidad a 3 o 4.",
+        "Vinilo Puff 3D: antes de planchar es un vinilo fino y algo gomoso; no lo cortes demasiado profundo o las letras se separarán al hincharse con el calor.",
+        "Vinilo Flock: su capa superior de fibras textiles suelta pelusa dentro de la carcasa de la cuchilla. Sopla o limpia la punta con un pincel seco tras cada lote grande."
+      ],
+      "callout": {
+        "label": "Dos cuchillas, cero disgustos",
+        "text": "Si cortas mucho Glitter, marca la carcasa de esa cuchilla con un trozo de cinta de color y úsala solo para purpurina y metálicos. El polvo brillante embota el filo rápidamente y luego te arruinará los cortes finos en vinilo PU liso."
+      }
+    },
+    {
+      "id": "sujecion-en-tapete-y-tamano-minimo",
+      "heading": "Tapete recomendado y tamaño mínimo de letra en acabados gruesos",
+      "level": 2,
+      "paragraphs": [
+        "En materiales gruesos como Glitter o Flock, el tapete azul (LightGrip) no tiene fuerza suficiente para sujetar la lámina cuando el carro cambia de dirección bruscamente. Utiliza un tapete verde (StandardGrip) limpio y en buen estado, y evita diseñar tipografías menores de 10-12 mm de alto o trazos de menos de 2 mm de grosor, ya que el espesor del propio material impide pelar detalles diminutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Cricut corta el Glitter bien en unas zonas y en otras no?",
+      "answer": "Suele deberse a un tapete con zonas gastadas sin adherencia (el vinilo se levanta milímetros al pasar el carro), restos de pelusa en la punta de la cuchilla o un diseño colocado justo en el borde del tapete donde la presión es algo menor."
+    },
+    {
+      "question": "¿Puedo cortar vinilo Glitter en una Cricut Joy?",
+      "answer": "Sí, la Cricut Joy admite Glitter Iron-On usando su cuchilla estándar en buen estado, aunque al tener menor fuerza máxima que una Maker conviene activar siempre una segunda pasada si notas que cuesta pelar."
+    },
+    {
+      "question": "¿Se corta en espejo el vinilo Flock y el Puff?",
+      "answer": "Sí. Tanto el Flock como el Puff y el Glitter HTV son vinilos textiles termoadhesivos: se colocan con el lado brillante/liso del transportador hacia abajo sobre el tapete y se cortan siempre en modo espejo (Mirror)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plotters-corte-vinilo-calidad-precio",
+    "cricut-maker-4-analisis-opiniones",
+    "cricut-joy-xtra-analisis-opiniones",
+    "mejores-prensas-termicas-camisetas-vinilo"
+  ]
+}

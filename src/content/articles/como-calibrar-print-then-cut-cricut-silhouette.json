@@ -1,0 +1,199 @@
+{
+  "id": 57,
+  "slug": "como-calibrar-print-then-cut-cricut-silhouette",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plotters-de-corte",
+  "title": "Cómo Calibrar el Print Then Cut en Cricut y Marcas de Registro en Cameo",
+  "metaDescription": "Solución paso a paso cuando tus stickers salen cortados desplazados: luz ambiental, papel brillante con cinta mate y hoja de calibración.",
+  "primaryKeyword": "calibrar print then cut cricut silhouette",
+  "secondaryKeywords": [
+    "guia calibrar print then cut cricut silhouette",
+    "como calcular calibrar print then cut cricut silhouette",
+    "Cricut Joy Xtra",
+    "Silhouette Cameo 5"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver calibrar print then cut cricut silhouette con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Cricut Joy Xtra",
+    "Silhouette Cameo 5"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Calibración óptica de corte sobre impresión (Print Then Cut)",
+    "rollWidthsCm": "Hojas A4 (21 x 29,7 cm) y Carta US (21,6 x 27,9 cm)",
+    "tempOrDurability": "Tolerancia de desvío tras calibrar: menor a 0,3 mm",
+    "compatibleSurfaces": "Vinilo imprimible mate, papel fotográfico brillante y vinilo laminado",
+    "keyAlert": "Nunca imprimas con 'Ajustar a página' (Fit to Page) en tu impresora: debes imprimir siempre al 100 % de escala real o el corte saldrá desplazado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1347,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para corregir un corte desplazado en Print Then Cut, ejecuta primero la hoja de calibración oficial en papel normal (nunca en vinilo) desde Design Space o ajusta el offset en Silhouette Studio. Si el plotter no lee las marcas de registro sobre papel brillante o laminado, cubre únicamente las líneas negras de registro con cinta adhesiva mate tipo Scotch Magic y reduce la luz directa sobre el carro.",
+  "verdictBullets": [
+    "Imprimir al 100 % sin escalado automático evita que el plotter busque las marcas fuera de su coordenada real.",
+    "El sensor óptico falla con reflejos directos: cierra la tapa superior o apaga lámparas cenitales fuertes durante el escaneo.",
+    "En vinilos imprimibles glossy o con laminado protector en frío, la cinta adhesiva mate sobre las marcas negras elimina el brillo especular.",
+    "Colocar la hoja alineada exactamente en la esquina superior izquierda (marca 0,0) del tapete evita giros angulares en el corte."
+  ],
+  "products": [
+    {
+      "name": "Cricut Joy Xtra",
+      "badge": "Compacta para Stickers A4",
+      "bestFor": "Creadores de pegatinas y etiquetas que trabajan en formato A4/Carta sin ocupar espacio",
+      "materialOrTech": "Plotter compacto con sensor Print Then Cut mejorado para tamaño A4 y Carta",
+      "rollSizeOrFormat": "Ancho útil de 21,6 cm (8,5\"); admite hojas A4 y Smart Materials estrechos",
+      "durabilityOrPower": "Cuchilla de punta fina para vinilo imprimible, adhesivo y HTV",
+      "priceRange": "199 € - 249 € / $179 - $199 USD",
+      "keySpecs": [
+        "Sensor óptico actualizado que lee marcas sobre cartulinas claras y vinilos imprimibles",
+        "Tamaño reducido ideal para escritorios pequeños dedicados a papelería",
+        "Calibración guiada en 3 pasos dentro de Cricut Design Space"
+      ],
+      "pros": [
+        "Muy precisa tras ejecutar una sola calibración inicial en hoja A4.",
+        "Ocupa menos de la mitad que una Maker o Cameo sobre la mesa.",
+        "Buen manejo del vinilo imprimible laminado aplicando el truco de la cinta mate."
+      ],
+      "cons": [
+        "Limitada a 21,6 cm de ancho; no sirve para rollos estándar de 30,5 cm.",
+        "Depende de Cricut Design Space y conexión activa."
+      ],
+      "analysis": "La Cricut Joy Xtra nació precisamente para democratizar el Print Then Cut en formato A4 y Carta sin tener que comprar una máquina grande. Su sensor óptico lee las cuatro esquinas de registro con mayor tolerancia a reflejos que los modelos Explorer antiguos, logrando cortes muy centrados alrededor de pegatinas con borde blanco (offset) cuando se calibra correctamente. Es una herramienta práctica para tiradas pequeñas de stickers y etiquetas de packaging.",
+      "queryES": "Cricut Joy Xtra plotter stickers",
+      "queryUS": "Cricut Joy Xtra cutting machine"
+    },
+    {
+      "name": "Silhouette Cameo 5",
+      "badge": "Control Manual de Registro",
+      "bestFor": "Talleres de pegatinas que necesitan leer marcas manualmente cuando falla el escaneo automático",
+      "materialOrTech": "Sensor óptico láser con ajuste manual de punto de origen desde Silhouette Studio",
+      "rollSizeOrFormat": "30,5 cm (12\") de ancho compatible con hojas A4, A3 (cortadas) y Carta",
+      "durabilityOrPower": "Permite ajustar grosor, longitud e inset de marcas de registro al milímetro",
+      "priceRange": "320 € - 360 € / $300 - $349 USD",
+      "keySpecs": [
+        "Lectura manual de la marca cuadrada superior izquierda mediante las flechas del software",
+        "Personalización del grosor de las líneas de registro para mejorar el contraste",
+        "Compatible con tapete de baja adherencia (LightGrip) para no curvar papel fotográfico"
+      ],
+      "pros": [
+        "Si falla la lectura automática, puedes guiar el láser manualmente hasta el cuadrado negro.",
+        "Aprovecha mejor el área imprimible de la hoja al reducir el inset de las marcas.",
+        "Calibración de distancia y desplazamiento en eje X/Y independiente."
+      ],
+      "cons": [
+        "Requiere revisar que el tamaño de página del software coincida con el driver de la impresora.",
+        "Más voluminosa si solo imprimes hojas A4."
+      ],
+      "analysis": "Silhouette Studio ofrece un control mucho más granular sobre las marcas de registro que cualquier alternativa de consumo. Puedes engrosar las líneas hasta 1 mm para facilitar la lectura en papeles texturizados o, si un vinilo holográfico confunde al láser, tomar el control manual con las flechas direccionales y situar el cabezal justo encima del cuadrado de origen. Bien calibrada en sus ejes X e Y, mantiene cortes concéntricos incluso en lotes de varias decenas de hojas.",
+      "queryES": "Silhouette Cameo 5 plotter",
+      "queryUS": "Silhouette Cameo 5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calibrar-print-then-cut-cricut",
+      "heading": "Cómo calibrar el Print Then Cut en Cricut Design Space paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Cuando tus pegatinas salen desplazadas hacia arriba, abajo o un lateral, el problema casi nunca es el diseño: es un desajuste entre la posición del sensor óptico y la punta de la cuchilla. Para corregirlo, abre el menú principal de Cricut Design Space, entra en 'Calibración' y selecciona 'Imprimir luego cortar'.",
+        "Imprime la hoja de prueba en papel normal de 80 gramos asegurando que tu impresora esté configurada al 100 % de tamaño real. Colócala bien alineada en la esquina superior izquierda del tapete LightGrip y sigue estos pasos:"
+      ],
+      "bullets": [
+        "Corte básico inicial: la máquina corta el cuadrado central pequeño. Sin descargar el tapete, comprueba si la cuchilla tocó la línea negra por los cuatro lados.",
+        "Calibración fina (números y letras): observa la cuadrícula impresa y elige el número superior (eje horizontal) y la letra lateral (eje vertical) donde el corte quede exactamente en el centro de la línea.",
+        "Confirmación final: Cricut realizará un corte alrededor del rectángulo grande exterior. Si toca el borde negro de manera uniforme, pulsa 'Guardar calibración'; si no, repite el ajuste fino una vez más."
+      ]
+    },
+    {
+      "id": "calibrar-marcas-registro-silhouette",
+      "heading": "Calibración de distancia y marcas de registro en Silhouette Studio",
+      "level": 2,
+      "paragraphs": [
+        "En Silhouette Cameo, el desfase suele tener dos orígenes: configuración de tamaño de página distinta entre Silhouette Studio y el controlador de la impresora (por ejemplo, Carta US frente a A4), o un ligero desvío físico del sensor óptico.",
+        "Para calibrar el cabezal, pulsa con el botón derecho en la pestaña 'Enviar' y abre el panel de 'Calibración'. Imprime la página de prueba con las cruces, cárgala en el tapete y ejecuta la prueba. Si los cortes no coinciden con las líneas impresas, mide con una regla milimetrada cuántos milímetros se desvía en el eje X y en el eje Y e introduce la corrección en los deslizadores de ajuste."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de laminar",
+        "text": "Si proteges tus pegatinas con lámina adhesiva transparente en frío, recorta la lámina de modo que cubra solo los dibujos y deje las marcas negras de registro al descubierto. El sensor leerá mucho más rápido."
+      }
+    },
+    {
+      "id": "tabla-fallos-soluciones-registro",
+      "heading": "Tabla de fallos frecuentes en marcas de registro y soluciones rápidas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de errores de lectura no indican una avería del plotter, sino interferencias ópticas o errores de impresión. Consulta esta tabla de diagnóstico antes de repetir hojas enteras:"
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de errores de lectura y corte desplazado en Print Then Cut",
+        "headers": [
+          "Síntoma en el plotter",
+          "Causa técnica real",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Error: 'No se detectan marcas de registro'",
+            "Reflejo sobre papel glossy, holográfico o laminado",
+            "Pega cinta adhesiva mate (Scotch Magic) sobre las marcas negras"
+          ],
+          [
+            "El escaneo falla solo bajo luz intensa",
+            "Iluminación cenital o solar que satura el fotodiodo",
+            "Cierra la tapa del plotter o apaga la lámpara directa"
+          ],
+          [
+            "Corte perfecto arriba pero desplazado abajo",
+            "Impresora configurada en 'Ajustar a página' (96-98 %)",
+            "Configura impresión al 100 % / Tamaño real sin márgenes"
+          ],
+          [
+            "Corte inclinado en diagonal",
+            "Hoja torcida en el tapete o tapete sin adherencia",
+            "Alinea a 0,0 y sujeta bordes con cinta de pintor"
+          ],
+          [
+            "La cuchilla corta fuera del borde blanco",
+            "Sensor descalibrado o desgaste tras cambio de cuchilla",
+            "Ejecuta la hoja de calibración oficial en papel normal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consejos-tapete-papel-imprimible",
+      "heading": "Cuidados del tapete y del cabezal para mantener la precisión",
+      "level": 2,
+      "paragraphs": [
+        "Un vinilo imprimible grueso de 120 a 150 micras con laminado protector puede curvarse ligeramente por la humedad de la tinta. Si las esquinas se levantan durante el corte, el cabezal arrastra la hoja y pierde el registro aunque la lectura inicial fuera perfecta.",
+        "Usa siempre un tapete LightGrip (azul) limpio o un StandardGrip con adherencia moderada, pasa un rodillo brayer por encima antes de cargar y asegura las cuatro esquinas con tiras finas de cinta de carrocero fuera de las marcas negras."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que volver a calibrar el Print Then Cut?",
+      "answer": "No es necesario calibrar antes de cada proyecto. Hazlo la primera vez que uses el plotter, después de actualizar el firmware o el software principal, y siempre que cambies el portacuchillas o notes un desplazamiento superior a 0,5 mm."
+    },
+    {
+      "question": "¿Por qué el truco de la cinta mate sobre las marcas negras funciona tan bien?",
+      "answer": "Los papeles fotográficos brillantes y los vinilos laminados reflejan la luz blanca del sensor óptico, impidiendo que distinga el contraste entre el fondo blanco y la tinta negra. La cinta mate difumina ese reflejo especular y devuelve un contraste limpio sin alterar la posición de la marca."
+    },
+    {
+      "question": "¿Puedo imprimir en impresora láser o tiene que ser de inyección de tinta?",
+      "answer": "Puedes usar cualquiera de las dos siempre que el papel o vinilo imprimible sea compatible con tu tecnología (inkjet o láser). Eso sí, asegúrate de que la tinta negra de las marcas de registro quede bien densa y no en modo borrador para que el sensor la detecte a la primera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plotters-corte-vinilo-calidad-precio",
+    "cricut-maker-4-analisis-opiniones",
+    "cricut-joy-xtra-analisis-opiniones",
+    "mejores-prensas-termicas-camisetas-vinilo"
+  ]
+}

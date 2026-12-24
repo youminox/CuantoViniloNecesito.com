@@ -1,0 +1,205 @@
+{
+  "id": 59,
+  "slug": "vinilo-textil-vs-sublimacion-vs-serigrafia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vinilo-textil-htv",
+  "title": "Vinilo Textil vs Sublimación vs Serigrafía: Comparativa para Emprendedores",
+  "metaDescription": "Qué técnica elegir según color de camiseta, composición del tejido (algodón vs poliéster), inversión inicial y volumen de pedido.",
+  "primaryKeyword": "vinilo textil vs sublimacion vs serigrafia",
+  "secondaryKeywords": [
+    "guia vinilo textil vs sublimacion vs serigrafia",
+    "como calcular vinilo textil vs sublimacion vs serigrafia",
+    "Cricut EasyPress 3",
+    "Cricut Infusible Ink"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver vinilo textil vs sublimacion vs serigrafia con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Cricut EasyPress 3",
+    "Cricut Infusible Ink"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Comparativa de técnicas de estampación textil: HTV, Sublimación y Serigrafía",
+    "rollWidthsCm": "Producción unitaria (1-15 uds) vs lotes medios (15-50 uds) vs tiradas altas (+100 uds)",
+    "tempOrDurability": "HTV (150 °C, +40 lavados) | Sublimación (190-200 °C, permanente) | Serigrafía (tinta curada, +60 lavados)",
+    "compatibleSurfaces": "Algodón 100%, poliéster blanco/claro y mezclas textiles",
+    "keyAlert": "La sublimación tradicional NO funciona sobre algodón ni sobre camisetas negras: la tinta se vuelve invisible o se cae en el primer lavado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "El vinilo textil (HTV) es la opción más rentable para lotes de 1 a 30 camisetas en cualquier color y tejido, incluido algodón negro. La sublimación exige poliéster blanco o claro, pero ofrece tacto cero y costes mínimos a todo color. La serigrafía solo compensa a partir de 40-50 unidades iguales por el coste de pantallas.",
+  "verdictBullets": [
+    "Vinilo textil (HTV): admite algodón 100 %, poliéster y mezclas en cualquier color, con inversión inicial moderada (plotter + plancha).",
+    "Sublimación: perfecta para diseños fotográficos y degradados sin tacto, pero limitada a tejidos blancos o claros con al menos 65-70 % de poliéster.",
+    "Serigrafía: el coste por camiseta cae en picado en tiradas de más de 50 unidades con 1 a 3 tintas planas, pero preparar fotolitos y pantallas no es rentable para piezas sueltas.",
+    "Muchos talleres combinan vinilo textil y sublimación usando la misma prensa térmica para cubrir tanto algodón oscuro como poliéster deportivo."
+  ],
+  "products": [
+    {
+      "name": "Cricut EasyPress 3",
+      "badge": "Válida para HTV y Sublimación",
+      "bestFor": "Emprendedores que arrancan con vinilo textil y quieren explorar también transferencias por sublimación en casa",
+      "materialOrTech": "Plancha térmica de placa cerámica con control preciso hasta 205 °C y app guiada",
+      "rollSizeOrFormat": "Modelos de 23×23 cm (9×9\") y 30×25 cm (12×10\")",
+      "durabilityOrPower": "Hasta 205 °C estables, suficiente para HTV (150 °C) y Cricut Infusible Ink (195-205 °C)",
+      "priceRange": "159 € - 249 € / $149 - $229 USD",
+      "keySpecs": [
+        "Alcanza los 205 °C reales necesarios para activar tintas de sublimación",
+        "Distribución homogénea del calor para evitar zonas pálidas en bordes",
+        "Compatible con tapetes térmicos Cricut para trabajar en cualquier escritorio"
+      ],
+      "pros": [
+        "Sirve tanto para aplicar vinilo textil PU como láminas de sublimación.",
+        "Ocupa muy poco espacio en comparación con un pulpo de serigrafía."
+      ],
+      "cons": [
+        "No sustituye a una prensa neumática o automática en pedidos de más de 30 prendas.",
+        "La presión manual exige firmeza constante durante los 40-60 s de la sublimación."
+      ],
+      "analysis": "Si estás empezando y aún no sabes si tu catálogo tirará más hacia el algodón personalizado con vinilo o hacia las camisetas deportivas sublimadas, una plancha térmica capaz de llegar a 205 °C como la Cricut EasyPress 3 te abre ambas puertas sin duplicar maquinaria. Para vinilo textil trabaja sobrada a 150 °C en 15 segundos, y para sublimación alcanza la temperatura crítica de gasificación de la tinta sin perder estabilidad en el centro de la placa.",
+      "queryES": "Cricut EasyPress 3",
+      "queryUS": "Cricut EasyPress 3"
+    },
+    {
+      "name": "Cricut Infusible Ink (Láminas de Transferencia)",
+      "badge": "Sublimación Sin Impresora",
+      "bestFor": "Probar la sublimación de tacto cero en camisetas de poliéster claro cortando directamente con plotter",
+      "materialOrTech": "Láminas sólidas pre-tintadas de sublimación listas para cortar en plotter",
+      "rollSizeOrFormat": "Hojas de 30,5 × 30,5 cm (2 o 4 unidades por pack)",
+      "durabilityOrPower": "Se fusiona en la fibra del poliéster; no se agrieta ni se despega nunca",
+      "priceRange": "12 € - 22 € / $10 - $18 USD",
+      "keySpecs": [
+        "No requiere comprar impresora de sublimación ni tintas especiales",
+        "Compatible con camisetas Cricut de poliéster, bolsas tote claras y posavasos cerámicos",
+        "Colores vibrantes tras el planchado a 195-205 °C durante 40-60 segundos"
+      ],
+      "pros": [
+        "Acabado profesional completamente integrado en el tejido, sin relieve al tacto.",
+        "Permite ofrecer estampados multicolor o estampados tipo acuarela con solo tu plotter."
+      ],
+      "cons": [
+        "Coste por lámina muy superior al papel de sublimación impreso en casa.",
+        "No funciona sobre camisetas de algodón 100 % ni prendas oscuras."
+      ],
+      "analysis": "Cricut Infusible Ink es el puente perfecto para entender las diferencias reales entre el vinilo textil y la sublimación sin invertir en una impresora dedicada. Al cortarlo en tu plotter igual que un HTV y plancharlo a 205 °C sobre una camiseta de poliéster blanco, ves de inmediato por qué la sublimación enamora por su tacto cero, pero también compruebas su límite estricto: en cuanto la tela es de algodón o tiene color oscuro, la tinta no se fija.",
+      "queryES": "Cricut Infusible Ink laminas",
+      "queryUS": "Cricut Infusible Ink transfer sheets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-tecnica-comparativa",
+      "heading": "Tabla comparativa: Vinilo Textil vs Sublimación vs Serigrafía",
+      "level": 2,
+      "paragraphs": [
+        "Cada técnica responde a un tipo de pedido distinto. Intentar cubrir pedidos de 200 camisetas a un color con vinilo textil te hará perder horas pelando material, igual que montar una pantalla de serigrafía para tres camisetas personalizadas destruirá tu margen de beneficio.",
+        "Esta matriz resume los criterios decisivos antes de invertir en maquinaria:"
+      ],
+      "table": {
+        "caption": "Comparativa técnica y financiera para emprendedores textiles",
+        "headers": [
+          "Criterio",
+          "Vinilo Textil (HTV)",
+          "Sublimación",
+          "Serigrafía"
+        ],
+        "rows": [
+          [
+            "Tejido compatible",
+            "Algodón 100 %, poliéster, mezclas, nylon",
+            "Poliéster (mín. 65-70 %) o polímeros",
+            "Algodón, poliéster y mezclas"
+          ],
+          [
+            "Color de prenda",
+            "Cualquier color (incluido negro)",
+            "Solo blanco o tonos pastel muy claros",
+            "Cualquier color (con base blanca)"
+          ],
+          [
+            "Colores en diseño",
+            "1 a 3 colores planos por capas (no fotos)",
+            "Ilimitados (fotos, degradados)",
+            "1 a 6 tintas planas (1 pantalla/color)"
+          ],
+          [
+            "Tacto sobre tela",
+            "Ligero relieve plástico (~90 micras)",
+            "Tacto cero (tinta dentro de la fibra)",
+            "Suave a medio según tinta (plastisol/agua)"
+          ],
+          [
+            "Inversión inicial",
+            "Media (350 € - 650 €: plotter + prensa)",
+            "Media (400 € - 700 €: impresora + prensa)",
+            "Media-alta (600 € - 2.000 €: pulpo, insoladora, túnel)"
+          ],
+          [
+            "Pedido óptimo",
+            "1 a 30 unidades / nombres y dorsales",
+            "1 a 100 unidades deportivas / tazas",
+            "Más de 40-50 unidades idénticas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-elegir-vinilo-textil",
+      "heading": "Cuándo gana el vinilo textil (HTV)",
+      "level": 2,
+      "paragraphs": [
+        "El vinilo textil es imbatible en personalización variable y tiradas cortas sobre algodón. Si un club deportivo te pide 18 equipaciones con un nombre y un dorsal distinto en cada espalda, o si vendes camisetas negras con frases minimalistas bajo demanda, el HTV no tiene rival en coste de preparación.",
+        "Su punto débil aparece cuando el diseño tiene muchos detalles pequeños o supera los 3 colores. Pelar 40 logos complejos con tipografía de 4 mm consume mucho tiempo de mano de obra, y superponer 4 capas de vinilo deja una placa gruesa poco transpirable en el pecho."
+      ]
+    },
+    {
+      "id": "limites-de-la-sublimacion",
+      "heading": "La trampa habitual de la sublimación: tejido y color",
+      "level": 2,
+      "paragraphs": [
+        "La sublimación seduce por su coste bajísimo por hoja impresa y por ofrecer fotografías a todo color que jamás se agrietan. Sin embargo, muchos emprendedores descubren tarde que el mercado general prefiere camisetas de algodón 100 % y colores oscuros como el negro o el azul marino.",
+        "Como la tinta de sublimación es translúcida y solo se enlaza químicamente con fibras sintéticas de poliéster al superar los 190 °C, sobre algodón desaparece tras el primer lavado. Existen parches intermedios (como vinilo textil sublimable o poliamida en polvo), pero añaden pasos y coste que acercan el resultado al vinilo impreso."
+      ]
+    },
+    {
+      "id": "umbral-rentabilidad-serigrafia",
+      "heading": "A partir de cuántas unidades compensa la serigrafía",
+      "level": 2,
+      "paragraphs": [
+        "La serigrafía exige fabricar una pantalla emulsionada por cada color del diseño, cuadrar registros y limpiar tintas al terminar. Todo ese tiempo fijo hace inviable cobrar precios competitivos por 5 o 10 camisetas.",
+        "En cambio, a partir de 40 o 50 camisetas con el mismo logotipo de 1 o 2 colores, el coste de la tinta por prenda es de apenas unos céntimos y estampar cada unidad lleva segundos. Si aún no tienes espacio para un taller húmedo con insoladora y pileta de lavado, puedes subcontratar la serigrafía en lotes grandes y reservar tu plotter de vinilo para pedidos cortos y urgentes."
+      ],
+      "callout": {
+        "label": "Estrategia mixta recomendada",
+        "text": "Empieza con plotter + prensa térmica de 38×38 cm para dominar el vinilo textil sobre algodón y añade después una impresora de sublimación para tazas, lanyards y equipaciones blancas de poliéster."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué técnica dura más lavados: vinilo textil, sublimación o serigrafía?",
+      "answer": "La sublimación sobre poliéster dura literalmente lo que dure la prenda porque el tinte forma parte de la fibra. Una buena serigrafía curada correctamente supera los 60-80 lavados, y un vinilo textil PU de calidad (como Siser EasyWeed) resiste entre 40 y 50 lavados domésticos a 40 °C sin despegarse."
+    },
+    {
+      "question": "¿Puedo usar la misma prensa térmica para vinilo textil y sublimación?",
+      "answer": "Sí. Cualquier prensa térmica plana que alcance 200-205 °C con estabilidad sirve para ambas técnicas. Solo tendrás que cambiar la temperatura y el tiempo (unos 150 °C / 12-15 s para vinilo PU frente a 195-200 °C / 45-60 s para sublimación) y proteger el plato con papel siliconado o teflón."
+    },
+    {
+      "question": "¿Qué hago si un cliente me pide 20 camisetas negras con una foto a todo color?",
+      "answer": "Ni el vinilo de corte ni la sublimación directa resuelven ese pedido de forma eficiente. La solución actual más rentable para tiradas cortas a todo color sobre algodón oscuro es encargar transfers DTF (Direct to Film) por metros y plancharlos con tu propia prensa térmica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vinilos-textiles-htv-amazon",
+    "siser-easyweed-vinilo-textil-analisis",
+    "htvront-vinilo-textil-pu-rollo-analisis",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

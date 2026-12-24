@@ -1,0 +1,236 @@
+{
+  "id": 238,
+  "slug": "silhouette-portrait-4-vs-cricut-joy-xtra",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "plotters-de-corte",
+  "title": "Silhouette Portrait 4 vs Cricut Joy Xtra: ¿Cuál Corta Mejor?",
+  "metaDescription": "Comparativa directa entre los dos plotters A4 más vendidos en Amazon para hacer stickers, etiquetas y camisetas desde casa.",
+  "primaryKeyword": "silhouette portrait 4 vs cricut joy xtra",
+  "secondaryKeywords": [
+    "silhouette portrait 4 vs cricut joy xtra amazon",
+    "comparativa silhouette portrait 4 vs cricut joy xtra",
+    "Silhouette Portrait 4",
+    "Cricut Joy Xtra"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español orientada a silhouette portrait 4 vs cricut joy xtra con productos reales verificados en Amazon España y USA/Latinoamérica.",
+  "amazonBrandsModels": [
+    "Silhouette Portrait 4",
+    "Cricut Joy Xtra"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Plotters de corte formato A4 (21,6 cm) con Print & Cut integrado",
+    "rollWidthsCm": "21,6 cm (8,5\") con tapete en ambos | Sin tapete: Portrait 4 (21-22 cm) vs Joy Xtra (24 cm Smart)",
+    "tempOrDurability": "Fuerza: 210 gf (Portrait 4) | Cuchilla automática (Silhouette) vs punta fina fija (Cricut)",
+    "compatibleSurfaces": "Stickers imprimibles A4, vinilo adhesivo, vinilo textil HTV, cartulina y etiquetas",
+    "keyAlert": "Portrait 4 aprovecha un mayor porcentaje útil de la hoja A4 en Print & Cut y funciona por USB sin internet; Joy Xtra solo usa Bluetooth."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "8 min de lectura",
+  "wordCount": 1613,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Si tu objetivo principal es vender stickers, trabajar con archivos propios desde PC/Mac y evitar suscripciones mensuales, Silhouette Portrait 4 es superior: aprovecha mejor la hoja A4, permite ajustar fuerza y profundidad al milímetro y conecta por cable USB. Elige Cricut Joy Xtra si prefieres diseñar desde iPad o móvil con una interfaz más guiada y buscas una máquina más estética y silenciosa.",
+  "verdictBullets": [
+    "En calidad de corte sobre vinilo textil y adhesivo, ambos empatan en precisión; la diferencia real está en el software y el aprovechamiento del papel A4.",
+    "Portrait 4 permite reducir al mínimo los márgenes de las marcas de registro en Silhouette Studio, metiendo entre un 15 % y un 25 % más de stickers por hoja.",
+    "Cricut Joy Xtra gana en curva de aprendizaje inmediata y experiencia móvil/tablet, pero carece de puerto USB y te ata a Design Space.",
+    "Portrait 4 admite tapete electrostático opcional (ideal para papel fino) y herramientas de calor/foil en su carro eléctrico."
+  ],
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Silhouette Portrait 4 vs Cricut Joy Xtra y Loklik iCraft",
+    "headers": [
+      "Especificación",
+      "Silhouette Portrait 4",
+      "Cricut Joy Xtra",
+      "Loklik iCraft"
+    ],
+    "rows": [
+      [
+        "Ancho máximo de corte",
+        "21,6 cm (8,5\" / A4)",
+        "21,6 cm (8,5\" / A4)",
+        "30,5 cm (12\")"
+      ],
+      [
+        "Área útil Print & Cut A4",
+        "Muy alta (márgenes ajustables)",
+        "Media (márgenes fijos amplios)",
+        "Alta"
+      ],
+      [
+        "Conexión",
+        "USB + Bluetooth",
+        "Solo Bluetooth",
+        "USB + Bluetooth"
+      ],
+      [
+        "Control de cuchilla",
+        "AutoBlade (profundidad 1-10 + fuerza)",
+        "Automática por perfil de material",
+        "Manual/Presión por software"
+      ],
+      [
+        "Trabajo sin internet",
+        "Sí (100 % offline en Silhouette Studio)",
+        "Muy limitado",
+        "Parcial"
+      ],
+      [
+        "Precio habitual Amazon",
+        "180 € - 220 € / $179 - $219",
+        "190 € - 230 € / $179 - $199",
+        "170 € - 210 € / $159 - $199"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Silhouette Portrait 4",
+      "badge": "Mejor para Stickers y Control Técnico",
+      "bestFor": "Emprendedores de stickers troquelados, papelería, etiquetas de producto y uso con PC o Mac",
+      "materialOrTech": "Plotter A4 con AutoBlade, lector óptico mejorado y soporte para tapete electrostático",
+      "rollSizeOrFormat": "21,6 cm de ancho x hasta 3 m en rollos estándar sin tapete",
+      "durabilityOrPower": "210 gf de fuerza con motor más silencioso que generaciones previas",
+      "priceRange": "180 € - 220 € / $179 - $219 USD",
+      "keySpecs": [
+        "Cuchilla AutoBlade que ajusta automáticamente la salida de la punta antes de cada trabajo",
+        "Software Silhouette Studio con trazado automático de PNG/JPG y edición de nodos gratis",
+        "Compatible con tapete electrostático opcional que sujeta papeles sin pegamento",
+        "Conexión estable por cable USB además de Bluetooth"
+      ],
+      "pros": [
+        "Maximiza el número de pegatinas por hoja A4 gracias a márgenes de registro personalizables.",
+        "Control manual de velocidad, fuerza y profundidad para calibrar cualquier vinilo barato.",
+        "No requiere conexión a internet ni suscripción para diseñar textos con tus fuentes del ordenador."
+      ],
+      "cons": [
+        "La versión gratuita de Silhouette Studio no abre archivos SVG directamente (requiere DXF o actualización Designer de pago único).",
+        "Diseño exterior más industrial y plástico que la Joy Xtra."
+      ],
+      "analysis": "Silhouette Portrait 4 es la máquina favorita de quienes venden packs de pegatinas en Etsy o ferias de diseño, y no es casualidad. En el formato A4 cada centímetro de papel imprimible y laminado cuesta dinero. Mientras Cricut impone márgenes de seguridad bastante amplios alrededor de las marcas de registro negras, Silhouette Studio te permite acercar las marcas al borde del papel y rellenar hasta el último rincón. Además, poder ajustar tú mismo si quieres medio corte (kiss cut para que la pegatina se despegue de la hoja) o corte completo (die cut para troquelar cada sticker suelto) con total precisión te da un control de taller real.",
+      "queryES": "Silhouette Portrait 4",
+      "queryUS": "Silhouette Portrait 4"
+    },
+    {
+      "name": "Cricut Joy Xtra",
+      "badge": "Más Intuitiva desde Móvil/iPad",
+      "bestFor": "Principiantes absolutos, regalos DIY, uso desde tablet/móvil y espacios de escritorio pequeños",
+      "materialOrTech": "Plotter compacto A4 con sensor Print Then Cut y Smart Materials",
+      "rollSizeOrFormat": "21,6 cm con tapete A4 o 24,1 cm con Smart Vinyl/Iron-On",
+      "durabilityOrPower": "Corte limpio y silencioso para más de 50 materiales ligeros y medios",
+      "priceRange": "190 € - 230 € / $179 - $199 USD",
+      "keySpecs": [
+        "Interfaz visual Cricut Design Space muy guiada paso a paso",
+        "Sube archivos SVG gratis sin pagar licencias adicionales de software",
+        "Estética minimalista compacta fácil de integrar en cualquier habitación",
+        "Sensor óptico fiable para Print Then Cut en papel blanco y tonos claros"
+      ],
+      "pros": [
+        "Ideal si diseñas en Canva o Procreate en el iPad y mandas a cortar por Bluetooth en dos toques.",
+        "No tienes que pensar en números de cuchilla: eliges el material y la máquina corta.",
+        "Acepta archivos SVG gratuitos directamente en la app."
+      ],
+      "cons": [
+        "El área máxima de Print Then Cut desaprovecha más bordes del folio A4 que Silhouette.",
+        "Solo funciona por Bluetooth; si el PC pierde señal a mitad de un corte, arruina la hoja."
+      ],
+      "analysis": "Cricut Joy Xtra brilla por eliminar la fricción técnica. Si te abruma ver menús llenos de parámetros de velocidad, aceleración y pasadas de cuchilla, Design Space te lleva de la mano desde el minuto uno. Además, tiene una ventaja curiosa frente a la versión básica de Silhouette Studio: permite importar archivos SVG vectoriales gratis sin comprar ninguna licencia extra. Sin embargo, para quien busca exprimir costes de producción en stickers o cortar rollos largos sin tapete usando marcas genéricas, la falta de puerto USB y los márgenes de Print Then Cut la dejan un paso por detrás de Portrait 4.",
+      "queryES": "Cricut Joy Xtra",
+      "queryUS": "Cricut Joy Xtra"
+    },
+    {
+      "name": "Loklik iCraft",
+      "badge": "Alternativa de 30,5 cm al Mismo Precio",
+      "bestFor": "Quienes miran un plotter A4 por presupuesto, pero en realidad quieren estampar camisetas de adulto",
+      "materialOrTech": "Plotter de escritorio de 12 pulgadas silencioso con lector óptico",
+      "rollSizeOrFormat": "Ancho estándar de 30,5 cm (12\") con tapetes de 30x30 y 30x60 cm",
+      "durabilityOrPower": "Motor silencioso con fuerza superior a 210 gf y Print & Cut integrado",
+      "priceRange": "170 € - 210 € / $159 - $199 USD",
+      "keySpecs": [
+        "Mismo rango de precio que Portrait 4 y Joy Xtra pero con 9 cm más de ancho útil",
+        "Compatible con rollos de vinilo textil de 30,5 cm sin tener que recortarlos antes",
+        "Conexión USB y Bluetooth con software gratuito LOKLIK IdeaStudio",
+        "Incluye función de impresión y corte para pegatinas"
+      ],
+      "pros": [
+        "Permite hacer diseños frontales grandes de camisetas adultas sin dividir el gráfico.",
+        "Muy silencioso y compatible con tapetes estándar de 30x30 cm.",
+        "Admite SVG sin coste."
+      ],
+      "cons": [
+        "Ocupa bastante más espacio en la mesa que Portrait 4 o Joy Xtra.",
+        "Ecosistema de software menos maduro que Silhouette Studio."
+      ],
+      "analysis": "Siempre que alguien compara dos plotters A4 por debajo de 220 euros, conviene recordar que existe Loklik iCraft en ese mismo precio con ancho de 30,5 cm. Si tu foco son los stickers en hojas A4 y el espacio reducido, quédate con Portrait 4 o Joy Xtra porque son más compactos y manejables. Pero si vas a hacer muchas camisetas de adulto o bolsas tote grandes, tener los 30,5 cm completos de Loklik iCraft te ahorrará recortar rollos cada día.",
+      "queryES": "Loklik iCraft plotter",
+      "queryUS": "Loklik iCraft cutting machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-corte-letras-pequenas",
+      "heading": "Precisión de corte en vinilo y detalles pequeños: ¿hay diferencia real?",
+      "level": 2,
+      "paragraphs": [
+        "A nivel puramente mecánico, tanto Silhouette Portrait 4 como Cricut Joy Xtra cortan vinilo textil PU y vinilo adhesivo con una precisión excelente para su rango de precio. En tipografías limpias de 8 a 10 mm ambos trazan curvas suaves y esquinas cerradas sin problemas, siempre que la cuchilla esté limpia y el tapete tenga buena adherencia.",
+        "La ventaja práctica aparece cuando trabajas con vinilos difíciles o detalles muy finos de 4-5 mm. En Cricut Joy Xtra solo puedes elegir 'Más', 'Predeterminada' o 'Menos' presión sobre un perfil predefinido. En Silhouette Portrait 4 puedes bajar la velocidad de corte a 2 o 3, activar el sobrecorte de segmento (Line Segment Overcut) y ajustar la fuerza punto por punto hasta lograr que el descarte salga solo."
+      ]
+    },
+    {
+      "id": "batalla-print-then-cut-stickers",
+      "heading": "La batalla de los stickers: aprovechamiento del papel A4 y kiss cut",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a comprar uno de estos dos modelos para hacer pegatinas impresas, este es el apartado decisivo. Cricut Design Space genera un recuadro de marcas de registro con márgenes fijos que reduce el área imprimible de una hoja A4 a aproximadamente 17 x 24,5 cm (y en formas irregulares algo menos).",
+        "En Silhouette Studio puedes activar la opción de reducir el grosor e inserción de las marcas de registro al mínimo (1 cm del borde), ganando varios centímetros útiles en cada folio A4. En un negocio de stickers, meter 14 pegatinas por hoja en lugar de 10 reduce el gasto de papel vinilo y lámina protectora en casi un 30 %."
+      ],
+      "callout": {
+        "label": "Nota sobre el tapete electrostático",
+        "text": "Portrait 4 admite como accesorio el tapete electrostático Silhouette, que sujeta hojas de papel fino o stickers por electricidad estática sin pegamento, evitando que las hojas se abarquillen al despegarlas."
+      }
+    },
+    {
+      "id": "software-design-space-vs-studio",
+      "heading": "Software frente a frente: Cricut Design Space vs Silhouette Studio",
+      "level": 2,
+      "paragraphs": [
+        "Cricut Design Space destaca por su diseño moderno, la sincronización automática en la nube entre tu ordenador y tu móvil, y la facilidad para subir archivos SVG gratis. Su punto débil es la dependencia de internet y las limitaciones a la hora de editar nodos vectoriales o vectorizar imágenes JPG complejas con precisión.",
+        "Silhouette Studio parece más un programa clásico de diseño gráfico (similar a una versión simplificada de Illustrator o CorelDraw). Funciona 100 % sin internet, tiene herramientas fantásticas para crear contornos (offset) de stickers, soldar textos y trazar imágenes, pero su versión gratuita bloquea la importación directa de archivos SVG (puedes usar DXF/PNG o pagar unos 40-50 € una sola vez por la licencia Designer Edition)."
+      ]
+    },
+    {
+      "id": "veredicto-portrait4-vs-joyxtra",
+      "heading": "Cuál comprar según tu perfil de usuario",
+      "level": 2,
+      "paragraphs": [
+        "Elige Silhouette Portrait 4 si usas ordenador (Windows o Mac), quieres hacer stickers aprovechando cada milímetro del papel A4, prefieres conexión fiable por cable USB y valoras tener control técnico total sobre la cuchilla sin depender de la nube.",
+        "Elige Cricut Joy Xtra si prefieres diseñar desde un iPad o smartphone, buscas la curva de aprendizaje más amable posible para proyectos domésticos variados y valoras una máquina bonita, compacta y silenciosa para usar en cualquier mesa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar los rollos de vinilo de 30,5 cm en Portrait 4 o Joy Xtra?",
+      "answer": "Sí, pero deberás cortarlos previamente con tijeras o cizalla a un ancho máximo de 21,6 cm para que entren en los rodillos y en el tapete de corte de ambos modelos."
+    },
+    {
+      "question": "¿Silhouette Portrait 4 sirve para hacer camisetas?",
+      "answer": "Sí, corta vinilo textil HTV perfectamente. La única limitación es el ancho de 21,6 cm: es ideal para camisetas de niños, escudos de pecho y diseños frontales medianos (hasta 20-21 cm de ancho), pero se queda justa para estampados muy anchos de espalda en tallas L o XL."
+    },
+    {
+      "question": "¿Cuál es más silenciosa para usar de noche en un piso?",
+      "answer": "Cricut Joy Xtra es ligeramente más silenciosa en movimiento continuo, aunque Silhouette Portrait 4 redujo muchísimo el ruido respecto a la Portrait 3 y es perfectamente tolerable en una habitación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plotters-corte-vinilo-calidad-precio",
+    "cricut-maker-4-analisis-opiniones",
+    "cricut-joy-xtra-analisis-opiniones",
+    "mejores-prensas-termicas-camisetas-vinilo"
+  ]
+}

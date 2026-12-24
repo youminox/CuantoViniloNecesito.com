@@ -1,0 +1,213 @@
+{
+  "id": 64,
+  "slug": "medidas-reales-rollos-vinilo-pulgadas-centimetros-ancho-util",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "insumos-preparacion-emprendimiento",
+  "title": "Medidas Reales de Rollos de Vinilo: Pulgadas a cm y Ancho Útil",
+  "metaDescription": "Tabla de conversión de pulgadas, pies y yardas a centímetros y metros lineales, descontando los márgenes de rodillo de Cricut, Cameo y Vevor.",
+  "primaryKeyword": "medidas rollos de vinilo ancho util",
+  "secondaryKeywords": [
+    "guia medidas rollos de vinilo ancho util",
+    "como calcular medidas rollos de vinilo ancho util",
+    "Oracal 651",
+    "Siser EasyWeed"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver medidas rollos de vinilo ancho util con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Oracal 651",
+    "Siser EasyWeed"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Estándares de medida imperial (pulgadas/pies/yardas) vs métrico (cm/metros)",
+    "rollWidthsCm": "12\" (30,5 cm), 13\" Smart (33 cm), 15\" (38 cm), 20\" (50 cm), 24\" (61 cm) y 60\" (152 cm)",
+    "tempOrDurability": "El ancho útil real siempre es 1,3 a 3 cm menor que el ancho nominal por los rodillos de arrastre",
+    "compatibleSurfaces": "Plotters Cricut (Explore/Maker/Joy), Silhouette Cameo 4/5 y Vevor 375/720/1350 mm",
+    "keyAlert": "Un rollo de 12 pulgadas mide 30,48 cm físicos, pero en tapete Cricut el ancho máximo de corte es de 29,2 cm (11,5\"): si diseñas a 30 cm exactos, el software te dividirá el trabajo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1392,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Los rollos domésticos estándar de 12 pulgadas equivalen a 30,5 cm de ancho, pero su ancho útil real de corte baja a 29,2 cm en Cricut (con tapete) y a 29,5-30 cm en Silhouette Cameo por el espacio que ocupan los rodillos de arrastre. En largos, 10 pies son 3,05 metros y 5 yardas son 4,57 metros.",
+  "verdictBullets": [
+    "12\" × 5 ft equivale a 30,5 cm × 1,52 m; 12\" × 15 ft equivale a 30,5 cm × 4,57 m; y 12\" × 50 ft equivale a 30,5 cm × 15,24 m.",
+    "Cricut Smart Materials miden 33 cm (13\") de ancho para ofrecer 29,7 cm (11,7\") de corte útil sin tapete entre las guías laterales.",
+    "En bobinas textiles profesionales de 50 cm (20\") reales, un plotter de 60 cm o 720 mm aprovecha unos 48 cm efectivos.",
+    "Descuenta siempre 1,5 cm de margen inicial y final en el largo cuando cortes sin tapete para evitar que el rodillo pierda agarre."
+  ],
+  "products": [
+    {
+      "name": "Oracal 651 (Rollos 12\" y 24\")",
+      "badge": "Estándar Imperial y Métrico",
+      "bestFor": "Rotulistas y creadores que compran en Amazon en formato 12\" (30,5 cm) para plotter doméstico o 24\" (61 cm) para plotter de pie",
+      "materialOrTech": "Vinilo adhesivo calandrado polimérico de 64 micras disponible en formatos americanos y europeos",
+      "rollSizeOrFormat": "12\" (30,5 cm) × 5/10/15/50 ft y bobinas comerciales de 61 cm (24\") o 63 cm",
+      "durabilityOrPower": "Hasta 6 años en exterior; estabilidad dimensional constante en tiradas largas",
+      "priceRange": "14 € - 45 € / $12 - $42 USD",
+      "keySpecs": [
+        "Disponibilidad simultánea en pulgadas (12\", 24\") y centímetros (30,5 cm, 50 cm, 63 cm)",
+        "Papel soporte siliconado rígido que no se ondula al entrar por los rodillos sin tapete",
+        "Ancho exacto de 30,48 cm en presentaciones 12\" para cuadrar en tapetes estándar"
+      ],
+      "pros": [
+        "Fácil de encontrar en el ancho exacto que admite cada plotter sin tener que refilar.",
+        "Mantiene la anchura nominal con tolerancias muy precisas."
+      ],
+      "cons": [
+        "Las bobinas de 24\" (61 cm) no caben en plotters de 50 cm; requieren máquina de 720 mm.",
+        "Los largos en pies (ft) a veces confunden al comparar precios por metro en Amazon."
+      ],
+      "analysis": "Oracal 651 es el mejor ejemplo de por qué conviene dominar la conversión de pulgadas a centímetros al comprar en Amazon. Un mismo color puede aparecer listado como 12\" × 15 ft (30,5 cm × 4,57 m) en vendedores estadounidenses o como 30,5 cm × 5 m en distribuidores europeos. Verificar siempre los metros cuadrados totales evita pagar de más por un rollo aparentemente más barato pero mucho más corto.",
+      "queryES": "Oracal 651 rollo 30.5 cm",
+      "queryUS": "Oracal 651 12 inch roll"
+    },
+    {
+      "name": "Siser EasyWeed (Rollos 12\", 15\" y 20\")",
+      "badge": "Referencia HTV Multi-Ancho",
+      "bestFor": "Talleres textiles que optimizan diseños en rollos de 30,5 cm (12\"), 38 cm (15\") o bobinas de 50 cm (20\")",
+      "materialOrTech": "Vinilo textil PU de ~90 micras con transportador transparente de alta adherencia",
+      "rollSizeOrFormat": "11,8\"/12\" (30 cm), 15\" (38 cm) y 20\" (50 cm) por 1 m, 5 yd (4,57 m) o 25 m",
+      "durabilityOrPower": "Más de 50 lavados sin pérdida de color ni despegue",
+      "priceRange": "22 € - 65 € / $19 - $58 USD",
+      "keySpecs": [
+        "Formato real de 11,8\" (30 cm) en muchos packs europeos frente a 12\" (30,5 cm)",
+        "El formato 15\" (38 cm) es popular en Estados Unidos para plotters Cameo Plus de 38 cm",
+        "Bobinas de 50 cm (20\") pensadas para encajar dos logos frontales por fila en plotters comerciales"
+      ],
+      "pros": [
+        "Permite escalar de tapete doméstico de 30 cm a producción en bobina de 50 cm manteniendo exactamente el mismo material.",
+        "Excelente aprovechamiento por fila gracias a su liner estable."
+      ],
+      "cons": [
+        "El ancho de 11,8\" (30 cm) deja algo menos de margen lateral en tapetes muy gastados.",
+        "Las bobinas de 15\" (38 cm) no entran en una Cricut Explore/Maker estándar de 33 cm."
+      ],
+      "analysis": "En el mundo textil, Siser EasyWeed ilustra perfectamente la diferencia entre ancho nominal y compatibilidad de máquina. Muchos compradores piden por error rollos de Siser de 15 pulgadas (38 cm) que ven recomendados en tutoriales de Estados Unidos y al recibirlos descubren que no caben en la boca de 33 cm de una Cricut o una Cameo estándar. Conocer de antemano que tu plotter doméstico acepta hasta 30,5-33 cm te ahorra devoluciones.",
+      "queryES": "Siser EasyWeed rollo 30cm 50cm",
+      "queryUS": "Siser EasyWeed 12 inch roll"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-conversion-rollos",
+      "heading": "Tabla de conversión rápida: pulgadas, pies y yardas a centímetros y metros",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de fabricantes de vinilo y plotters de escritorio operan bajo medidas imperiales estadounidenses (1 pulgada = 2,54 cm; 1 pie = 30,48 cm; 1 yarda = 91,44 cm). Al comprar en Amazon España, México o Estados Unidos verás estas cifras mezcladas constantemente.",
+        "Guarda esta tabla de referencia para comparar precios reales por metro lineal antes de añadir rollos al carrito:"
+      ],
+      "table": {
+        "caption": "Conversión exacta de medidas comerciales habituales en rollos de vinilo",
+        "headers": [
+          "Medida comercial (Imperial)",
+          "Equivalencia exacta (Métrico)",
+          "Uso habitual"
+        ],
+        "rows": [
+          [
+            "5,5\" ancho (Cricut Joy)",
+            "13,9 cm",
+            "Smart Vinyl para Cricut Joy"
+          ],
+          [
+            "9,5\" ancho (Cricut Joy Xtra)",
+            "24,1 cm",
+            "Smart Vinyl para Cricut Joy Xtra"
+          ],
+          [
+            "12\" ancho (Estándar)",
+            "30,48 cm (30,5 cm)",
+            "Cricut tapete, Silhouette Cameo, HTVRONT, Oracal"
+          ],
+          [
+            "13\" ancho (Smart Materials)",
+            "33,02 cm (33 cm)",
+            "Corte sin tapete en Cricut Explore 3/4 y Maker 3/4"
+          ],
+          [
+            "15\" / 20\" ancho",
+            "38,1 cm / 50,8 cm (50 cm)",
+            "Cameo Plus (15\") y bobinas textiles HTV (50 cm)"
+          ],
+          [
+            "24\" / 60\" ancho",
+            "60,96 cm / 152,4 cm",
+            "Plotters comerciales 720 mm y vinilo Car Wrapping"
+          ],
+          [
+            "3 ft / 5 ft / 10 ft / 15 ft / 50 ft",
+            "0,91 m / 1,52 m / 3,05 m / 4,57 m / 15,24 m",
+            "Largos estándar en Amazon (pies)"
+          ],
+          [
+            "5 yd / 10 yd",
+            "4,57 m / 9,14 m",
+            "Largos habituales en Siser y bobinas textiles (yardas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ancho-util-por-plotter",
+      "heading": "Ancho del rollo vs ancho útil real en Cricut, Cameo y Vevor",
+      "level": 2,
+      "paragraphs": [
+        "Que un rollo mida 30,5 cm de ancho no significa que puedas cortar un rectángulo de 30,5 cm. Todo plotter necesita sujetar los bordes del material o del tapete con sus rodillos de goma (pinch rollers) y dejar un margen de seguridad para que la cuchilla no choque contra las guías.",
+        "En una Cricut Explore o Maker usando tapete de 12×12\" (30,5×30,5 cm), el área máxima de diseño que permite Cricut Design Space es de 29,2 × 29,2 cm (11,5 × 11,5\"). Si usas Smart Materials de 33 cm sin tapete, el ancho útil sube ligeramente a 29,7 cm (11,7\")."
+      ],
+      "bullets": [
+        "Silhouette Cameo 4 / 5 (30,5 cm): con tapete corta hasta 30,5 × 30,5 cm; sin tapete en rollo de 30,5 cm deja unos 29,5 cm útiles entre rodillos.",
+        "Vevor Plotter 720 mm: admite material de hasta 72 cm de ancho físico, pero su ancho máximo de corte útil es de 63 cm.",
+        "Si un diseño mide 29,8 cm de ancho, cabe en una Cameo, pero Cricut te avisará de que supera los 29,2 cm máximos del tapete estándar."
+      ]
+    },
+    {
+      "id": "como-comparar-precio-metro",
+      "heading": "Cómo evitar engaños de precio por rollo en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Un truco comercial frecuente consiste en vender rollos muy baratos que miden 30,5 cm × 1,5 m (5 ft) o incluso 25 cm × 3 m frente a bobinas estándar de 30,5 cm × 4,57 m (15 ft). Antes de decidirte, divide siempre el precio total entre los metros cuadrados reales (ancho en metros × largo en metros).",
+        "Por ejemplo, un rollo de 30,5 cm × 3 m equivale a 0,915 m². Si cuesta 14 €, estás pagando 15,30 €/m². En cambio, una bobina de 30,5 cm × 15 m (4,575 m²) por 28 € baja tu coste a apenas 6,12 €/m²: menos de la mitad por exactamente el mismo vinilo."
+      ],
+      "callout": {
+        "label": "Regla de oro para tapetes largos",
+        "text": "Si compras vinilo en láminas sueltas de 30,5 × 25 cm (12×10\"), recuerda que el ancho útil en tapete Cricut sigue siendo de 29,2 × 23,8 cm reales."
+      }
+    },
+    {
+      "id": "almacenamiento-y-aprovechamiento",
+      "heading": "Cómo aprovechar retales y almacenar bobinas sin deformarlas",
+      "level": 2,
+      "paragraphs": [
+        "Al terminar un trabajo en rollo largo, recorta el sobrante recto con una cizalla o regla metálica para que la siguiente carga entre cuadrada en el plotter. Guarda las bobinas en posición vertical o colgadas en soporte horizontal sin apoyar peso encima, evitando marcas en el adhesivo.",
+        "Los retales mayores de 10 × 10 cm resultan perfectos para cortar escudos de pecho, etiquetas pequeñas o pruebas de presión en tapete."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un rollo estándar de 30,5 cm sin tapete en Cricut Explore 3 o 4?",
+      "answer": "No de forma nativa. Los rodillos laterales de Cricut Explore 3/4 y Maker 3/4 están fijados para sujetar el ancho de 33 cm (13\") de los Smart Materials. Si metes un rollo normal de 30,5 cm sin tapete, se saldrá de los rodillos y cortará torcido."
+    },
+    {
+      "question": "¿Cuántos metros son un rollo de 12\" × 15 ft?",
+      "answer": "Equivale exactamente a 30,48 cm de ancho por 4,57 metros de largo (1,39 metros cuadrados de vinilo)."
+    },
+    {
+      "question": "¿Un rollo de 50 cm cabe en Silhouette Cameo 5?",
+      "answer": "No en la Cameo 5 estándar (que tiene boca de 30,5 cm / 12\"). Necesitarías la versión Silhouette Cameo 5 Plus (15\" / 38 cm tampoco llega a 50 cm) o saltar a un plotter comercial de 60-72 cm como el Vevor 720 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-emprender-vinilo-amazon",
+    "reglas-alineacion-centrado-camisetas-vinilo",
+    "cuanto-vinilo-textil-necesito-para-10-50-100-camisetas",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

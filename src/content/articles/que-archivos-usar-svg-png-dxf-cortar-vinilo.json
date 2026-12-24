@@ -1,0 +1,181 @@
+{
+  "id": 197,
+  "slug": "que-archivos-usar-svg-png-dxf-cortar-vinilo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "insumos-preparacion-emprendimiento",
+  "title": "SVG vs PNG vs DXF: Qué Formato Usar para Cortar Vinilo sin Bordes Dentados",
+  "metaDescription": "Aprende qué formato vectorial exige cada software de corte (Design Space y Silhouette Studio) y cómo vectorizar logos de clientes en 2 minutos.",
+  "primaryKeyword": "diferencia svg png dxf cortar vinilo",
+  "secondaryKeywords": [
+    "guia diferencia svg png dxf cortar vinilo",
+    "como calcular diferencia svg png dxf cortar vinilo",
+    "Silhouette Cameo 5",
+    "Cricut Maker 4"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver diferencia svg png dxf cortar vinilo con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Silhouette Cameo 5",
+    "Cricut Maker 4"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Formatos de archivo de corte: Vectoriales (SVG / DXF) vs Mapa de bits (PNG)",
+    "rollWidthsCm": "Independiente del ancho de rollo; define la limpieza exacta de los nodos de corte",
+    "tempOrDurability": "SVG: precisión matemática escalable sin pérdida | PNG: pixelado al ampliar",
+    "compatibleSurfaces": "Cricut Design Space (SVG/PNG/DXF) y Silhouette Studio (DXF/PNG gratis; SVG en Designer)",
+    "keyAlert": "Si subes un PNG de baja resolución para cortar vinilo textil o adhesivo, la cuchilla seguirá los escalones de los píxeles generando bordes dentados difíciles de pelar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para cortar vinilo con bordes limpios usa siempre archivos vectoriales: SVG es el estándar ideal para Cricut Design Space (mantiene colores y capas separadas), mientras que DXF es la opción gratuita nativa para Silhouette Studio estándar (o SVG si tienes Designer Edition). Reserva el formato PNG únicamente para diseños impresos de Print & Cut o como base para vectorizar.",
+  "verdictBullets": [
+    "Un archivo SVG guarda trazados matemáticos (curvas Bézier): puedes ampliarlo de 3 cm a 2 metros sin perder ni un ápice de nitidez en la cuchilla.",
+    "Un archivo PNG está formado por píxeles cuadrados: si lo usas para cortar vinilo liso, el software traza un contorno automático que suele dejar esquinas temblorosas.",
+    "El formato DXF es vectorial y gratuito en Silhouette Studio Basic, pero pierde la información de color y agrupa todas las piezas en líneas negras finas.",
+    "Si un cliente te envía un JPG o PNG por WhatsApp, vectorízalo en 2 minutos con Inkscape (gratis) o Illustrator antes de enviarlo al plotter."
+  ],
+  "products": [
+    {
+      "name": "Silhouette Cameo 5 (Silhouette Studio)",
+      "badge": "Soporte Nativo DXF y Print & Cut",
+      "bestFor": "Usuarios que diseñan o reciben archivos DXF/Studio y buscan editar nodos vectoriales con precisión total",
+      "materialOrTech": "Plotter de corte 30,5 cm controlado por Silhouette Studio (Windows/Mac offline)",
+      "rollSizeOrFormat": "Compatible con rollos de 30,5 cm y tapetes estándar",
+      "durabilityOrPower": "Edición avanzada de puntos de anclaje y trazado automático integrado",
+      "priceRange": "310 € - 350 € / $299 - $330 USD",
+      "keySpecs": [
+        "La versión gratuita Basic abre DXF y traza PNG/JPG de forma local",
+        "La actualización única Designer Edition desbloquea importación directa de SVG y PDF",
+        "Herramienta 'Simplificar nodos' para limpiar bordes dentados al instante"
+      ],
+      "pros": [
+        "Control total sobre los puntos vectoriales sin depender de internet.",
+        "El trazado automático de PNG en Silhouette Studio es más fino que el de Design Space."
+      ],
+      "cons": [
+        "La versión gratuita no abre archivos SVG directamente (requiere DXF o pago único de Designer Edition).",
+        "Los archivos DXF no conservan colores por capas."
+      ],
+      "analysis": "Silhouette Studio es prácticamente un programa de diseño vectorial simplificado. Aunque en su edición gratuita limita la importación directa de SVG para fomentar el uso de DXF o la compra única de Designer Edition (~35-45 €), sus herramientas internas para limpiar nodos y convertir imágenes PNG de clientes en trazados limpios son superiores para trabajar rápido.",
+      "queryES": "Silhouette Cameo 5 plotter corte",
+      "queryUS": "Silhouette Cameo 5 cutter"
+    },
+    {
+      "name": "Cricut Maker 4 (Cricut Design Space)",
+      "badge": "Lectura Directa SVG por Capas",
+      "bestFor": "Quienes descargan o crean diseños multicolor en SVG y quieren enviar cada color al tapete sin configurar nada",
+      "materialOrTech": "Plotter inteligente de corte 30,5 cm con lectura nativa de archivos SVG",
+      "rollSizeOrFormat": "Admite tapetes de 30,5 cm y Smart Materials",
+      "durabilityOrPower": "Fuerza hasta 4 kgf y compatibilidad gratuita con SVG",
+      "priceRange": "380 € - 450 € / $349 - $399 USD",
+      "keySpecs": [
+        "Importa archivos SVG gratis conservando capas, colores y agrupación exacta",
+        "También acepta PNG con fondo transparente para Print & Cut o corte simple",
+        "Flujo guiado paso a paso para separar colores de vinilo en tapetes distintos"
+      ],
+      "pros": [
+        "Acepta SVG de serie sin pagar licencias extra de software.",
+        "Separa automáticamente los tapetes por color al pulsar 'Hacerlo'."
+      ],
+      "cons": [
+        "No tiene herramientas avanzadas de edición de nodos dentro de Design Space.",
+        "Si subes un PNG complejo para corte normal, el asistente de borrado automático puede dejar dientes."
+      ],
+      "analysis": "En Cricut Maker 4 y Design Space, el formato SVG es el rey indiscutible: subes el archivo, aparecen todas tus capas ordenadas por colores (negro, blanco, dorado) y solo tienes que pulsar 'Hacerlo'. Para evitar bordes dentados, nunca uses PNG en diseños de un solo color si puedes conseguir o generar el SVG.",
+      "queryES": "Cricut Maker 4 plotter",
+      "queryUS": "Cricut Maker 4 machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-svg-png-dxf",
+      "heading": "Tabla técnica: SVG vs PNG vs DXF para corte de vinilo",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre un corte limpio que se pela en 10 segundos y un borde lleno de micro-escalones que rompe las letras está en si el archivo contiene vectores matemáticos o píxeles:"
+      ],
+      "table": {
+        "caption": "Comparativa de formatos de archivo en Cricut Design Space y Silhouette Studio",
+        "headers": [
+          "Formato",
+          "Tipo de archivo",
+          "Calidad al ampliar",
+          "Capas y colores",
+          "Uso ideal en vinilo"
+        ],
+        "rows": [
+          [
+            "SVG",
+            "Vectorial (matemático)",
+            "Infinita (0 pérdida)",
+            "Sí (conserva colores y capas)",
+            "Vinilo HTV y adhesivo multicolor en Cricut y Silhouette Designer"
+          ],
+          [
+            "DXF",
+            "Vectorial CAD (líneas)",
+            "Infinita (0 pérdida)",
+            "No (todo en líneas negras)",
+            "Corte gratuito en Silhouette Studio Basic sin pagar Designer"
+          ],
+          [
+            "PNG",
+            "Mapa de bits (píxeles)",
+            "Se pixela al agrandar",
+            "No (imagen plana)",
+            "Exclusivo para Print & Cut (stickers impresos) o base para vectorizar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-vectorizar-logo-cliente-en-2-minutos",
+      "heading": "Cómo convertir un JPG o PNG de WhatsApp en un SVG limpio en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "En el mundo real, el 80 % de los clientes de camisetas o rótulos te enviarán su logotipo en una imagen JPG o PNG comprimida por WhatsApp. Si la subes tal cual al plotter, los bordes saldrán borrosos y la cuchilla vibrará haciendo micro-cortes.",
+        "Para solucionarlo gratis sin saber diseño gráfico, descarga Inkscape (software libre para Windows y Mac): abre la imagen, ve a 'Trayecto > Vectorizar mapa de bits', elige 'Detección de brillo' o 'Multicolor' si tiene varios tonos, borra la imagen pixelada original que queda debajo y guarda el resultado como 'SVG plano'. En menos de dos minutos tendrás curvas limpias listas para cortar a cualquier tamaño."
+      ],
+      "callout": {
+        "label": "Regla de los 300 PPP para Print & Cut",
+        "text": "Si vas a hacer pegatinas impresas (Print & Cut) en lugar de vinilo de corte, ahí SÍ necesitas usar formato PNG con fondo transparente a 300 PPP (píxeles por pulgada) de resolución, porque la impresora trabaja con mapa de bits y necesita los degradados y sombras del diseño."
+      }
+    },
+    {
+      "id": "problema-nodos-excesivos-en-dxf",
+      "heading": "Por qué los archivos DXF a veces cortan lento o dejan esquinas rotas",
+      "level": 2,
+      "paragraphs": [
+        "Algunos programas de arquitectura o conversores online exportan los archivos DXF convirtiendo las curvas suaves en cientos de segmentos rectos diminutos. Cuando envías eso al plotter, la cuchilla frena y acelera cientos de veces por cada letra, tardando el triple y levantando el vinilo.",
+        "Si notas que tu máquina tiembla al cortar un DXF, selecciónalo en Silhouette Studio, haz doble clic para ver los nodos y pulsa 'Simplificar' para reducir los puntos innecesarios manteniendo la curva exacta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar archivos PDF para cortar vinilo en Cricut o Silhouette?",
+      "answer": "Cricut Design Space no importa PDF directamente (debes convertirlo antes a SVG con Inkscape). Silhouette Studio Basic tampoco abre PDF vectoriales, aunque Designer Edition sí permite abrir PDF vectoriales directamente conservando las líneas de corte."
+    },
+    {
+      "question": "¿Por qué al subir un SVG a Design Space todas las letras salen desordenadas o amontonadas?",
+      "answer": "Es un comportamiento normal de Design Space al separar capas: selecciona todo el diseño en el lienzo y pulsa 'Adjuntar' (Attach) antes de darle a 'Hacerlo' para bloquear la posición relativa de cada letra respecto a las demás."
+    },
+    {
+      "question": "¿Qué tamaño mínimo en píxeles debe tener un PNG si no tengo otra opción que vectorizarlo?",
+      "answer": "Intenta que la imagen tenga al menos 1.500 a 2.000 píxeles de ancho con bordes bien contrastados. Si el logo mide 200 x 200 px, ningún conversor automático podrá adivinar las letras pequeñas y tendrás que redibujar el texto buscando la tipografía original."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-emprender-vinilo-amazon",
+    "reglas-alineacion-centrado-camisetas-vinilo",
+    "cuanto-vinilo-textil-necesito-para-10-50-100-camisetas",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

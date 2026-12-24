@@ -1,0 +1,190 @@
+{
+  "id": 237,
+  "slug": "como-hacer-efecto-knockout-superposicion-vinilo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vinilo-textil-htv",
+  "title": "Cómo Hacer Efecto Knockout (Recorte Interno) en Vinilo Textil Multicapa",
+  "metaDescription": "Paso a paso en Cricut Design Space y Silhouette Studio para encajar capas sin apilar vinilo grueso ni endurecer la camiseta.",
+  "primaryKeyword": "como hacer efecto knockout vinilo textil",
+  "secondaryKeywords": [
+    "guia como hacer efecto knockout vinilo textil",
+    "como calcular como hacer efecto knockout vinilo textil",
+    "Siser Glitter HTV",
+    "Siser EasyWeed"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver como hacer efecto knockout vinilo textil con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Siser Glitter HTV",
+    "Siser EasyWeed"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Técnica de diseño vectorial (Rebanar / Sustraer) para HTV multicapa y Glitter",
+    "rollWidthsCm": "Aplicable a cualquier ancho de plotter (21,6 cm / 30,5 cm / 50 cm)",
+    "tempOrDurability": "Prensado parcial capa 1: 3-4 s | Prensado final capa 2: 12-15 s a 150-160 °C",
+    "compatibleSurfaces": "Algodón, poliéster y mezclas (imprescindible al combinar con Glitter o Flocado)",
+    "keyAlert": "Nunca planches vinilo PU estándar ENCIMA de vinilo Glitter: la superficie rugosa de purpurina impide que el adhesivo pegue y se caerá en el primer lavado."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "El efecto knockout consiste en recortar la silueta de la capa superior dentro de la capa inferior (usando 'Rebanar' en Cricut Design Space o 'Sustraer' en Silhouette Studio) para que cada color toque directamente la tela sin apilarse. Así evitas parches rígidos en camisetas y puedes combinar vinilo Glitter o metálico sin que las capas se despeguen.",
+  "verdictBullets": [
+    "Con knockout cada color de vinilo se adhiere directamente a las fibras de la camiseta, reduciendo a la mitad el grosor y el peso final.",
+    "Es la única forma segura de incrustar letras de PU mate (Siser EasyWeed) dentro de un fondo de purpurina (Siser Glitter) o vinilo holográfico.",
+    "Añadir un desplazamiento (Offset) de 0,3 a 0,5 mm o un ligero solape de 1 mm compensa el encogimiento térmico del primer prensado.",
+    "En la capa base basta un prensado rápido de 3-4 segundos (tack press) para evitar que la tela encoja antes de encajar la segunda pieza."
+  ],
+  "products": [
+    {
+      "name": "Siser EasyWeed HTV (PU Mate)",
+      "badge": "Ideal para Letras Encajadas",
+      "bestFor": "Textos finos, capas de color liso y diseños knockout de alta precisión",
+      "materialOrTech": "Poliuretano (PU) de ~90 micras con pelado en caliente (Hot Peel)",
+      "rollSizeOrFormat": "Rollos de 30,5 cm y 50 cm",
+      "durabilityOrPower": "Más de 50 lavados sin encogimiento excesivo",
+      "priceRange": "24 € - 45 € / $22 - $39 USD",
+      "keySpecs": [
+        "Transportador transparente adherente que facilita alinear el encaje sobre la capa base",
+        "Pelado inmediato en caliente que agiliza el montaje de 2 o 3 colores",
+        "Mínima distorsión dimensional al planchar 3-4 segundos en el primer paso"
+      ],
+      "pros": [
+        "Ahorra mucho tiempo entre capa y capa gracias al Hot Peel.",
+        "Tacto suave ideal para diseños knockout grandes."
+      ],
+      "cons": [
+        "Precio por metro superior a marcas económicas."
+      ],
+      "analysis": "Al hacer un diseño knockout de dos o tres colores, la estabilidad dimensional es clave: si la primera capa encoge demasiado en la prensa, la segunda pieza no encajará en el hueco. Siser EasyWeed responde de maravilla a un toque inicial de 3-4 segundos, permitiendo retirar el transportador al instante y encajar el segundo color sin desfases.",
+      "queryES": "Siser EasyWeed vinilo textil",
+      "queryUS": "Siser EasyWeed HTV"
+    },
+    {
+      "name": "Siser Glitter HTV",
+      "badge": "Base Estrella para Knockout",
+      "bestFor": "Fondos con purpurina incrustada donde el texto interior se recorta para dejar ver la tela o un segundo color",
+      "materialOrTech": "Poliéster con partículas glitter encapsuladas (~325 micras)",
+      "rollSizeOrFormat": "Rollos de 30,5 cm / 50 cm y láminas",
+      "durabilityOrPower": "Más de 35-40 lavados sin soltar purpurina",
+      "priceRange": "20 € - 36 € / $18 - $32 USD",
+      "keySpecs": [
+        "Brillo intenso que no suelta escarcha al tacto ni en la lavadora",
+        "Grosor robusto que hace imprescindible el efecto knockout si combinas textos encima",
+        "Planchado a 160 °C durante 15 segundos con pelado en caliente o tibio"
+      ],
+      "pros": [
+        "Aspecto premium muy demandado en ropa deportiva, infantil y eventos.",
+        "Se pela sorprendentemente fácil pese a su grosor."
+      ],
+      "cons": [
+        "No admite que ningún otro vinilo se planche directamente encima de su superficie rugosa."
+      ],
+      "analysis": "Siser Glitter es el ejemplo perfecto de por qué existe el efecto knockout. Como su superficie tiene textura de purpurina gruesa (~325 micras), ningún vinilo liso pega sobre él. Recortando las letras en el interior del fondo glitter mediante knockout, el texto de Siser EasyWeed queda pegado directo al algodón y rodeado limpiamente por la purpurina.",
+      "queryES": "Siser Glitter vinilo textil",
+      "queryUS": "Siser Glitter HTV"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-cuando-usar-knockout-vs-layering",
+      "heading": "Knockout vs Superposición directa (Layering): cuándo usar cada método",
+      "level": 2,
+      "paragraphs": [
+        "No todos los diseños multicapa necesitan knockout. Si solo estás añadiendo un detalle pequeño en PU fino sobre una base de PU fino, superponer es más rápido. Pero en cuanto entran áreas grandes o vinilos especiales, el knockout es obligatorio."
+      ],
+      "table": {
+        "caption": "Guía de decisión: superposición directa frente a efecto knockout",
+        "headers": [
+          "Escenario del diseño",
+          "Método recomendado",
+          "Motivo técnico",
+          "Tiempo de prensado capa base"
+        ],
+        "rows": [
+          [
+            "Fondo Glitter / Holográfico + Texto PU",
+            "Knockout obligatorio",
+            "El PU no se adhiere sobre purpurina ni PET liso",
+            "3-4 segundos (fijación parcial)"
+          ],
+          [
+            "Logo grande de 3 o 4 colores sólidos",
+            "Knockout recomendado",
+            "Evita efecto cartón rígido y reduce peso",
+            "3-4 segundos por capa intermedia"
+          ],
+          [
+            "Texto fino de PU sobre base de PU",
+            "Superposición directa",
+            "Más rápido y sin riesgo de huecos blancos",
+            "4-5 segundos"
+          ],
+          [
+            "Silueta negativa (color de la tela)",
+            "Knockout (solo 1 color)",
+            "La propia camiseta hace de segundo color",
+            "12-15 segundos (prensado único)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-cricut-design-space",
+      "heading": "Cómo hacer efecto knockout en Cricut Design Space (herramienta Rebanar)",
+      "level": 2,
+      "paragraphs": [
+        "En Cricut Design Space, la función clave se llama 'Rebanar' (Slice), pero recuerda una regla de oro del programa: Rebanar solo funciona seleccionando exactamente DOS capas a la vez. Si tienes un texto de varias palabras, primero debes seleccionarlas todas y pulsar 'Unir' (Weld) o 'Combinar > Unir' para convertirlas en una sola capa.",
+        "Coloca tu texto encima de la forma base (por ejemplo, un corazón o un nombre grande detrás). Si quieres un borde transparente de separación entre ambos colores, aplica primero un 'Desplazamiento' (Offset) de 1 a 2 mm al texto superior y usa ese desplazamiento para rebanar la base. Selecciona la capa del texto (o su offset) junto con la forma base, pulsa 'Rebanar' abajo a la derecha y elimina los recortes interiores sobrantes del color base."
+      ]
+    },
+    {
+      "id": "paso-a-paso-silhouette-studio",
+      "heading": "Cómo hacer efecto knockout en Silhouette Studio (herramienta Sustraer)",
+      "level": 2,
+      "paragraphs": [
+        "En Silhouette Studio el proceso es aún más rápido porque permite trabajar con múltiples elementos agrupados sin las restricciones de dos capas de Cricut. Coloca tu diseño frontal encima de la figura base y asegúrate de que el diseño superior sea un trazado compuesto o esté agrupado.",
+        "Abre el panel 'Modificar' (icono de rectángulo y círculo superpuestos en la barra derecha). Selecciona ambas piezas, pulsa 'Sustraer todo' (Subtract All) si quieres conservar el diseño superior intacto mientras perfora la base, o usa un 'Desplazamiento' previo de 1,5 mm sobre el texto y sustrae ese desplazamiento para crear un contorno limpio que facilite el alineado en la plancha."
+      ],
+      "callout": {
+        "label": "El truco del margen de 0,5 mm",
+        "text": "Si dejas el corte exacto a ras (0 mm), cualquier mínima contracción de la camiseta en la plancha dejará un hilito de tela asomando entre los dos colores. Añade un ligero solape de 0,5 mm (bleed) o un espacio intencional de 2 mm para que el encaje parezca perfecto."
+      }
+    },
+    {
+      "id": "truco-planchado-encaje-perfecto",
+      "heading": "Cómo planchar capas knockout sin que la tela encoja y descuadre el encaje",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo del knockout está en la prensa térmica: cuando planchas algodón por primera vez durante 15 segundos, la tela se contrae ligeramente por la pérdida de humedad. Si luego intentas encajar la segunda pieza, verás que ya no coincide con el hueco.",
+        "Para evitarlo, sigue siempre esta secuencia: primero preplancha la camiseta vacía durante 5 segundos para eliminar toda la humedad y que la tela haga su encogimiento antes de poner ningún vinilo. Segundo, coloca la capa base y plánchala solo 3 o 4 segundos (lo justo para que se pegue sin terminar de fundir) y retira el plástico. Tercero, encaja la segunda pieza dentro del hueco, cubre todo con papel siliconado o teflón y realiza el prensado final completo de 12-15 segundos a la temperatura indicada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me deja pulsar 'Rebanar' en Cricut Design Space?",
+      "answer": "El botón 'Rebanar' se desactiva siempre que tengas 3 o más capas seleccionadas a la vez, o si una de las capas es un grupo sin soldar. Desagrupa y usa 'Unir' (Weld) en cada color por separado para tener exactamente dos capas seleccionadas."
+    },
+    {
+      "question": "¿Qué hago si el transportador transparente de la segunda capa toca el primer vinilo ya pegado?",
+      "answer": "No pasa nada si usas teflón o papel pergamino cubriendo toda la zona expuesta del primer vinilo durante el segundo prensado. El transportador transparente aguanta el calor de la plancha sin problemas."
+    },
+    {
+      "question": "¿Se puede hacer efecto knockout con vinilo adhesivo para tazas o coches?",
+      "answer": "Sí, exactamente igual. En vinilo adhesivo permanente (como Oracal 651) es muy habitual para evitar escalones gruesos en termos o cristales, usando cinta transportadora con marcas de registro (dos cuadraditos de guía) para alinear las piezas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vinilos-textiles-htv-amazon",
+    "siser-easyweed-vinilo-textil-analisis",
+    "htvront-vinilo-textil-pu-rollo-analisis",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

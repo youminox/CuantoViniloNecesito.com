@@ -1,0 +1,200 @@
+{
+  "id": 107,
+  "slug": "como-estampar-vinilo-textil-por-capas-multicapa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vinilo-textil-htv",
+  "title": "Cómo Estampar Vinilo Textil por Capas (Multicapa) sin Encoger la Prenda",
+  "metaDescription": "Técnica de prensado corto de 3 segundos por capa, método knockout para reducir grosor y qué vinilos (glitter/flock) nunca van debajo.",
+  "primaryKeyword": "como aplicar vinilo textil por capas",
+  "secondaryKeywords": [
+    "guia como aplicar vinilo textil por capas",
+    "como calcular como aplicar vinilo textil por capas",
+    "Siser EasyWeed",
+    "Láminas Teflón PTFE Reutilizables"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver como aplicar vinilo textil por capas con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Siser EasyWeed",
+    "Láminas Teflón PTFE Reutilizables"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Superposición multicapa en vinilo textil PU (~90-100 micras por capa)",
+    "rollWidthsCm": "Compatible con cualquier rollo de 30,5 cm y 50 cm en diseños de 2 a 4 colores",
+    "tempOrDurability": "Prensado intermedio: 2-4 segundos por capa | Prensado final sellado: 10-12 s a 150 °C",
+    "compatibleSurfaces": "Algodón, poliéster y mezclas (preplanchado previo de 5 s obligatorio)",
+    "keyAlert": "Nunca planches cada capa durante 15 segundos completos o encogerás el algodón y descuadrarás las capas siguientes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para estampar vinilo textil por capas sin encoger la camiseta ni descuadrar el diseño, preplancha la prenda 5 segundos antes de empezar, fija cada capa base solo durante 2 a 4 segundos (lo justo para retirar su transportador) y reserva el planchado completo de 10-12 segundos únicamente para la última capa protegida con teflón.",
+  "verdictBullets": [
+    "El secreto técnico es el 'tack press' de 3 segundos: evita que la camiseta encoja entre capa y capa y reduce el riesgo de sobrecalentar el primer vinilo.",
+    "El método Knockout (calado o sustracción) recorta el hueco en la capa inferior para que los colores encajen como un puzle sin sumar grosor ni rigidez.",
+    "El vinilo PU liso (como Siser EasyWeed) puede ir debajo o encima; los vinilos Glitter, Flock, Metálico y Puff 3D solo pueden ir en la capa superior.",
+    "Cubre siempre con lámina de teflón PTFE o papel siliconado las zonas ya estampadas que queden al descubierto para no derretirlas con la placa."
+  ],
+  "products": [
+    {
+      "name": "Siser EasyWeed HTV (Ideal para Multicapa)",
+      "badge": "Mejor Vinilo para Superposición",
+      "bestFor": "Diseños de 2, 3 o 4 colores donde necesitas pelado rápido en caliente y mínimo espesor acumulado",
+      "materialOrTech": "Poliuretano (PU) ultrafino de ~90 micras con adhesivo activable rápido",
+      "rollSizeOrFormat": "Rollos de 30,5 cm y packs surtidos de colores",
+      "durabilityOrPower": "Admite hasta 3-4 capas superpuestas manteniendo elasticidad y +50 lavados",
+      "priceRange": "24 € - 45 € / $22 - $39 USD",
+      "keySpecs": [
+        "Su grosor de 90 micras evita el efecto 'parche de cartón' al superponer dos colores",
+        "Pelado en caliente (Hot Peel) que permite retirar el liner tras solo 3 segundos de planchado",
+        "Liner transparente rígido que facilita ver y alinear la capa superior con precisión"
+      ],
+      "pros": [
+        "Se adhiere lo suficiente en 3 segundos para soltar el transportador sin esperar.",
+        "Acabado suave y flexible incluso en logotipos de varios colores."
+      ],
+      "cons": [
+        "Si superpones más de 3 capas sólidas sin método knockout, el tacto empieza a notarse grueso."
+      ],
+      "analysis": "Siser EasyWeed es el favorito indiscutible para trabajos multicapa por dos motivos técnicos: su delgadez de 90 micras y su capacidad de pelado en caliente tras un golpe de plancha corto. Cuando haces una camiseta de 3 colores, esperar 20 segundos a que enfríe cada capa (como pasa con vinilos Cold Peel) multiplica el tiempo de producción y aumenta el riesgo de mover la prenda.",
+      "queryES": "Siser EasyWeed vinilo textil colores",
+      "queryUS": "Siser EasyWeed HTV layering"
+    },
+    {
+      "name": "Láminas de Teflón PTFE Reutilizables (Protección Multicapa)",
+      "badge": "Obligatorio en Cada Capa",
+      "bestFor": "Proteger las capas anteriores que quedan fuera del transportador de la nueva capa al bajar la prensa",
+      "materialOrTech": "Tejido de fibra de vidrio antiadherente recubierto de PTFE",
+      "rollSizeOrFormat": "Pack de 3 a 5 hojas de 40 x 50 cm",
+      "durabilityOrPower": "Resiste hasta 260 °C sin pegarse al vinilo fundido",
+      "priceRange": "9 € - 14 € / $8 - $13 USD",
+      "keySpecs": [
+        "Impide que el vinilo de la primera capa se derrita contra la placa superior de aluminio",
+        "Permite dar el sellado final de 10-12 segundos sobre todo el diseño unificado",
+        "Fácil de limpiar y reutilizable indefinidamente"
+      ],
+      "pros": [
+        "Salva tu prensa de manchas imposibles de quitar si un borde de PU queda expuesto.",
+        "Suaviza el brillo superficial de las capas tras el sellado final."
+      ],
+      "cons": [
+        "Al ser opaca (marrón/negra), primero alinea el vinilo viendo a través del liner y luego coloca el teflón encima."
+      ],
+      "analysis": "En el estampado por capas, el transportador transparente de la capa superior casi nunca cubre el 100 % de la capa inferior. Si bajas la placa caliente directamente sobre el vinilo ya pegado de la capa 1, se derretirá contra el teflón de tu prensa. Colocar siempre una hoja de PTFE encima antes de bajar la plancha es la regla básica de seguridad en multicapa.",
+      "queryES": "laminas teflon PTFE prensa termica",
+      "queryUS": "PTFE teflon sheet heat press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-compatibilidad-capas-vinilo",
+      "heading": "Qué vinilos se pueden poner debajo y cuáles SOLO arriba",
+      "level": 2,
+      "paragraphs": [
+        "No todos los vinilos textiles admiten que otro vinilo se pegue encima. Los acabados con textura, purpurina o volumen no ofrecen una superficie química estable para que funda el adhesivo de una segunda capa."
+      ],
+      "table": {
+        "caption": "Compatibilidad de tipos de vinilo textil en estampado multicapa",
+        "headers": [
+          "Tipo de vinilo",
+          "¿Puede ir como capa base (debajo)?",
+          "¿Puede ir como capa superior?",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "PU Estándar (EasyWeed / HTVRONT)",
+            "Sí",
+            "Sí",
+            "Superficie lisa termoadhesiva compatible en ambas caras"
+          ],
+          [
+            "Stretch / Elástico",
+            "Sí (solo con otro Stretch)",
+            "Sí",
+            "Mantiene la elasticidad si ambas capas ceden igual"
+          ],
+          [
+            "Glitter (Purpurina)",
+            "No",
+            "Sí (última capa)",
+            "El grano rugoso de purpurina impide adherir otra capa encima"
+          ],
+          [
+            "Flock (Aterciopelado)",
+            "No",
+            "Sí (última capa)",
+            "El pelo textil no fija adhesivo de otro vinilo y se aplasta"
+          ],
+          [
+            "Puff 3D / Metálico Foil",
+            "No",
+            "Sí (última capa)",
+            "El Puff expande al calor y el Foil pierde su recubrimiento espejo"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Si quieres Glitter abajo y PU arriba",
+        "text": "Si tu diseño lleva un fondo de Glitter con letras de PU en el centro, utiliza el método Knockout en tu software de corte para recortar la silueta de las letras dentro del Glitter. Así ambos vinilos tocan directamente la tela de la camiseta y no se superponen."
+      }
+    },
+    {
+      "id": "tecnica-prensado-corto-3-segundos",
+      "heading": "La técnica del prensado corto (3 segundos) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en multicapa es planchar la capa 1 durante 15 segundos completos, luego la capa 2 otros 15 segundos y la capa 3 otros 15. Con 45 segundos de calor a 150 °C, la camiseta de algodón se encoge varios milímetros y el contorno negro ya no encaja sobre el relleno de color."
+      ],
+      "bullets": [
+        "Preplanchado inicial (5 s): elimina toda la humedad y encoge preventivamente la fibra de la camiseta ANTES de poner la primera capa.",
+        "Capa 1 (base): alinea con regla, plancha solo 3 segundos (con presión media) y retira el transportador.",
+        "Capa 2 (y sucesivas): alinea mirando a través del liner transparente, cubre TODO el conjunto con una hoja de teflón PTFE y plancha otros 3 segundos.",
+        "Sellado final (última capa): tras colocar el último color, cubre con hoja de teflón y aplica el tiempo completo recomendado (10-12 segundos a 150 °C) para fusionar todas las capas en la fibra."
+      ]
+    },
+    {
+      "id": "metodo-knockout-ahorrar-grosor",
+      "heading": "Método Knockout: cómo encajar colores sin efecto parche grueso",
+      "level": 2,
+      "paragraphs": [
+        "En diseños grandes (más de 20 cm) con 3 o 4 colores superpuestos, apilar tres láminas de PU una encima de otra crea una zona rígida poco transpirable. La solución profesional es el método Knockout (disponible en Silhouette Studio como 'Sustraer' o en Cricut Design Space como 'Rebanar/Slice').",
+        "Consiste en recortar en la capa inferior la forma exacta de la capa superior (dejando un mínimo solapamiento de 0,5 a 1 mm para compensar cualquier ligera contracción de la tela). De este modo, cada color toca directamente el algodón y el grosor final sobre el pecho es de una sola capa."
+      ]
+    },
+    {
+      "id": "truco-alineacion-marcas-registro",
+      "heading": "Usa marcas de registro para cuadrar capas complejas en segundos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un diseño tiene piezas sueltas que deben cuadrar al milímetro sobre la base, añade dos pequeños cuadrados o cruces de 1 x 1 cm en las esquinas superiores de todas las capas dentro de tu programa de diseño. Córtalos junto con cada color, alinea las marcas de registro sobre el transportador antes de planchar y retíralas de la camiseta antes de bajar la prensa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas capas de vinilo textil PU se pueden superponer como máximo?",
+      "answer": "Técnicamente se pueden apilar hasta 3 o 4 capas de PU fino (90 micras), pero a partir de la tercera capa el tacto se vuelve rígido. Para 4 o más colores en diseños grandes, conviene usar el método Knockout o pasar a transfer DTF."
+    },
+    {
+      "question": "¿Qué hago si uso vinilo Cold Peel (como HTVRONT) para hacer multicapa?",
+      "answer": "Puedes hacerlo igual, aplicando la técnica de 3-4 segundos por capa, pero tendrás que esperar unos 15-20 segundos a que baje la temperatura antes de retirar el transportador de cada capa para no estirar el vinilo."
+    },
+    {
+      "question": "¿Por qué me quedó un hueco blanco entre dos colores que estaban pegados en la pantalla?",
+      "answer": "Ocurre porque el algodón encogió un milímetro durante el primer prensado. Preplancha siempre la camiseta 5 segundos antes de empezar y añade un ligero solapamiento (bleed/offset de 0,5 mm) cuando uses el método Knockout."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vinilos-textiles-htv-amazon",
+    "siser-easyweed-vinilo-textil-analisis",
+    "htvront-vinilo-textil-pu-rollo-analisis",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

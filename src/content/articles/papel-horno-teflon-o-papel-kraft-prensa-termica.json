@@ -1,0 +1,198 @@
+{
+  "id": 122,
+  "slug": "papel-horno-teflon-o-papel-kraft-prensa-termica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-termicas",
+  "title": "¿Hoja de Teflón, Papel de Horno o Papel Kraft en la Prensa Térmica?",
+  "metaDescription": "Cuándo conviene teflón reutilizable en vinilo textil, cuándo papel pergamino en sublimación y cómo afectan al acabado mate o brillante.",
+  "primaryKeyword": "papel horno vs teflon prensa termica",
+  "secondaryKeywords": [
+    "guia papel horno vs teflon prensa termica",
+    "como calcular papel horno vs teflon prensa termica",
+    "Láminas Teflón PTFE Reutilizables",
+    "HTVRONT Auto Heat Press 2"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver papel horno vs teflon prensa termica con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Láminas Teflón PTFE Reutilizables",
+    "HTVRONT Auto Heat Press 2"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Lámina PTFE (Teflón), papel siliconado de horno y papel Kraft sin blanquear",
+    "rollWidthsCm": "Formatos estándar de 38 × 38 cm, 40 × 50 cm y rollos de 30-40 cm",
+    "tempOrDurability": "Teflón PTFE hasta 260 °C (reutilizable) | Papel horno/Kraft de un solo uso o limitado",
+    "compatibleSurfaces": "Vinilo textil (HTV), DTF, sublimación en poliéster y prensado en algodón",
+    "keyAlert": "Nunca reutilices papel de horno ni papel Kraft en sublimación: la tinta sublimada en el papel se transferirá como mancha fantasma a la siguiente camiseta."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para vinilo textil (HTV) y prensado de varias capas, la hoja de teflón (PTFE) reutilizable es la mejor opción por su durabilidad y superficie antiadherente. En cambio, para sublimación y DTF conviene usar papel de horno siliconado o papel Kraft desechable porque absorben la humedad sin atrapar tinta fantasma ni dejar brillo artificial.",
+  "verdictBullets": [
+    "La lámina de teflón PTFE soporta hasta 260 °C y cientos de ciclos en vinilo textil, pero aporta un ligero acabado satinado/brillante si toca directamente el vinilo sin su transportador.",
+    "El papel de horno (pergamino siliconado) es transpirable, barato y seguro en sublimación porque se desecha tras cada prenda evitando manchas por tinta residual.",
+    "El papel Kraft protege el plato superior y la base de la prensa en sublimación de prendas completas o cuando necesitas un acabado completamente mate en DTF.",
+    "Evita el papel encerado de cocina: la cera se derrite a 150 °C y arruina tanto la camiseta como el plato calefactor."
+  ],
+  "products": [
+    {
+      "name": "Láminas Teflón PTFE Reutilizables (Pack 3-5 uds)",
+      "badge": "Estándar en Vinilo Textil",
+      "bestFor": "Proteger prendas al planchar vinilo textil PU en múltiples capas, glitter y sellado de bordes",
+      "materialOrTech": "Fibra de vidrio recubierta de politetrafluoroetileno (PTFE) antiadherente",
+      "rollSizeOrFormat": "Hojas de 40 × 50 cm o 40 × 60 cm recortables a medida",
+      "durabilityOrPower": "Resiste hasta 260 °C y más de 500 prensados si no se dobla con pliegues agudos",
+      "priceRange": "9 € - 16 € / $9 - $15 USD",
+      "keySpecs": [
+        "Superficie antiadherente donde no se pega el adhesivo termofusible del HTV",
+        "Limpieza inmediata con un paño húmedo si cae tinta o resto de cola",
+        "Espesor fino (~0,12 mm) que transmite el calor de forma rápida y uniforme"
+      ],
+      "pros": [
+        "Ahorra dinero frente a gastar metros de papel desechable en tiradas de HTV.",
+        "Protege el recubrimiento del plato térmico frente a cremalleras o botones cercanos.",
+        "No se arruga ni se rompe al retirar la prenda con rapidez."
+      ],
+      "cons": [
+        "Deja un acabado ligeramente más brillante si prensas directamente sobre vinilo mate ya pelado.",
+        "Retiene tinta si se usa en sublimación sin cuidado, manchando futuras prendas."
+      ],
+      "analysis": "Las láminas de teflón PTFE son el accesorio más rentable si tu actividad principal es el vinilo textil (HTV). Al superponer dos o tres colores de Siser EasyWeed o HTVRONT PU, la primera capa queda expuesta sin su plástico transportador: cubrirla con una hoja de teflón impide que el adhesivo expuesto toque la plancha. Eso sí, guárdalas siempre planas o enrolladas sin doblarlas en cuatro, ya que las arrugas marcadas en la fibra de vidrio se calcan sobre el vinilo.",
+      "queryES": "laminas teflon prensa termica PTFE",
+      "queryUS": "PTFE teflon sheet heat press"
+    },
+    {
+      "name": "HTVRONT Auto Heat Press 2",
+      "badge": "Prensa Automática Segura",
+      "bestFor": "Talleres que alternan HTV, DTF y sublimación con control exacto de presión y tiempo",
+      "materialOrTech": "Prensa térmica automática con plato de 38 × 38 cm y regulación digital de presión",
+      "rollSizeOrFormat": "Área útil de 38 × 38 cm (15 × 15 pulgadas)",
+      "durabilityOrPower": "Hasta 210 °C y presión ajustable para tejidos finos o sudaderas gruesas",
+      "priceRange": "260 € - 340 € / $250 - $320 USD",
+      "keySpecs": [
+        "Bajada y apertura automática al finalizar el temporizador para evitar quemar el papel",
+        "Bandeja extraíble que facilita colocar la hoja de teflón o pergamino sin quemarse",
+        "Distribución térmica homogénea en toda la superficie del plato"
+      ],
+      "pros": [
+        "Reduce errores humanos al liberar la presión en el segundo exacto.",
+        "Muy cómoda para trabajar con hojas de papel siliconado o teflón de 40 × 50 cm.",
+        "Permite prensar DTF y HTV con acabado uniforme de esquina a esquina."
+      ],
+      "cons": [
+        "Requiere espacio fijo de mesa en comparación con una plancha portátil.",
+        "El plato inferior necesita funda protectora si sublimas diseños a sangre."
+      ],
+      "analysis": "Una buena lámina protectora rinde mucho mejor cuando trabaja junto a una prensa con temperatura y presión estables. En la HTVRONT Auto Heat Press 2, la bandeja deslizante te permite alinear la camiseta, colocar el vinilo o el transfer DTF y cubrir con papel pergamino o teflón sin riesgo de rozar el plato caliente con los nudillos. Al abrirse sola al acabar la cuenta atrás, el papel no se tuesta ni amarillea por descuidos.",
+      "queryES": "HTVRONT Auto Heat Press 2 prensa termica",
+      "queryUS": "HTVRONT Auto Heat Press 2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "comparativa-teflon-horno-kraft",
+      "heading": "Diferencias prácticas entre hoja de teflón, papel de horno y papel Kraft",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los tres materiales sirven para interponer una barrera entre el plato calefactor de la prensa térmica y la prenda, su comportamiento físico frente al vapor, la tinta y el acabado superficial es completamente distinto. Elegir mal no suele romper la máquina, pero sí provoca manchas fantasma o cambios de brillo no deseados.",
+        "El teflón (PTFE) es una malla de fibra de vidrio sellada y no porosa: retiene ligeramente el vapor de la prenda y aplana el vinilo dejando un toque satinado. Por el contrario, el papel de horno siliconado y el papel Kraft dejan escapar la humedad de la fibra y conservan un tacto más mate y natural."
+      ],
+      "table": {
+        "caption": "Comparativa de protectores térmicos según técnica de estampado",
+        "headers": [
+          "Protector",
+          "Reutilizable",
+          "Transpirabilidad",
+          "Acabado en vinilo/DTF",
+          "Técnica recomendada"
+        ],
+        "rows": [
+          [
+            "Hoja de Teflón (PTFE)",
+            "Sí (cientos de usos)",
+            "Nula (barrera sellada)",
+            "Ligeramente satinado/brillo",
+            "Vinilo textil HTV y multicapa"
+          ],
+          [
+            "Papel de horno (pergamino)",
+            "No (1 uso seguro)",
+            "Media (permite vapor)",
+            "Mate natural",
+            "Sublimación, DTF y HTV mate"
+          ],
+          [
+            "Papel Kraft marrón",
+            "No (1 uso en sublimación)",
+            "Alta (absorbe humedad/tinta)",
+            "Mate seco",
+            "Sublimación y protección base"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-usar-cada-uno",
+      "heading": "Cuándo elegir cada material según tu proyecto",
+      "level": 2,
+      "paragraphs": [
+        "Si estampas vinilo textil PU (como Siser EasyWeed o HTVRONT), utiliza la hoja de teflón siempre que hagas un segundo prensado de fijación o cuando superpongas varias capas de colores. Ahorrarás papel y protegerás el plato frente a restos de adhesivo.",
+        "Si haces sublimación en poliéster, olvida el teflón: el gas de la tinta atraviesa el papel de sublimación y puede manchar la superficie del PTFE, transfiriéndose a la siguiente camiseta blanca. En sublimación usa siempre papel Kraft limpio o papel de horno desechable tanto encima del diseño como debajo de la prenda si la tinta puede traspasar."
+      ],
+      "bullets": [
+        "Vinilo textil Puff 3D: usa papel de horno fino en lugar de teflón pesado si quieres mantener la textura mate del espumado.",
+        "Transfers DTF (segundo prensado): el papel pergamino siliconado o el papel Kraft dan un acabado mate mucho más integrado en la tela que el teflón.",
+        "Never use waxed paper: el papel parafinado o encerado de cocina se funde a 150 °C y deja manchas grasas permanentes."
+      ]
+    },
+    {
+      "id": "impacto-en-temperatura-y-tiempo",
+      "heading": "¿Hay que subir la temperatura al usar teflón o papel Kraft?",
+      "level": 2,
+      "paragraphs": [
+        "Una lámina de teflón estándar o una hoja de papel de horno apenas restan entre 1 y 3 °C reales al plato térmico, por lo que no necesitas modificar el ajuste estándar de 150 °C en vinilo textil. Sin embargo, el papel Kraft grueso (de 60-80 g/m²) o varias capas dobladas sí actúan como aislante.",
+        "Si colocas papel Kraft grueso sobre un diseño de sublimación o HTV, añade 2 a 3 segundos extra al temporizador o verifica con un termómetro que la temperatura bajo el papel alcanza el rango del fabricante."
+      ],
+      "callout": {
+        "label": "Cuidado con el teflón doblado",
+        "text": "Nunca dobles las hojas de teflón para guardarlas en un cajón. Una vez que la fibra de vidrio interna se quiebra formando una arruga, esa marca quedará grabada sobre cualquier vinilo liso que presiones."
+      }
+    },
+    {
+      "id": "limpieza-y-funda-de-plato",
+      "heading": "Funda de teflón fija para el plato vs. hoja suelta",
+      "level": 2,
+      "paragraphs": [
+        "Muchos talleres instalan una funda elástica de teflón directamente sobre el plato superior de la prensa para protegerlo de forma permanente. Es muy cómoda en producción rápida de HTV, aunque reduce ligeramente la transferencia de calor si no ajustas bien el tiempo y exige limpiarla con frecuencia.",
+        "Para combinar HTV, DTF y sublimación en una misma máquina sin contaminaciones cruzadas, resulta mucho más práctico mantener el plato desnudo limpio y elegir en cada trabajo una hoja suelta de teflón o papel pergamino nuevo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar papel de aluminio en la prensa térmica en lugar de teflón?",
+      "answer": "No es recomendable. El papel de aluminio se arruga con facilidad, refleja parte del calor de forma irregular y puede marcar líneas permanentes sobre el vinilo textil o rayar el plato de teflón de la prensa."
+    },
+    {
+      "question": "¿El papel de horno de supermercado aguanta 200 °C para sublimación?",
+      "answer": "Sí, el papel vegetal o de horno siliconado blanco o marrón sin blanquear suele soportar hasta 220 °C sin quemarse. Asegúrate únicamente de que no sea papel encerado ni papel film de cocina."
+    },
+    {
+      "question": "¿Por qué mi vinilo mate queda brillante después de prensarlo con hoja de teflón?",
+      "answer": "Porque la superficie ultralisada del PTFE aplasta la microtextura mate del poliuretano bajo calor y presión. Si quieres conservar el acabado mate tras retirar el transportador, realiza el prensado final de sellado usando papel de horno o papel Kraft."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-termicas-camisetas-vinilo",
+    "htvront-auto-heat-press-2-analisis-opiniones",
+    "cricut-easypress-3-analisis-opiniones",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

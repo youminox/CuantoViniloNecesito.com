@@ -1,0 +1,186 @@
+{
+  "id": 137,
+  "slug": "como-cortar-vinilo-mas-largo-que-tapete-cricut",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plotters-de-corte",
+  "title": "Cómo Cortar Diseños Más Grandes que tu Tapete de 30×30 cm (Slicing)",
+  "metaDescription": "Cómo dividir rótulos y murales en secciones limpias (tiling/slice) con marcas de registro para unirlos sin que se note la costura.",
+  "primaryKeyword": "cortar vinilo mas largo que tapete",
+  "secondaryKeywords": [
+    "guia cortar vinilo mas largo que tapete",
+    "como calcular cortar vinilo mas largo que tapete",
+    "Cricut Maker 4",
+    "Oracal 651"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver cortar vinilo mas largo que tapete con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Cricut Maker 4",
+    "Oracal 651"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Técnica de panelado / Slicing (Tiling) en vinilo adhesivo y textil",
+    "rollWidthsCm": "Tapete estándar 29,2 x 29,2 cm útiles; tapete largo 29,2 x 59,7 cm",
+    "tempOrDurability": "Solapamiento de 2 a 3 mm o unión a testa según acabado mate/brillo",
+    "compatibleSurfaces": "Escaparates, paredes, puertas, tableros de madera y carrocerías",
+    "keyAlert": "Evita cortar letras por la mitad siempre que puedas: divide el diseño entre palabras o aprovecha trazos verticales de separación."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para cortar un diseño más grande que tu tapete de 30 x 30 cm usa la herramienta Dividir (Slice) en Cricut Design Space o Cuchillo en Silhouette Studio, fragmentando el gráfico en bloques de hasta 28 x 28 cm con marcas de registro (cuadrados guía) compartidas. Al transferir cada panel, alinea primero las marcas guía para que la unión quede recta.",
+  "verdictBullets": [
+    "Divide siempre entre espacios vacíos o líneas naturales del diseño para ocultar cualquier costura.",
+    "Añade dos pequeños cuadrados o diamantes de registro del mismo color en la unión entre paneles para alinearlos al milímetro.",
+    "Si trabajas con frecuencia rótulos de hasta 60 cm, un tapete largo de 30,5 x 61 cm te ahorra la mitad de los cortes."
+  ],
+  "products": [
+    {
+      "name": "Cricut Maker 4",
+      "badge": "Corte Rápido en Paneles",
+      "bestFor": "Troquelar múltiples paneles consecutivos de gran formato en menos tiempo y con precisión",
+      "materialOrTech": "Plotter adaptativo de 30,5 cm con velocidad x2 y compatibilidad con tapetes de 61 cm",
+      "rollSizeOrFormat": "29,2 x 29,2 cm (tapete estándar); hasta 33 cm x 3,6 m con Smart Materials",
+      "durabilityOrPower": "4.000 gf de presión máxima",
+      "priceRange": "399 € - 449 € / $399 - $429 USD",
+      "keySpecs": [
+        "Admite tapetes largos de 30,5 x 61 cm para reducir el número de uniones",
+        "Corte hasta 2 veces más rápido al encadenar varios paneles de un mural",
+        "Modo sin tapete hasta 3,6 metros de largo usando Smart Vinyl de 33 cm"
+      ],
+      "pros": [
+        "Reduce a la mitad el tiempo de espera cuando cortas 4 o 6 paneles seguidos.",
+        "Repite dimensiones exactas entre tapetes sin desviaciones de escala."
+      ],
+      "cons": [
+        "Con vinilos genéricos de 30,5 cm sigue limitando cada pieza al largo del tapete."
+      ],
+      "analysis": "Cuando divides un rótulo de 120 cm en cuatro o cinco tapetes sucesivos, la velocidad de corte marca la diferencia entre terminar en diez minutos o perder media hora. La Cricut Maker 4 procesa cada panel con gran rapidez y mantiene la escala exacta entre bloques para que las líneas horizontales encajen al juntarlas sobre el cristal o la pared.",
+      "queryES": "Cricut Maker 4",
+      "queryUS": "Cricut Maker 4"
+    },
+    {
+      "name": "Oracal 651",
+      "badge": "Estabilidad en Uniones",
+      "bestFor": "Rótulos de escaparate, carteles y letras grandes divididas en paneles",
+      "materialOrTech": "Vinilo PVC calandrado polimérico de 63-70 micras con adhesivo permanente",
+      "rollSizeOrFormat": "Rollos de 30,5 cm x 1,5 m / 3 m / 5 m",
+      "durabilityOrPower": "Hasta 6 años en exterior sin encogimiento visible en las juntas",
+      "priceRange": "12 € - 25 € / $10 - $22 USD",
+      "keySpecs": [
+        "Baja retracción dimensional que evita que se abra una rendija en las uniones",
+        "Espesor fino de ~65 micras que disimula el escalón si solapas 2 mm",
+        "Excelente pelado de letras grandes sin romper el transportador"
+      ],
+      "pros": [
+        "Al tener poco encogimiento, las uniones a testa no se separan con el sol.",
+        "Muy fácil de transferir en seco con cinta transportadora media."
+      ],
+      "cons": [
+        "Al ser permanente, si pegas torcido el segundo panel no podrás despegarlo fácil en pared pintada."
+      ],
+      "analysis": "En diseños divididos en paneles, usar un vinilo barato con alta retracción es un error seguro: a los dos meses de darle el sol al escaparate, cada panel encoge 1 mm y aparece una línea vacía en medio del rótulo. Oracal 651 mantiene sus dimensiones estables y su grosor contenido hace casi invisible el solapamiento.",
+      "queryES": "Oracal 651 vinilo adhesivo permanente",
+      "queryUS": "Oracal 651 permanent vinyl roll"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-usar-slicing-vs-tapete-largo",
+      "heading": "Límites reales del tapete y cuándo compensa dividir (Slicing)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque compres un tapete de 30,5 x 30,5 cm, el área de corte útil en Cricut Design Space es de 29,2 x 29,2 cm (11,5 x 11,5 pulgadas). Si pasas al tapete largo de 30,5 x 61 cm, subes a 29,2 x 59,7 cm. Cualquier gráfico que supere esas medidas en ambos ejes —por ejemplo un mural de 90 x 60 cm o un letrero de escaparate de 140 x 45 cm— necesita dividirse en paneles.",
+        "Antes de cortar a ciegas, observa tu diseño: si es una frase larga, casi nunca hace falta cortar letras por la mitad. Basta con desagrupar palabras o líneas de texto y colocarlas en varios tapetes aprovechando el espacio al máximo."
+      ],
+      "table": {
+        "caption": "Opciones de corte según dimensiones del diseño final",
+        "headers": [
+          "Tamaño del diseño",
+          "Solución recomendada",
+          "Uniones necesarias"
+        ],
+        "rows": [
+          [
+            "Hasta 29 x 29 cm",
+            "Tapete estándar 30,5 x 30,5 cm",
+            "0 (una pieza)"
+          ],
+          [
+            "Hasta 29 x 59 cm",
+            "Tapete largo 30,5 x 61 cm",
+            "0 (una pieza)"
+          ],
+          [
+            "50 x 50 cm a 120 x 80 cm",
+            "Slicing en paneles de 28 x 28 cm + marcas guía",
+            "2 a 6 uniones"
+          ],
+          [
+            "Más de 60 cm de largo x <30 cm alto",
+            "Corte sin tapete (Cameo 5 o Smart Vinyl)",
+            "0 (tira continua)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-slice-design-space-silhouette",
+      "heading": "Paso a paso para dividir un gráfico grande con marcas de registro",
+      "level": 2,
+      "paragraphs": [
+        "1. Importa tu archivo SVG al lienzo y escálalo al tamaño real final (por ejemplo, 80 x 50 cm). Si el diseño tiene varias piezas sueltas del mismo color, selecciónalas todas y pulsa 'Soldar' (Weld) o 'Adjuntar' temporalmente tras unirlas.",
+        "2. Crea un cuadrado de 28 x 28 cm (dejando margen de seguridad frente a los 29,2 cm máximos) y colócalo sobre el primer cuadrante del diseño. Duplica ese cuadrado tantas veces como necesites hasta cubrir todo el gráfico sin dejar huecos. Si quieres un solapamiento de 2 mm para que no quede rendija, superpón los cuadrados 2 mm entre sí.",
+        "3. Selecciona el primer cuadrado y el diseño principal (solo dos elementos a la vez en Cricut) y pulsa 'Dividir' (Slice). Repite con cada cuadrado hasta obtener todos los paneles independientes.",
+        "4. Añade dos pequeños triángulos o cuadrados de 1 x 1 cm justo encima y debajo de la línea de corte de cada unión, duplicándolos en ambos paneles contiguos (usa 'Adjuntar' dentro de cada panel). Esas marcas guía te permitirán encajar el panel 2 sobre el panel 1 con precisión milimétrica antes de presionar el vinilo."
+      ],
+      "callout": {
+        "label": "Unión a testa vs solapamiento",
+        "text": "En vinilo adhesivo mate o satinado es mejor unir a testa (borde con borde sin montar) o solapar apenas 1-2 mm; en vinilo textil HTV nunca solapes un panel sobre otro si el vinilo inferior tiene acabado metálico o glitter, porque el adhesivo no agarrará bien."
+      }
+    },
+    {
+      "id": "como-alinear-paneles-con-transfer",
+      "heading": "Cómo pegar los paneles en la pared o cristal sin torcerlos",
+      "level": 2,
+      "paragraphs": [
+        "Pela cada panel y aplica cinta transportadora (transfer tape). Pega primero el panel izquierdo en su sitio usando cinta de carrocero y un nivel de burbuja, incluyendo sus marcas guía superiores e inferiores. Después, sin despegar del todo el respaldo del segundo panel, haz coincidir sus marcas guía exactamente encima de las del primero (ayúdate con papel encerado o el propio liner doblado debajo).",
+        "Cuando ambas marcas coincidan a la perfección, fija el segundo panel con cinta de carrocero en el borde derecho, retira el papel trasero, espatula desde el centro hacia fuera y, al terminar, retira con cuidado los cuadraditos guía de la pared o cristal."
+      ]
+    },
+    {
+      "id": "errores-evitar-al-panelar",
+      "heading": "Tres errores que arruinan un diseño panelado",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es olvidar desactivar el cambio automático de escala o mover un panel después de añadir las marcas guía. El segundo es dividir justo por el trazo fino de una letra curva: busca siempre zonas rectas o espacios entre letras. El tercero es usar transfer de adherencia excesiva en paredes pintadas, que puede arrancar la pintura al retirarlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué Cricut Design Space no me deja pulsar 'Dividir' (Slice)?",
+      "answer": "La herramienta Slice solo funciona cuando seleccionas exactamente dos capas al mismo tiempo. Si tu gráfico tiene varias capas agrupadas, primero debes seleccionarlas y pulsar 'Soldar' (Weld) o 'Unir' (Combine > Unite) para convertirlas en una sola capa antes de dividir con el cuadrado."
+    },
+    {
+      "question": "¿Cuánto debo solapar los paneles de vinilo para que no quede hueco?",
+      "answer": "Entre 1 y 2 mm es suficiente cuando usas vinilos estables como Oracal 651. Un solapamiento mayor de 5 mm crea un escalón muy visible a contraluz, especialmente en escaparates."
+    },
+    {
+      "question": "¿Puedo hacer diseños más largos que el tapete sin dividirlos?",
+      "answer": "Sí, pero depende del plotter: en Silhouette Cameo 5 puedes cargar rollos estándar de 30,5 cm y cortar hasta 3 metros sin tapete. En Cricut Maker 3/4 y Explore 3/4 necesitas usar rollos Smart Materials de 33 cm para cortar de forma continua sin tapete."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plotters-corte-vinilo-calidad-precio",
+    "cricut-maker-4-analisis-opiniones",
+    "cricut-joy-xtra-analisis-opiniones",
+    "mejores-prensas-termicas-camisetas-vinilo"
+  ]
+}

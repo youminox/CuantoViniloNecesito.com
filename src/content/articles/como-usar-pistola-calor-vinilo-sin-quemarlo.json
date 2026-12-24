@@ -1,0 +1,188 @@
+{
+  "id": 111,
+  "slug": "como-usar-pistola-calor-vinilo-sin-quemarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-cuchillas-accesorios",
+  "title": "Cómo Usar una Pistola de Calor en Vinilo sin Quemarlo ni Derretirlo",
+  "metaDescription": "Distancia segura (15–20 cm), movimiento constante en abanico y rangos exactos: 60 °C para moldear, 95 °C para post-heating y 70 °C para retirar.",
+  "primaryKeyword": "usar pistola calor vinilo sin quemar",
+  "secondaryKeywords": [
+    "guia usar pistola calor vinilo sin quemar",
+    "como calcular usar pistola calor vinilo sin quemar",
+    "Steinel HL 1920 E",
+    "Etekcity Lasergrip 1080"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver usar pistola calor vinilo sin quemar con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Steinel HL 1920 E",
+    "Etekcity Lasergrip 1080"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Decapadora térmica regulable para car wrapping, muebles y retirada de vinilos",
+    "rollWidthsCm": "Distancia óptima de boquilla: 15-20 cm con movimiento continuo en abanico",
+    "tempOrDurability": "Moldeo: 55-65 °C | Retirada limpia: 65-75 °C | Post-heating: 90-95 °C (máx. 105 °C)",
+    "compatibleSurfaces": "Vinilo fundido 3M/Avery, vinilo decorativo PVC, cromados y carrocerías",
+    "keyAlert": "Una pistola barata de solo 2 posiciones (350 °C / 550 °C) quema el vinilo en menos de 2 segundos si te acercas demasiado; usa siempre regulación progresiva de temperatura."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1227,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para usar una pistola de calor en vinilo sin quemarlo, mantenla a 15-20 cm de distancia en movimiento constante en abanico y regula la temperatura según la fase: 55-65 °C en superficie para ablandar y moldear, 65-75 °C para retirar vinilo viejo sin residuos, y 90-95 °C para el post-heating final.",
+  "verdictBullets": [
+    "Nunca dejes el chorro de aire fijo en un punto más de un segundo: el PVC pasa de blando a derretido o con brillo quemado al instante.",
+    "Distinguir entre la temperatura del aire en la boquilla (150-300 °C) y la temperatura real sobre el vinilo (60-95 °C) es clave; mide siempre con termómetro IR.",
+    "Las pistolas de calor con control electrónico progresivo (como Steinel HL 1920 E) permiten trabajar mucho más cerca y con menos sustos que las de obra de 2 velocidades.",
+    "En vinilos brillo o cromados, calentar en exceso genera 'piel de naranja' o manchas opacas permanentes."
+  ],
+  "products": [
+    {
+      "name": "Steinel HL 1920 E Pistola de Calor Regulable (1600 W)",
+      "badge": "Referencia en Car Wrapping",
+      "bestFor": "Moldear vinilo automotriz, hacer post-heating preciso a 95 °C y forrar muebles sin quemar bordes",
+      "materialOrTech": "Decapadora profesional alemana con rueda de ajuste progresivo de temperatura (80 °C - 600 °C) y 3 caudales de aire",
+      "rollSizeOrFormat": "Ergonómica con apoyo trasero estable para trabajar manos libres",
+      "durabilityOrPower": "2000 W / 1600 W según versión con fusible térmico de seguridad",
+      "priceRange": "55 € - 78 € / $60 - $85 USD",
+      "keySpecs": [
+        "Control continuo en 9 niveles desde 80 °C en boquilla hasta 600 °C",
+        "Flujo de aire regulable en 3 etapas para no levantar bordes finos con viento excesivo",
+        "Cable largo de taller y peso equilibrado (~800 g) que no cansa la muñeca"
+      ],
+      "pros": [
+        "Permite trabajar en niveles bajos (150-220 °C en boquilla) ideales para que el vinilo alcance 60-95 °C con total suavidad.",
+        "Fiabilidad mecánica muy superior a las pistolas genéricas de bricolaje."
+      ],
+      "cons": [
+        "No incluye pantalla digital exacta (para eso está su hermana Steinel HL 2020 E), por lo que conviene combinarla con termómetro IR."
+      ],
+      "analysis": "En trabajos de vinilo, una pistola de calor de obra sin regulación (que solo tiene posición I a 350 °C y II a 550 °C) obliga a alejar muchísimo el brazo para no perforar la lámina. La Steinel HL 1920 E resuelve ese problema con su rueda de ajuste continuo y selector de caudal bajo: en el nivel 2 o 3 obtienes una brisa cálida muy controlable que ablanda el vinilo de manera uniforme sin quemar gomas ni molduras cercanas.",
+      "queryES": "Steinel HL 1920 E pistola de calor",
+      "queryUS": "Steinel HL 1920 E heat gun"
+    },
+    {
+      "name": "Etekcity Lasergrip 1080 Termómetro Infrarrojo",
+      "badge": "Pareja Obligatoria de la Decapadora",
+      "bestFor": "Comprobar en 0,5 s la temperatura exacta que está recibiendo el vinilo para clavar los 95 °C sin pasarse",
+      "materialOrTech": "Pirómetro láser infrarrojo sin contacto con óptica 12:1",
+      "rollSizeOrFormat": "Pistola compacta con batería de 9V",
+      "durabilityOrPower": "Rango de -50 °C a 550 °C | Respuesta < 500 ms",
+      "priceRange": "18 € - 25 € / $17 - $24 USD",
+      "keySpecs": [
+        "Mide directamente la temperatura superficial del vinilo mientras aplicas calor",
+        "Evita superar los 105-110 °C donde el PVC empieza a degradarse o perder brillo",
+        "Indispensable para verificar el post-heating en canales profundos de carrocería"
+      ],
+      "pros": [
+        "Elimina el método 'a ojo' cuando empiezas a usar una pistola de calor.",
+        "Muy barato frente al coste de reponer un paño entero de vinilo 3M quemado."
+      ],
+      "cons": [
+        "En vinilos cromados espejo hay que medir sobre un trozo de cinta mate pegada al lado."
+      ],
+      "analysis": "La regla de oro en car wrapping profesional es no fiarse nunca del tacto de la mano para saber si el vinilo está a 60 °C o a 95 °C (a partir de 55 °C ya quema al dedo). Combinar la decapadora con el Etekcity Lasergrip 1080 te permite calentar con seguridad sabiendo al grado exacto cuándo parar.",
+      "queryES": "Etekcity Lasergrip 1080 termometro infrarrojo",
+      "queryUS": "Etekcity Lasergrip 1080 infrared thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rangos-temperatura-segun-objetivo",
+      "heading": "Los 3 rangos exactos de temperatura sobre el vinilo (y cómo no pasarse)",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental no confundir la temperatura que sale por la boquilla metálica de la pistola (que suele ajustarse entre 150 °C y 250 °C) con la temperatura que alcanza realmente la lámina de vinilo a 15-20 cm de distancia. El objetivo es llevar la superficie del vinilo a estos tres umbrales:"
+      ],
+      "table": {
+        "caption": "Temperaturas objetivo en superficie de vinilo y técnica de aplicación",
+        "headers": [
+          "Fase de trabajo",
+          "Temperatura en el vinilo",
+          "Distancia y movimiento",
+          "Qué ocurre si te pasas"
+        ],
+        "rows": [
+          [
+            "Moldeo / Relajar arrugas",
+            "55 °C - 65 °C",
+            "18 - 20 cm en abanico rápido",
+            "El vinilo se vuelve chicle y pierde grosor al estirar"
+          ],
+          [
+            "Retirada de vinilo viejo",
+            "65 °C - 75 °C",
+            "15 cm avanzando delante de la mano",
+            "Si pasas de 90 °C, el adhesivo se queda pegado en la chapa"
+          ],
+          [
+            "Post-heating (fijación final)",
+            "90 °C - 95 °C",
+            "12 - 15 cm continuo midiendo con IR",
+            "Por encima de 110 °C quema el brillo y marca piel de naranja"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de oro para retirar vinilo viejo",
+        "text": "Si calientas demasiado poco (30 °C), el vinilo se rompe en trocitos diminutos. Si calientas demasiado (+95 °C), el vinilo sale entero pero deja toda la goma pegada en la pintura. El punto dulce de 65-75 °C permite que el vinilo y su adhesivo salgan juntos de una pieza."
+      }
+    },
+    {
+      "id": "tecnica-distancia-movimiento-abanico",
+      "heading": "Distancia segura y movimiento en abanico: la técnica correcta",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los agujeros y quemaduras en vinilo ocurren porque el instalador se queda mirando una arruga y deja la boquilla apuntando fija al mismo centímetro cuadrado durante 3 segundos.",
+        "Sujeta la pistola a unos 15-20 cm de la superficie, formando un ángulo ligero (nunca completamente perpendicular si hay bordes levantados debajo) y muévela constantemente de lado a lado en abanico suave. Cuando veas que las arrugas o 'dedos' del vinilo se alisan solos por el calor ('glassing'), aparta la pistola de inmediato."
+      ],
+      "bullets": [
+        "Usa caudal de aire bajo-medio para no levantar el liner o meter polvo bajo el adhesivo.",
+        "Protege gomas de ventanillas, plásticos sin pintar y faros tapándolos o desviando el chorro de aire.",
+        "Nunca apoyes la pistola caliente boca abajo sobre la mesa o encima de un rollo de vinilo: ponla siempre vertical sobre su base trasera hasta que enfríe."
+      ]
+    },
+    {
+      "id": "cuidado-especial-vinilos-mate-satinado-cromo",
+      "heading": "Precaución extra en vinilos mate, satinado y cromo espejo",
+      "level": 2,
+      "paragraphs": [
+        "Los vinilos brillantes perdonan algo mejor el calor moderado, pero los acabados mate y satinado son extremadamente sensibles al exceso de temperatura: si superas los 105 °C o pasas la espátula demasiado fuerte mientras el PVC está muy caliente, dejarás brillos permanentes imposibles de quitar.",
+        "Por su parte, los vinilos efecto cromo espejo no admiten estiramientos fuertes ni calor intenso: se blanquean al instante si los fuerzas por encima de 55-60 °C."
+      ]
+    },
+    {
+      "id": "por-que-no-usar-mechero-ni-soplete",
+      "heading": "Por qué evitar sopletes de gas o mecheros sobre vinilo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque hayas visto en vídeos rápidos pasar un soplete de gas sobre bordes de vinilo, la llama directa supera los 1.000 °C y no ofrece control térmico alguno. Un mínimo descuido carboniza el borde del vinilo, reseca las gomas del coche o daña la laca de la pintura. Una decapadora eléctrica regulable hace el mismo trabajo con seguridad total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un secador de pelo en lugar de una pistola de calor para vinilo de coche?",
+      "answer": "Un secador de pelo sirve para moldear vinilo de muebles o hacer pequeñas curvas (alcanza 55-65 °C), pero NO alcanza los 90-95 °C necesarios para hacer un post-heating real en car wrapping. Sin post-heating, el vinilo en canales y parachoques acabará levantándose."
+    },
+    {
+      "question": "¿Qué hago si el vinilo se ha quedado ligeramente opaco o quemado en una zona?",
+      "answer": "Si solo ha perdido algo de brillo superficial en vinilo brillo sin derretirse, a veces un calor suave controlado recupera parte del acabado (efecto autorreparación en algunos cast modernos), pero si aparece textura rugosa o quemadura en mate, la única solución es sustituir esa pieza."
+    },
+    {
+      "question": "¿Se puede usar pistola de calor para planchar vinilo textil HTV en camisetas?",
+      "answer": "No. El vinilo textil requiere calor directo combinado con presión uniforme (20-30 kg) para fundir el adhesivo dentro de las fibras del algodón. Una pistola de calor solo quema la tela sin ejercer presión."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-pelar-aplicar-vinilo",
+    "foshio-vvivid-kit-wrapping-espatulas-analisis",
+    "mejores-pistolas-calor-decapadoras-vinilo-wrapping",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

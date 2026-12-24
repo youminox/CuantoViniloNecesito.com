@@ -1,0 +1,191 @@
+{
+  "id": 89,
+  "slug": "cricut-design-space-vs-silhouette-studio-costes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "plotters-de-corte",
+  "title": "Cricut Design Space vs Silhouette Studio: ¿Hay que Pagar Suscripción?",
+  "metaDescription": "Desglose transparente de funciones gratuitas, Cricut Access mensual y licencias de pago único Designer/Business de Silhouette Studio.",
+  "primaryKeyword": "cricut design space vs silhouette studio",
+  "secondaryKeywords": [
+    "guia cricut design space vs silhouette studio",
+    "como calcular cricut design space vs silhouette studio",
+    "Cricut Maker 4",
+    "Silhouette Cameo 5"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver cricut design space vs silhouette studio con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Cricut Maker 4",
+    "Silhouette Cameo 5"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Software de vectorización, nesting y control de plotter de corte",
+    "rollWidthsCm": "Compatible con formatos de 13 cm a 61 cm según máquina",
+    "tempOrDurability": "Cricut: gratuito con suscripción opcional | Silhouette: gratuito + licencia perpetua opcional",
+    "compatibleSurfaces": "Flujos de vinilo textil HTV, adhesivo, Print Then Cut y papelería",
+    "keyAlert": "Ninguno de los dos programas exige pagar cuota mensual obligatoria para cortar tus propios archivos SVG o PNG, pero Silhouette Studio pide edición Designer (pago único) para abrir SVG."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1084,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Ni Cricut Design Space ni Silhouette Studio te obligan a pagar una suscripción mensual para cortar tus propios diseños. En Cricut puedes subir archivos SVG y PNG gratis, pagando Cricut Access (aprox. 10 €/mes) solo por su biblioteca de fuentes y gráficos. En Silhouette Studio la versión gratuita trabaja offline, y por un pago único (~50 €) desbloqueas SVG y nesting avanzado para siempre.",
+  "verdictBullets": [
+    "Cricut Design Space permite importar archivos SVG de forma gratuita, pero depende 100 % de conexión a internet para enviar trabajos al plotter.",
+    "Silhouette Studio funciona en local sin internet y ofrece herramientas de edición vectorial mucho más potentes desde su versión básica gratuita.",
+    "La edición Business de Silhouette Studio (pago único) añade nesting automático real y exportación a SVG/PDF, ideal para talleres.",
+    "A 3 años vista, la licencia perpetua Designer o Business de Silhouette resulta notablemente más barata que mantener una suscripción activa a Cricut Access."
+  ],
+  "products": [
+    {
+      "name": "Silhouette Cameo 5 (con Silhouette Studio)",
+      "badge": "Sin Cuotas Mensuales",
+      "bestFor": "Talleres y emprendedores que diseñan en local, hacen nesting y evitan suscripciones recurrentes",
+      "materialOrTech": "Plotter de 30,5 cm con software de escritorio local de edición vectorial avanzada",
+      "rollSizeOrFormat": "30,5 cm (12\") de ancho; corte sin tapete hasta 3 metros",
+      "durabilityOrPower": "Hasta 5.000 gf en carro secundario; doble cabezal",
+      "priceRange": "320 € - 360 € / $300 - $349 USD",
+      "keySpecs": [
+        "Silhouette Studio Basic gratuito con trazado automático de imágenes y edición de nodos",
+        "Actualización opcional Designer/Business de pago único (sin mensualidades)",
+        "Trabajo 100 % offline sin depender de servidores en la nube"
+      ],
+      "pros": [
+        "Libertad total para trabajar sin internet en ferias, talleres o tiendas.",
+        "Herramientas de edición de nodos, desplazamiento y ahorro de vinilo muy superiores.",
+        "Coste de software predecible mediante licencia perpetua."
+      ],
+      "cons": [
+        "La versión gratuita básica no abre archivos SVG directamente (solo DXF y PNG).",
+        "Interfaz con más botones que requiere unos días extra de práctica."
+      ],
+      "analysis": "Para un emprendimiento que crea o modifica diseños propios en Illustrator, CorelDRAW o Canva, el ecosistema de Silhouette Cameo 5 ofrece el mejor retorno a medio plazo. Incluso pagando una sola vez la actualización a Designer Edition para importar archivos SVG limpios y desbloquear el cuchillo divisor y las reglas avanzadas, amortizas el gasto en pocos meses frente a cualquier suscripción recurrente y mantienes el control local de tus archivos.",
+      "queryES": "Silhouette Cameo 5 plotter corte",
+      "queryUS": "Silhouette Cameo 5 vinyl cutter"
+    },
+    {
+      "name": "Cricut Maker 4 (con Design Space)",
+      "badge": "SVG Gratis sin Editar",
+      "bestFor": "Usuarios que descargan archivos listos o prefieren una interfaz guiada sin editar nodos",
+      "materialOrTech": "Plotter de 30,5 cm / 33 cm Smart con software en la nube y app móvil",
+      "rollSizeOrFormat": "30,5 cm con tapete; 33 cm con Smart Materials",
+      "durabilityOrPower": "Hasta 4.000 gf con detección automática de herramientas",
+      "priceRange": "399 € - 449 € / $399 - $429 USD",
+      "keySpecs": [
+        "Importación gratuita de SVG, DXF, PNG y JPG desde la cuenta básica",
+        "Sincronización automática de proyectos entre ordenador, iPad y móvil",
+        "Cricut Access opcional con miles de fuentes y proyectos listos para cortar"
+      ],
+      "pros": [
+        "Puedes cortar archivos SVG descargados desde el primer minuto sin pagar extras.",
+        "Curva de aprendizaje muy rápida con asistentes paso a paso.",
+        "Ideal si alternas diseño en tablet y corte rápido en taller."
+      ],
+      "cons": [
+        "No tiene edición avanzada de nodos ni nesting automático real en versión gratuita.",
+        "Exige conexión a internet estable para enviar los trabajos a la máquina."
+      ],
+      "analysis": "Cricut Design Space brilla por su accesibilidad: si compras tus vectores en Etsy o los creas fuera en Canva/Illustrator, puedes subir los SVG sin pagar ni un céntimo y lanzarlos a la Cricut Maker 4 desde el ordenador o el móvil. El peaje llega si quieres diseñar directamente dentro del programa o usar sus fuentes y funciones de eliminación automática de fondo, donde sí te empujará hacia la suscripción mensual de Cricut Access.",
+      "queryES": "Cricut Maker 4 maquina corte",
+      "queryUS": "Cricut Maker 4 cutting machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-costes-licencias",
+      "heading": "Desglose real de costes: versión gratuita frente a pagos opcionales",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito extendido de que las máquinas Cricut dejan de funcionar si no pagas una cuota mensual, o que Silhouette cobra por cada diseño. Ninguna de las dos afirmaciones es cierta: ambas marcas entregan su software base de forma gratuita para cortar proyectos propios.",
+        "La diferencia está en qué funciones quedan detrás de la barrera de pago y bajo qué modelo comercial (suscripción mensual frente a licencia perpetua de por vida)."
+      ],
+      "table": {
+        "caption": "Comparativa de funciones y precios entre Cricut Design Space y Silhouette Studio",
+        "headers": [
+          "Característica",
+          "Cricut Design Space",
+          "Silhouette Studio"
+        ],
+        "rows": [
+          [
+            "Precio versión base",
+            "0 € (Gratuita)",
+            "0 € (Basic Edition)"
+          ],
+          [
+            "Importar archivos SVG",
+            "Gratis en versión base",
+            "Requiere Designer Edition (~50 € pago único)"
+          ],
+          [
+            "Edición de nodos vectoriales",
+            "Muy limitada (solo formas básicas)",
+            "Completa gratis en versión base"
+          ],
+          [
+            "Nesting / Ahorro de vinilo",
+            "Manual en vista previa",
+            "Automático en Designer Plus / Business"
+          ],
+          [
+            "Suscripción mensual",
+            "Cricut Access (~9,99 €/mes o 99 €/año)",
+            "No existe para usar el software (solo tienda)"
+          ],
+          [
+            "Modo sin internet (Offline)",
+            "No (requiere nube para enviar corte)",
+            "Sí (100 % local en PC/Mac)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-compensa-cricut-access",
+      "heading": "Cuándo merece la pena pagar Cricut Access y cuándo cancelar",
+      "level": 2,
+      "paragraphs": [
+        "Cricut Access cuesta alrededor de 10 euros al mes (o unos 100 euros al año) e incluye acceso ilimitado a más de 100.000 imágenes, cientos de tipografías comerciales, herramienta de deformación de texto (Warp) y borrador automático de fondos en imágenes.",
+        "Compensa pagarlo únicamente si haces regalos variados, decoración de eventos o papelería rápida sin saber usar programas de diseño externos. En cambio, si ya diseñas tus logotipos en Canva, Illustrator o Inkscape y solo usas Design Space como puente para enviar el corte, pagar Cricut Access es tirar el dinero."
+      ]
+    },
+    {
+      "id": "ediciones-silhouette-studio-cual-elegir",
+      "heading": "Ediciones de Silhouette Studio: Basic, Designer y Business",
+      "level": 2,
+      "paragraphs": [
+        "Silhouette Studio se divide en cuatro niveles de licencia perpetua (pagas una vez y es tuya para siempre en hasta 3 ordenadores). La versión Basic gratuita basta si trabajas con PNGs trazados o archivos DXF exportados desde otro programa.",
+        "Sin embargo, dar el salto a Designer Edition (~50 € en oferta frecuente) desbloquea la apertura directa de archivos SVG, reglas de alineación y cuchillas de corte manuales. Si tienes un taller de camisetas profesional, la Business Edition (~100 €) añade nesting automático inteligente para ahorrar metros de vinilo y la posibilidad de operar varios plotters a la vez."
+      ],
+      "callout": {
+        "label": "Alternativa gratuita si usas Basic",
+        "text": "Si tienes Silhouette Studio Basic y necesitas abrir un SVG sin pagar la licencia Designer, puedes abrir ese SVG en Inkscape (programa gratuito) y guardarlo como DXF para importarlo en Silhouette sin perder las líneas de corte."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Cricut sin pagar Cricut Access nunca?",
+      "answer": "Sí. Puedes subir ilimitados archivos SVG, DXF, PNG y JPG propios, usar las fuentes instaladas en tu ordenador y enviar todos los cortes que quieras sin pagar suscripción mensual."
+    },
+    {
+      "question": "¿Si compro Silhouette Studio Designer tengo que renovar cada año?",
+      "answer": "No. Las licencias de Silhouette Studio (Designer, Designer Plus y Business) son de pago único perpetuo y no caducan."
+    },
+    {
+      "question": "¿Qué programa es mejor para ahorrar vinilo textil en lotes grandes?",
+      "answer": "Silhouette Studio (especialmente en versión Business con nesting automático) aprovecha mejor los huecos del rollo y permite girar y encajar piezas con total libertad en la pantalla de corte, mientras que Design Space reorganiza las piezas a su manera al pulsar 'Hacerlo'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-plotters-corte-vinilo-calidad-precio",
+    "cricut-maker-4-analisis-opiniones",
+    "cricut-joy-xtra-analisis-opiniones",
+    "mejores-prensas-termicas-camisetas-vinilo"
+  ]
+}

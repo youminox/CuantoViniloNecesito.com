@@ -1,0 +1,200 @@
+{
+  "id": 172,
+  "slug": "vinilo-adhesivo-en-madera-trucos-no-se-despegue",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vinilo-adhesivo-rotulacion",
+  "title": "Cómo Pegar Vinilo Adhesivo en Madera para que No se Despegue",
+  "metaDescription": "Lijado fino, sellado con barniz acrílico mate previo a la aplicación y por qué la madera cruda o encerada rechaza el pegamento.",
+  "primaryKeyword": "pegar vinilo adhesivo en madera",
+  "secondaryKeywords": [
+    "guia pegar vinilo adhesivo en madera",
+    "como calcular pegar vinilo adhesivo en madera",
+    "Oracal 651",
+    "Foshio Kit Car Wrapping"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver pegar vinilo adhesivo en madera con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Oracal 651",
+    "Foshio Kit Car Wrapping"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Guía de aplicación de vinilo adhesivo permanente sobre madera tratada y cruda",
+    "rollWidthsCm": "Compatible con vinilos calandrados de 30,5 cm y 61 cm (Oracal 651 o similar)",
+    "tempOrDurability": "Curado del barniz previo: 24-48 h | Curado del adhesivo: 24 h antes de uso",
+    "compatibleSurfaces": "Tableros de pino, contrachapado, MDF lacado, madera barnizada y carteles rústicos",
+    "keyAlert": "Nunca pegues vinilo directamente sobre madera cruda sin lijar ni sobre madera tratada con cera o aceite: el polvo microscópico y la cera anulan el adhesivo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1302,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para que el vinilo adhesivo no se despegue en madera debes lijar con grano fino (220-320), retirar el serrín con paño húmedo y sellar el poro con una o dos manos de barniz acrílico al agua o pintura satinada. Espera 24 horas a que cure, limpia con alcohol suave y aplica vinilo permanente como Oracal 651.",
+  "verdictBullets": [
+    "La madera cruda absorbe humedad y suelta polvillo microscópico que satura la cola del vinilo en pocas semanas.",
+    "Las ceras de abeja, aceites de teka y barnices aceitosos actúan como antiadherentes naturales: hay que lijarlos y sellarlos.",
+    "Lijar en dirección de la veta con grano 220-320 y aplicar tapaporos o barniz acrílico mate crea la base lisa que necesita el adhesivo.",
+    "Para rótulos en madera muy rústica o con veta profunda, es más seguro pintar con plantilla (stencil) o usar vinilo textil HTV."
+  ],
+  "products": [
+    {
+      "name": "Oracal 651 (Vinilo Adhesivo Permanente)",
+      "badge": "Adhesivo Recomendado",
+      "bestFor": "Carteles de boda, letreros de bienvenida, placas de madera lacada y señalética interior/exterior",
+      "materialOrTech": "PVC calandrado de 64 micras con adhesivo acrílico permanente base solvente",
+      "rollSizeOrFormat": "Rollos de 30,5 cm x 1,5 m / 3 m / 5 m",
+      "durabilityOrPower": "Hasta 6 años en exterior una vez curado sobre superficie sellada",
+      "priceRange": "14 € - 28 € / $13 - $26 USD",
+      "keySpecs": [
+        "Adhesivo base solvente con mordida superior a los vinilos removibles de pared",
+        "Espesor equilibrado de 64 micras que se adapta ligeramente al relieve suave",
+        "Acabado brillante o blanco/negro mate para combinar con madera rústica"
+      ],
+      "pros": [
+        "Agarre muy firme sobre madera pintada con acrílico o barnizada al agua.",
+        "Fácil de pelar en tipografías cursivas para carteles decorativos.",
+        "Resiste humedad ambiental en porches y terrazas cubiertas."
+      ],
+      "cons": [
+        "No hace milagros sobre madera cruda sin sellar ni sobre cera.",
+        "Si lo aplicas antes de que cure la pintura de fondo, puede levantarla al reposicionar."
+      ],
+      "analysis": "Oracal 651 es la opción más fiable para rotular madera preparada porque su adhesivo base solvente tiene una fuerza de cohesión muy superior a la de los vinilos removibles de interior. Una vez sellada la tabla con pintura a la tiza barnizada o barniz acrílico mate al agua, las letras quedan fijas en 24 horas sin levantarse por las puntas.",
+      "queryES": "Oracal 651 vinilo permanente",
+      "queryUS": "Oracal 651 permanent vinyl"
+    },
+    {
+      "name": "Foshio Kit Espátulas y Herramientas de Aplicación",
+      "badge": "Imprescindible para Presionar",
+      "bestFor": "Bruñir el vinilo sobre las vetas de la madera sin rasgar el transportador ni rayar el acabado",
+      "materialOrTech": "Espátulas de plástico flexible con borde de fieltro de microfibra",
+      "rollSizeOrFormat": "Kit con 2 espátulas de fieltro, cúter de precisión y repuestos",
+      "durabilityOrPower": "Fieltro sustituible para evitar arañazos en vinilo mate o brillo",
+      "priceRange": "10 € - 16 € / $9 - $15 USD",
+      "keySpecs": [
+        "Borde blando de fieltro que empuja el vinilo dentro de las microvetas de la madera",
+        "Mango ergonómico para aplicar presión firme uniforme",
+        "Cúter de 30° útil para refilar sobrantes en los cantos de la tabla"
+      ],
+      "pros": [
+        "Evita rayar vinilos mate oscuros durante el bruñido fuerte.",
+        "Muy barato y reutilizable en decenas de carteles.",
+        "Asegura el contacto real del adhesivo antes de retirar el papel transfer."
+      ],
+      "cons": [
+        "El fieltro se ensucia si hay restos de serrín en la tabla.",
+        "No sustituye a la preparación previa de la madera."
+      ],
+      "analysis": "En madera, apoyar el vinilo con la mano no basta: necesitas ejercer presión firme y continua con una espátula de fieltro para que el adhesivo penetre en la textura natural del tablero. El kit de Foshio permite presionar con fuerza tanto sobre el papel transfer como directamente sobre las letras después de retirarlo (protegiéndolas con papel encerado).",
+      "queryES": "Foshio kit espatulas fieltro vinilo",
+      "queryUS": "Foshio felt squeegee vinyl kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-despega-en-madera",
+      "heading": "Por qué la madera cruda o encerada rechaza el vinilo adhesivo",
+      "level": 2,
+      "paragraphs": [
+        "El adhesivo acrílico de un vinilo necesita una superficie continua, limpia y no porosa para crear enlace químico. La madera en bruto es exactamente lo contrario: está llena de poros abiertos que absorben humedad del ambiente, dilatan las fibras con los cambios de temperatura y retienen partículas invisibles de serrín incluso después de pasar un trapo seco.",
+        "El otro gran saboteador silencioso son los acabados tradicionales con cera de abeja, aceite de linaza o barnices aceitosos. Esos productos nutren la madera dejando una película grasa superficial que impide que cualquier pegamento agarre, provocando que las letras se suelten a las pocas horas."
+      ],
+      "bullets": [
+        "Madera cruda sin tratar: absorbe humedad, suelta fibras microscópicas y levanta los bordes.",
+        "Madera encerada o aceitada: repele literalmente el adhesivo acrílico.",
+        "Pintura a la tiza (Chalk Paint) sin barnizar: su acabado polvoriento se desprende junto con el transportador."
+      ]
+    },
+    {
+      "id": "protocolo-lijado-sellado",
+      "heading": "Protocolo paso a paso: lijado fino, sellado y tiempos de curado",
+      "level": 2,
+      "paragraphs": [
+        "Para garantizar que el vinilo permanezca intacto durante años, prepara la pieza siguiendo un orden estricto. Empieza lijando en el sentido de la veta con lija de grano 180 si la tabla es basta y termina con grano fino 220 o 320 para cerrar la fibra levantada. Aspira el polvo y pasa una bayeta ligeramente humedecida en agua o alcohol suave.",
+        "Aplica a continuación una o dos capas finas de tapaporos al agua, barniz acrílico mate al agua o pintura acrílica satinada. Deja secar el barniz un mínimo de 24 horas (48 horas si hace frío o humedad) antes de pegar el vinilo. Si tienes prisa y pegas sobre barniz tierno, los vapores residuales formarán burbujas bajo el vinilo."
+      ],
+      "table": {
+        "caption": "Guía de preparación según el tipo de madera",
+        "headers": [
+          "Tipo de madera / acabado",
+          "Preparación necesaria",
+          "¿Admite vinilo adhesivo?",
+          "Alternativa si es muy rústica"
+        ],
+        "rows": [
+          [
+            "Pino o contrachapado crudo",
+            "Lija 220 + 2 manos barniz al agua (esperar 24 h)",
+            "Sí (agarre excelente)",
+            "—"
+          ],
+          [
+            "MDF o melamina lacada",
+            "Limpiar con IPA al 70 % sin lijar",
+            "Sí (directo)",
+            "—"
+          ],
+          [
+            "Madera pintada con Chalk Paint",
+            "Sellar con barniz mate al agua (nunca cera)",
+            "Sí tras sellar",
+            "Plantilla stencil + pintura"
+          ],
+          [
+            "Madera encerada o aceitada",
+            "Lijado profundo + imprimación bloqueadora",
+            "Solo si se elimina la cera",
+            "Vinilo textil HTV planchado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-calor-y-transferencia",
+      "heading": "Aplicación en vetas marcadas: el truco del transfer suave y calor templado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vayas a transferir las letras sobre madera pintada o barnizada, evita usar un transportador (transfer tape) excesivamente pegajoso. Un transfer muy agresivo puede arrancar la pintura de fondo o tirar de las letras hacia arriba en lugar de dejarlas en la tabla. Opta por un transportador de adherencia media y retíralo deslizando en ángulo rasante de 180°.",
+        "Una vez retirado el papel transportador, coloca el propio papel encerado protector encima de las letras, calienta suavemente con un secador de pelo a temperatura media durante 10 segundos y presiona con la espátula de fieltro. Ese toque de calor ablanda el vinilo y hace que copie la microtextura de la veta sellada."
+      ],
+      "callout": {
+        "label": "Alternativa secreta: Vinilo Textil (HTV) en madera",
+        "text": "Si trabajas sobre madera muy rústica donde el vinilo adhesivo no logra agarrar, prueba a planchar vinilo textil PU (como Siser EasyWeed) a 150 °C durante 15 segundos con la punta de la plancha. El calor funde el adhesivo directamente en la fibra de la madera."
+      }
+    },
+    {
+      "id": "sellado-final-exterior",
+      "heading": "¿Conviene barnizar encima del vinilo para carteles de exterior?",
+      "level": 2,
+      "paragraphs": [
+        "Si el cartel de madera va a estar colgado en un jardín, porche o entrada expuesta a lluvia y sol, aplicar una capa final de barniz acrílico al agua en spray sobre todo el conjunto (madera y vinilo) sella los bordes de las letras para que no entre humedad.",
+        "Realiza esta capa protectora únicamente después de esperar 24 horas desde el pegado del vinilo y da pasadas muy finas en spray desde 25 cm de distancia para evitar que los disolventes del barniz encojan o arruguen los bordes del PVC."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar pegamento en barra o laca de pelo debajo del vinilo para que pegue en madera?",
+      "answer": "No es recomendable. La laca y los pegamentos escolares se resecan, cristalizan y terminan soltando el vinilo en forma de polvo blanco. Es mucho más limpio y duradero sellar la madera con una mano de barniz acrílico al agua."
+    },
+    {
+      "question": "¿Qué diferencia hay entre usar Oracal 631 y Oracal 651 en madera?",
+      "answer": "Oracal 631 tiene adhesivo removible suave y se despega fácilmente de la madera incluso barnizada. Úsalo solo si quieres una plantilla temporal (stencil) para pintar; para letras definitivas usa siempre Oracal 651 permanente."
+    },
+    {
+      "question": "¿Por qué se levantó la pintura de mi cartel al retirar el transportador?",
+      "answer": "Ocurre por dos motivos: no dejaste curar la pintura el tiempo suficiente (mínimo 24-48 h, o 1 semana en pinturas espesas) o utilizaste un transportador con demasiada adherencia. Reduce el pegamento del transfer pegándolo primero un par de veces sobre un paño limpio de algodón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vinilos-adhesivos-permanentes-exterior",
+    "mejores-papel-vinilo-imprimible-impermeable-stickers",
+    "oracal-651-vinilo-adhesivo-permanente-analisis",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

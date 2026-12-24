@@ -1,0 +1,219 @@
+{
+  "id": 33,
+  "slug": "tabla-temperaturas-tiempos-presion-vinilo-textil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vinilo-textil-htv",
+  "title": "Tabla Maestra de Temperaturas, Tiempos y Presiones para Vinilo Textil",
+  "metaDescription": "Referencia rápida en °C y segundos para vinilo PU estándar, Puff 3D, Glitter, Flock, Stretch, Brick y prendas de algodón, poliéster o nylon.",
+  "primaryKeyword": "tabla temperatura tiempo vinilo textil",
+  "secondaryKeywords": [
+    "guia tabla temperatura tiempo vinilo textil",
+    "como calcular tabla temperatura tiempo vinilo textil",
+    "Etekcity Lasergrip 1080",
+    "Siser EasyWeed"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver tabla temperatura tiempo vinilo textil con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "Etekcity Lasergrip 1080",
+    "Siser EasyWeed"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Guía de parámetros térmicos para HTV: PU, Stretch, Glitter, Puff 3D, Flock, Brick y Nylon",
+    "rollWidthsCm": "Aplicable a rollos de 30,5 cm y 50 cm en prensa térmica plana",
+    "tempOrDurability": "Rango general: 130 °C a 165 °C | Tiempos: 10 s a 20 s | Preplanchado previo: 3-5 s",
+    "compatibleSurfaces": "Algodón 100 %, poliéster deportivo, mezclas 50/50, licra y nylon",
+    "keyAlert": "Si estampas sobre poliéster oscuro o sublimado, nunca superes los 145 °C o sufrirás migración de tinte (dye migration) que tiñe el vinilo blanco de rosa o gris."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1236,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "El vinilo textil PU estándar se plancha a 150 °C durante 10-15 segundos con presión media. Para vinilo Glitter y Flock sube a 160-165 °C (15-20 s, presión fuerte), para Puff 3D usa 145-150 °C (10-12 s) y en prendas de poliéster o nylon baja a 135-145 °C para evitar quemaduras o migración de color.",
+  "verdictBullets": [
+    "Preplancha siempre la prenda 3-5 segundos antes de colocar el vinilo para eliminar humedad y arrugas.",
+    "Respeta el tipo de pelado del fabricante: Hot Peel (inmediato), Warm Peel (tibio a los 5-8 s) o Cold Peel (frío tras 20-30 s).",
+    "En poliéster rojo, azul o negro, usa vinilo con bloqueo anti-migración (Blockout/Subli-Stop) o reduce la temperatura a 135-140 °C.",
+    "Las tablas de tiempo asumen una prensa térmica plana calibrada; con EasyPress portátil suele ser necesario añadir 5-10 segundos extra."
+  ],
+  "products": [
+    {
+      "name": "Siser EasyWeed HTV (Referencia Universal de Ajuste)",
+      "badge": "Parámetros Más Permisivos",
+      "bestFor": "Algodón, poliéster y mezclas donde necesitas un vinilo que pegue a baja temperatura (150 °C) sin marcar el tejido",
+      "materialOrTech": "Poliuretano (PU) de ~90 micras con adhesivo activable desde 145-150 °C",
+      "rollSizeOrFormat": "Rollos de 30,5 cm y bobinas de 50 cm",
+      "durabilityOrPower": "Más de 50 lavados con pelado en caliente o en frío",
+      "priceRange": "24 € - 45 € / $22 - $39 USD",
+      "keySpecs": [
+        "Trabaja a 150 °C en solo 10-15 segundos, protegiendo mezclas sensibles al calor",
+        "Permite pelar en caliente (Hot Peel) o en frío sin perder adherencia",
+        "Excelente base para combinar en capas con otros vinilos de la misma familia"
+      ],
+      "pros": [
+        "Reduce el riesgo de quemar poliéster al no exigir 165 °C como los vinilos de PVC antiguos.",
+        "Admite segundo planchado rápido de 3 segundos tras retirar el liner si algún borde quedó flojo."
+      ],
+      "cons": [
+        "Para tejidos con recubrimiento impermeable (nylon) sigue requiriendo adhesivo específico o pretratamiento."
+      ],
+      "analysis": "Tener un rollo de Siser EasyWeed en el taller te simplifica la tabla de tiempos: funciona con seguridad a 150 °C y 12 segundos en prácticamente cualquier camiseta de algodón o mezcla 50/50, y admite bajar hasta 140 °C (subiendo a 15 segundos) cuando estampas equipaciones de poliéster propensas a dejar marca cuadrada de plancha.",
+      "queryES": "Siser EasyWeed vinilo textil",
+      "queryUS": "Siser EasyWeed HTV"
+    },
+    {
+      "name": "Etekcity Lasergrip 1080 Termómetro Infrarrojo",
+      "badge": "Garantía de Temperatura Real",
+      "bestFor": "Comprobar que los 150 °C de tu tabla coinciden con el calor real sobre la camiseta",
+      "materialOrTech": "Termómetro láser infrarrojo sin contacto con rango de -50 °C a 550 °C",
+      "rollSizeOrFormat": "Pistola portátil con pantalla LCD",
+      "durabilityOrPower": "Precisión de ±2 % y respuesta en 0,5 segundos",
+      "priceRange": "18 € - 25 € / $17 - $24 USD",
+      "keySpecs": [
+        "Verifica si tu prensa tiene desfase térmico antes de arruinar prendas de poliéster o nylon",
+        "Permite controlar cuándo ha bajado la temperatura por debajo de 45 °C para pelados Cold Peel",
+        "Útil también para hornos de sublimación y tazas"
+      ],
+      "pros": [
+        "Evita que un desfase de +15 °C en la prensa derrita vinilo Puff 3D o amarillee camisetas blancas.",
+        "Muy económico frente al coste de reponer un lote de sudaderas dañadas."
+      ],
+      "cons": [
+        "Debe apuntarse sobre la tela mate o lámina de teflón, nunca sobre metal desnudo brillante."
+      ],
+      "analysis": "Ninguna tabla de temperaturas sirve si la pantalla de tu prensa marca 150 °C pero la placa real está a 168 °C. El Etekcity Lasergrip 1080 cierra el círculo en el taller: mides la tela tras un golpe de calor de 10 segundos y aplicas exactamente los grados de la tabla con total tranquilidad.",
+      "queryES": "Etekcity Lasergrip 1080 termometro infrarrojo",
+      "queryUS": "Etekcity Lasergrip 1080 infrared thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-tipos-vinilo",
+      "heading": "Tabla maestra por tipo de vinilo textil (prensa térmica plana)",
+      "level": 2,
+      "paragraphs": [
+        "Estos valores orientativos están calibrados para prensa térmica plana estándar sobre prendas de algodón o mezcla algodón/poliéster. Consulta siempre la ficha exacta de tu bobina si trabajas con una marca específica."
+      ],
+      "table": {
+        "caption": "Parámetros de temperatura, tiempo, presión y pelado según el tipo de vinilo textil",
+        "headers": [
+          "Tipo de vinilo textil",
+          "Temperatura",
+          "Tiempo",
+          "Presión",
+          "Pelado (Peel)"
+        ],
+        "rows": [
+          [
+            "PU Estándar (Siser EasyWeed / HTVRONT PU)",
+            "150 °C (302 °F)",
+            "10 - 15 s",
+            "Media",
+            "Hot o Cold según marca (HTVRONT: Cold)"
+          ],
+          [
+            "Stretch / Elástico (licra y deporte)",
+            "145 - 150 °C",
+            "12 - 15 s",
+            "Media",
+            "Warm / Cold (esperar 10-20 s)"
+          ],
+          [
+            "Glitter (Purpurina)",
+            "160 - 165 °C",
+            "15 - 20 s",
+            "Fuerte",
+            "Hot o Warm (sin dejar enfriar del todo)"
+          ],
+          [
+            "Flock (Aterciopelado)",
+            "155 - 160 °C",
+            "15 - 18 s",
+            "Fuerte",
+            "Cold Peel (en frío obligatorio)"
+          ],
+          [
+            "Puff 3D (Expansivo)",
+            "145 - 150 °C",
+            "10 - 12 s",
+            "Media-Fuerte",
+            "Hot Peel (retirar rápido)"
+          ],
+          [
+            "Brick 600 / Extra grueso (600 micras)",
+            "155 °C",
+            "20 s (10 s arriba + 10 s por revés)",
+            "Media-Fuerte",
+            "Cold Peel (en frío)"
+          ],
+          [
+            "Metálico / Foil efecto espejo",
+            "150 °C",
+            "10 - 12 s",
+            "Media",
+            "Cold Peel (en frío estricto)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Ajuste para EasyPress / Plancha portátil",
+        "text": "Si trabajas con una plancha manual tipo Cricut EasyPress 3 sobre alfombrilla, añade +5 °C a la temperatura (por ejemplo, 155 °C en lugar de 150 °C) y suma 5 a 10 segundos extra de presión firme con ambos brazos."
+      }
+    },
+    {
+      "id": "ajustes-segun-tejido-algodon-poliester-nylon",
+      "heading": "Cómo adaptar la tabla según la tela: algodón, poliéster y nylon",
+      "level": 2,
+      "paragraphs": [
+        "El tejido de la prenda manda tanto como el vinilo. Mientras el algodón grueso de 180 g/m² soporta sin problemas 160-165 °C, las fibras sintéticas reaccionan al exceso de calor encogiéndose, dejando un brillo permanente o soltando tinte."
+      ],
+      "bullets": [
+        "Algodón 100 % y lona (bolsas tote): tolera la temperatura nominal completa (150-165 °C). Preplancha 5 segundos para sacar la humedad natural de la fibra.",
+        "Poliéster 100 % y camisetas técnicas: baja a 135-145 °C y sube el tiempo a 15 segundos. Usa hoja de papel teflonado o pergamino cubriendo toda la zona para evitar el brillo cuadrado de la placa.",
+        "Nylon e impermeables (cortavientos, mochilas): el nylon estándar repele el adhesivo normal y se derrite por encima de 140 °C. Utiliza vinilo específico para nylon (como Siser EasyWeed Extra) a 130-135 °C durante 10 segundos tras limpiar la zona con alcohol isopropílico."
+      ]
+    },
+    {
+      "id": "regla-pelado-caliente-tibio-frio",
+      "heading": "Diferencia real entre Hot Peel, Warm Peel y Cold Peel",
+      "level": 2,
+      "paragraphs": [
+        "Respetar el momento de retirar el transportador transparente es tan importante como los segundos bajo la prensa. En un vinilo Hot Peel, el adhesivo está formulado para anclarse en la fibra mientras el transportador suelta rápido en caliente; si esperas a que enfríe, puede costar más despegar el plástico.",
+        "En cambio, en un vinilo Cold Peel (como HTVRONT PU, Flock o Metálico), el pegamento termofusible sigue semilíquido al abrir la plancha: si tiras del plástico de inmediato, estirarás el vinilo como un chicle o arrancarás esquinas. Aparta la camiseta sobre una mesa fría de piedra o metal durante 15-20 segundos antes de pelar desde una esquina en ángulo raso de 180 grados."
+      ]
+    },
+    {
+      "id": "segundo-planchado-sellado",
+      "heading": "Cuándo hacer un segundo planchado de sellado (y cuándo evitarlo)",
+      "level": 2,
+      "paragraphs": [
+        "Tras retirar el transportador transparente, es buena práctica cubrir el diseño con papel siliconado o lámina de teflón y dar un golpe rápido de 3 a 5 segundos para sellar los bordes y fundir el vinilo con la trama de la tela. La única excepción es el vinilo Puff 3D y los vinilos metalizados espejo: un segundo prensado directo sobre el Puff aplastará su volumen 3D y en el metálico puede apagar el brillo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mis camisetas blancas de poliéster salen amarillentas al planchar?",
+      "answer": "El poliéster blanco sufre chamuscado térmico a partir de 155-160 °C si recibe presión directa prolongada. Baja la temperatura a 140 °C, reduce la presión a media-ligera y cubre la prenda con una hoja protectora limpia."
+    },
+    {
+      "question": "¿Puedo planchar dos veces un vinilo PU si veo que un borde se levantó al pelar?",
+      "answer": "Sí. Vuelve a colocar el transportador original (o un papel de horno/teflón encima) y plancha otros 5 a 8 segundos a la misma temperatura con presión firme. Deja enfriar si es Cold Peel antes de comprobar el borde."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar antes de lavar una camiseta recién estampada?",
+      "answer": "Espera siempre un mínimo de 24 horas antes del primer lavado para que el adhesivo termofusible complete su curado químico en la fibra. Lava siempre la prenda del revés, con agua fría o máximo 40 °C, sin suavizante ni secadora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vinilos-textiles-htv-amazon",
+    "siser-easyweed-vinilo-textil-analisis",
+    "htvront-vinilo-textil-pu-rollo-analisis",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

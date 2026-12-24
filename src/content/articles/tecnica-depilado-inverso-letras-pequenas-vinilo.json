@@ -1,0 +1,202 @@
+{
+  "id": 79,
+  "slug": "tecnica-depilado-inverso-letras-pequenas-vinilo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-cuchillas-accesorios",
+  "title": "Técnica de Depilado Inverso (Reverse Weeding) para Letras Diminutas",
+  "metaDescription": "Cómo usar primero el transfer tape y pelar desde el dorso para no perder puntos de las íes ni trazos de menos de 2 mm en vinilo adhesivo.",
+  "primaryKeyword": "depilado inverso vinilo letras pequenas",
+  "secondaryKeywords": [
+    "guia depilado inverso vinilo letras pequenas",
+    "como calcular depilado inverso vinilo letras pequenas",
+    "HTVRONT Transfer Tape Cuadrícula",
+    "Cricut Basic Tool Set"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver depilado inverso vinilo letras pequenas con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "HTVRONT Transfer Tape Cuadrícula",
+    "Cricut Basic Tool Set"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Método de depilado (Reverse Weeding) para vinilo adhesivo permanente/removible",
+    "rollWidthsCm": "Aplicable a cualquier ancho de corte (11,4 cm, 30,5 cm o 60 cm)",
+    "tempOrDurability": "Recomendado en textos menores de 10-12 mm de alto o trazos < 2 mm de grosor",
+    "compatibleSurfaces": "Vinilos adhesivos tipo Oracal 651, vinilos brillo/mate y etiquetas de detalle",
+    "keyAlert": "No intentes hacer depilado inverso en vinilo textil HTV: el HTV ya lleva su propio liner frontal transparente y se pela siempre de forma tradicional."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1328,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "El depilado inverso (reverse weeding) consiste en aplicar el transfer tape sobre el vinilo recién cortado antes de retirar el sobrante, despegar el papel soporte trasero y pelar el exceso desde el lado del adhesivo. Así el transportador sujeta los puntos de las íes, tildes y trazos de menos de 2 mm sin que se muevan ni se pierdan.",
+  "verdictBullets": [
+    "Úsalo siempre que cortes textos de menos de 1 cm de altura, fuentes caligráficas finas o mandalas con decenas de recortes diminutos.",
+    "El transfer tape de agarre medio transparente (como HTVRONT con cuadrícula) ofrece la visibilidad y sujeción exactas para ver cada corte al pelar.",
+    "Al pelar con el lado pegajoso mirando hacia arriba, trabaja con un garfio fino o pinzas de precisión para no tocar el adhesivo con los dedos.",
+    "Si el plotter cortó demasiado profundo y atravesó el papel trasero, el método inverso se complica: ajusta antes la presión de cuchilla."
+  ],
+  "products": [
+    {
+      "name": "HTVRONT Transfer Tape con Cuadrícula (Agarre Medio)",
+      "badge": "Transportador Ideal para Reverse Weeding",
+      "bestFor": "Sujetar letras diminutas y diseños intrincados de vinilo adhesivo durante el depilado inverso",
+      "materialOrTech": "Film PET transparente con cuadrícula de alineación y adhesivo acrílico equilibrado",
+      "rollSizeOrFormat": "Rollos de 30,5 cm x 15 m / 30 m",
+      "durabilityOrPower": "Adhesión media constante que sujeta microcortes sin impedir la transferencia final",
+      "priceRange": "12 € - 22 € / $11 - $19 USD",
+      "keySpecs": [
+        "Transparencia nítida para distinguir las líneas de corte al dar la vuelta al diseño",
+        "Tack medio capaz de retener puntos de 1 mm cuando retiras el papel siliconado",
+        "No deja residuos sobre el frente del vinilo tras el bruñido",
+        "Fácil recorte por la cuadrícula para aprovechar trozos pequeños"
+      ],
+      "pros": [
+        "Sujeta con firmeza microdetalles que volarían en el pelado normal.",
+        "Suelta el diseño limpiamente sobre cristal, acrílico o metal.",
+        "Muy económico por metro para practicar la técnica sin miedo a gastar."
+      ],
+      "cons": [
+        "En vinilos muy texturizados puede costar un poco más que agarre al primer bruñido.",
+        "Requiere pasar bien la espátula antes de retirar el backing trasero."
+      ],
+      "analysis": "En el depilado inverso, el transfer tape se convierte en tu mesa de trabajo temporal: tiene que sostener cada letra minúscula mientras tú tiras del fondo sobrante. HTVRONT Transfer Tape cumple este papel con gran solvencia gracias a su film transparente estable y un adhesivo de fuerza media que supera al agarre del papel siliconado trasero de Oracal 651 o Cricut Vinyl, pero sin resultar tan agresivo como un StrongGrip.",
+      "queryES": "HTVRONT transfer tape cuadricula",
+      "queryUS": "HTVRONT clear transfer tape grid"
+    },
+    {
+      "name": "Cricut Basic Tool Set (Kit de Pelado y Precisión)",
+      "badge": "Herramientas Esenciales de Precisión",
+      "bestFor": "Depilar letras pequeñas, extraer interiores diminutos y bruñir el transfer tape sin burbujas",
+      "materialOrTech": "Puntas de acero inoxidable con mango ergonómico + espátula y pinzas",
+      "rollSizeOrFormat": "Set de 5 piezas: garfio pelador, pinzas, espátula, rasqueta y tijeras",
+      "durabilityOrPower": "Punta fina rígida resistente a flexión en trabajos repetitivos",
+      "priceRange": "19 € - 28 € / $17 - $25 USD",
+      "keySpecs": [
+        "Garfio pelador (weeder) con ángulo preciso para enganchar sobrante sin rayar el transfer",
+        "Pinzas de agarre inverso útiles para retirar centros de letras 'o', 'e' y 'a'",
+        "Rasqueta rígida para bruñir el transfer tape sobre el vinilo antes de pelar",
+        "Tijeras de micro-punta para recortar diseños ajustados"
+      ],
+      "pros": [
+        "Punta muy afilada y rígida que entra en cortes de 1-2 mm.",
+        "La rasqueta incluida ejerce la presión uniforme necesaria para el reverse weeding.",
+        "Ergonomía cómoda para sesiones largas de depilado."
+      ],
+      "cons": [
+        "No incluye bolsa estuche ni luz LED integrada.",
+        "Existen kits alternativos más baratos si buscas muchas puntas de recambio."
+      ],
+      "analysis": "Aunque puedes usar cualquier garfio económico, el Basic Tool Set de Cricut reúne exactamente las tres piezas críticas del depilado inverso: una rasqueta firme para fusionar bien el transfer sobre el vinilo, un garfio fino que levanta la esquina del sobrante sin perforar el plástico transparente, y unas pinzas de punta estrecha ideales para sacar los huecos interiores de letras minúsculas sin tocar el adhesivo expuesto con los dedos.",
+      "queryES": "Cricut Basic Tool Set herramientas vinilo",
+      "queryUS": "Cricut Basic Tool Set weeding"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-usar-depilado-inverso-vs-normal",
+      "heading": "Cuándo compensa el depilado inverso frente al pelado tradicional",
+      "level": 2,
+      "paragraphs": [
+        "En diseños grandes o logotipos sencillos, el pelado tradicional (retirar primero el sobrante sobre el papel trasero y poner el transfer al final) es más rápido. Pero en cuanto bajas de 10 mm de altura de letra o trabajas con tipografías caligráficas finas, el garfio suele enganchar los puntos de las íes, las tildes o las colas finas de las letras, arrancándolas del papel siliconado.",
+        "El depilado inverso resuelve ese problema invirtiendo el orden de trabajo. Esta tabla te ayuda a decidir qué técnica usar en cada proyecto:"
+      ],
+      "table": {
+        "caption": "Comparativa entre depilado tradicional y depilado inverso (Reverse Weeding)",
+        "headers": [
+          "Criterio",
+          "Depilado Tradicional",
+          "Depilado Inverso (Reverse Weeding)"
+        ],
+        "rows": [
+          [
+            "Altura de texto recomendada",
+            "Más de 15 mm",
+            "De 4 mm a 12 mm (microtexto)"
+          ],
+          [
+            "Grosor mínimo de trazo",
+            "> 2,5 mm",
+            "1 mm a 2 mm"
+          ],
+          [
+            "Riesgo de perder puntos/tildes",
+            "Alto en fuentes finas",
+            "Prácticamente nulo"
+          ],
+          [
+            "Orden de uso del transfer",
+            "Al final, después de pelar",
+            "Al principio, antes de pelar"
+          ],
+          [
+            "Lado desde el que se pela",
+            "Cara de color hacia arriba",
+            "Cara adhesiva hacia arriba"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-tecnica-reverse-weeding",
+      "heading": "Paso a paso: cómo hacer el depilado inverso sin estropear el adhesivo",
+      "level": 2,
+      "paragraphs": [
+        "Sigue esta secuencia exacta sobre una mesa limpia y bien iluminada para obtener resultados impecables incluso en textos diminutos para copas, velas o llaveros:"
+      ],
+      "bullets": [
+        "Paso 1 (Corta sin pelar): saca el vinilo del plotter y recorta el rectángulo alrededor de tu diseño dejando 1 cm de margen, pero no quites ni un trozo de vinilo todavía.",
+        "Paso 2 (Aplica el transfer tape): pega el transfer transparente sobre la cara de color del diseño sin pelar y bruñe con fuerza usando la rasqueta por ambas caras.",
+        "Paso 3 (Retira el papel trasero): da la vuelta al conjunto y despega el papel siliconado doblándolo a 180 grados. Ahora todas las piezas cortadas —incluidos los sobrantes— quedan pegadas al transfer con su adhesivo mirando hacia arriba.",
+        "Paso 4 (Pela el exceso): con la punta del garfio o las pinzas, levanta una esquina del vinilo sobrante y retíralo despacio. Como las letras están firmemente adheridas al transfer, no se moverán ni un milímetro.",
+        "Paso 5 (Extrae los huecos interiores): pincha con el garfio los centros de las letras cerradas ('o', 'a', 'e', 'd') y retíralos. El diseño ya queda listo en el transfer para pegarlo directamente sobre el objeto."
+      ],
+      "callout": {
+        "label": "Cuidado con el pegamento al aire",
+        "text": "Durante el paso 4 y 5, el adhesivo de tus letras queda expuesto hacia arriba. Apoya el diseño sobre la mesa sin tocar la zona central con los dedos y evita que caigan pelusas o pelos antes de transferir el vinilo al objeto final."
+      }
+    },
+    {
+      "id": "ajustes-cuchilla-para-microtextos",
+      "heading": "Ajustes de corte en el plotter para que la técnica funcione",
+      "level": 2,
+      "paragraphs": [
+        "El depilado inverso depende de un 'kiss cut' (medio corte) limpio: la cuchilla debe atravesar por completo el vinilo de color, pero sin cortar el papel protector trasero. Si la presión es excesiva y marca o atraviesa el papel, al intentar retirar el backing en el paso 3 se desgarrarán tiras de papel pegadas al adhesivo.",
+        "Para textos menores de 8 mm, reduce ligeramente la velocidad de corte en Cricut Design Space o Silhouette Studio (velocidad 3 o 4 en Cameo) y usa una cuchilla limpia sin restos de pegamento en la punta para que las esquinas cerradas queden nítidas."
+      ]
+    },
+    {
+      "id": "diferencia-con-vinilo-textil-htv",
+      "heading": "Por qué no se usa esta técnica en vinilo textil (HTV)",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir ambos materiales, pero el depilado inverso es exclusivo del vinilo adhesivo frío. El vinilo textil HTV ya viene montado de fábrica sobre su propio transportador transparente (como si ya trajera el transfer puesto) y se corta en espejo por la cara del adhesivo, por lo que no tiene ningún sentido añadirle cinta transfer encima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el tamaño mínimo de letra que puedo cortar con depilado inverso?",
+      "answer": "Con vinilo de calidad como Oracal 651, cuchilla en buen estado y una tipografía de palo seco legible, puedes lograr textos nítidos de hasta 4 o 5 mm de altura (con trazos de ~1 mm)."
+    },
+    {
+      "question": "¿Qué hago si al tirar del sobrante también se levanta una letra del transfer?",
+      "answer": "Significa que el transfer no ha hecho suficiente contacto o que el corte no cerró del todo en esa esquina. Vuelve a apoyar el sobrante, presiona la letra contra el transfer con la yema del dedo (sobre el plástico, nunca en el adhesivo) y tira en otra dirección."
+    },
+    {
+      "question": "¿Sirve papel transfer de papel opaco para hacer depilado inverso?",
+      "answer": "Funciona, pero es mucho más incómodo porque no ves con claridad los cortes finos a través del papel. Para reverse weeding es muy recomendable usar transfer film transparente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-herramientas-pelar-aplicar-vinilo",
+    "foshio-vvivid-kit-wrapping-espatulas-analisis",
+    "mejores-pistolas-calor-decapadoras-vinilo-wrapping",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}

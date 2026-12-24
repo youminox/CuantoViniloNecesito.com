@@ -1,0 +1,210 @@
+{
+  "id": 48,
+  "slug": "como-calcular-precio-venta-camisetas-tazas-vinilo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "insumos-preparacion-emprendimiento",
+  "title": "Cómo Calcular el Precio de Venta de Camisetas y Tazas con Vinilo",
+  "metaDescription": "Fórmula paso a paso para fijar precios rentables en tu negocio de personalización sumando metros de vinilo, merma, luz, desgaste y mano de obra.",
+  "primaryKeyword": "como calcular precio camisetas personalizadas vinilo",
+  "secondaryKeywords": [
+    "guia como calcular precio camisetas personalizadas vinilo",
+    "como calcular como calcular precio camisetas personalizadas vinilo",
+    "HTVRONT Auto Heat Press 2",
+    "Siser EasyWeed"
+  ],
+  "searchIntentSummary": "Intención informativa/educativa en español orientada a resolver como calcular precio camisetas personalizadas vinilo con tablas técnicas, cálculos reales y recomendaciones contextuales.",
+  "amazonBrandsModels": [
+    "HTVRONT Auto Heat Press 2",
+    "Siser EasyWeed"
+  ],
+  "vinylSpecBadge": {
+    "materialType": "Escandallo de costes y fijación de PVP para taller de personalización",
+    "rollWidthsCm": "Cálculo por cm² / metro lineal de HTV y vinilo adhesivo permanente",
+    "tempOrDurability": "Incluye 12 % de merma, amortización de prensa/plotter y mano de obra real",
+    "compatibleSurfaces": "Camisetas de algodón/poliéster, sudaderas, bolsas tote y tazas cerámicas",
+    "keyAlert": "Multiplicar por 2 el coste del material sin contar tu tiempo de pelado ni comisiones de venta es la causa número uno de pérdidas en talleres nuevos."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "directAnswer": "Para calcular el precio de venta rentable de una camiseta o taza con vinilo, suma el soporte en blanco, el vinilo consumido con 12 % de merma, el transportador, luz y amortización (~0,35 €), tu tiempo de trabajo valorado por hora (diseño, pelado y planchado) y un margen comercial del 30 % al 45 % más comisiones.",
+  "verdictBullets": [
+    "Calcula el coste del vinilo por centímetros lineales consumidos (incluyendo el ancho total de la fila si no aprovechas el lateral), nunca solo por el área exacta del dibujo.",
+    "Valora tu mano de obra desde el primer día (por ejemplo, 15-20 €/hora): pelar un diseño complejo de 3 colores lleva mucho más tiempo que plancharlo.",
+    "Añade un coste fijo de taller por unidad (0,30 € - 0,50 €) para cubrir electricidad de la prensa térmica, desgaste de cuchillas, tapetes y embalaje.",
+    "Aplica descuentos por volumen solo cuando el nesting y el tiempo de preparación por prenda bajen de verdad (a partir de 10 o 25 unidades iguales)."
+  ],
+  "products": [
+    {
+      "name": "HTVRONT Auto Heat Press 2 (Prensa Automática)",
+      "badge": "Ahorra Mano de Obra",
+      "bestFor": "Emprendedores que producen lotes de camisetas y buscan reducir tiempos muertos entre planchado y pelado",
+      "materialOrTech": "Plancha térmica automática 38 x 38 cm con presión regulable hasta 80 kg",
+      "rollSizeOrFormat": "Base de 38 x 38 cm para camisetas adulto, sudaderas y bolsas",
+      "durabilityOrPower": "1500 W de potencia con calentamiento rápido y apertura automática",
+      "priceRange": "270 € - 340 € / $249 - $319 USD",
+      "keySpecs": [
+        "Bandeja extraíble para colocar la siguiente prenda sin quemarse",
+        "Presión uniforme y apertura automática al terminar la cuenta atrás",
+        "Consumo eléctrico contenido (~0,03 € a 0,05 € por ciclo completo)"
+      ],
+      "pros": [
+        "Te permite pelar la siguiente camiseta mientras la prensa trabaja sola.",
+        "Reduce errores de quemado o falta de presión que generan mermas.",
+        "Amortización rápida en pedidos de 25 a 100 prendas."
+      ],
+      "cons": [
+        "No incluye accesorio para tazas (requiere prensa cilíndrica aparte).",
+        "Ocupa un espacio fijo en la mesa de taller."
+      ],
+      "analysis": "En la rentabilidad de un taller de vinilo, el cuello de botella casi nunca es el precio del rollo, sino los minutos invertidos por prenda. Una prensa automática como la HTVRONT Auto Heat Press 2 te permite solapar tareas: mientras aplicas presión constante durante 15 segundos, ya estás pelando el siguiente logotipo, bajando el coste de mano de obra por camiseta.",
+      "queryES": "HTVRONT auto heat press 2 prensa termica",
+      "queryUS": "HTVRONT auto heat press 2"
+    },
+    {
+      "name": "Siser EasyWeed HTV (Rollo Profesional)",
+      "badge": "Menos Tiempo de Pelado",
+      "bestFor": "Pedidos comerciales donde la rapidez de pelado y la durabilidad tras lavados justifican un PVP más alto",
+      "materialOrTech": "Poliuretano (PU) de ~90 micras con transportador adherente y pelado en caliente",
+      "rollSizeOrFormat": "Rollos de 30,5 cm y bobinas de 50 cm",
+      "durabilityOrPower": "Más de 50 lavados sin despegarse; certificación OEKO-TEX",
+      "priceRange": "28 € - 55 € / $25 - $49 USD",
+      "keySpecs": [
+        "Pelado en caliente inmediato (Hot Peel) sin esperar a que enfríe la prenda",
+        "Descarte rápido en tipografías pequeñas sin perder puntos ni tildes",
+        "Tacto suave muy valorado por clientes finales"
+      ],
+      "pros": [
+        "Reduce drásticamente los minutos de pelado en diseños detallados.",
+        "Minimiza devoluciones o reclamaciones por despegado tras el primer lavado.",
+        "Apto para ropa infantil gracias a su certificación textil."
+      ],
+      "cons": [
+        "Coste por metro algo superior al de los vinilos genéricos.",
+        "Requiere almacenar el rollo lejos de humedad."
+      ],
+      "analysis": "Ahorrar 0,25 € por camiseta comprando un vinilo textil que tarda el doble en pelarse es mal negocio. Si valoras tu hora de trabajo a 18 € (0,30 € por minuto), tardar 2 minutos extra pelando letras pequeñas ya cuesta 0,60 € más que usar Siser EasyWeed. En escandallos reales, un material de pelado rápido casi siempre aumenta tu beneficio neto.",
+      "queryES": "Siser EasyWeed vinilo textil rollo",
+      "queryUS": "Siser EasyWeed HTV roll"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-escandallo-taller",
+      "heading": "La fórmula exacta para no perder dinero en ningún pedido",
+      "level": 2,
+      "paragraphs": [
+        "Muchos emprendedores fijan sus precios mirando lo que cobra la competencia o multiplicando por dos el coste de la camiseta y el vinilo. Ese atajo falla en cuanto llegan pedidos unitarios con diseños de varios colores, cambios de nombre o envíos con comisiones de plataforma.",
+        "La fórmula profesional de escandallo se divide en coste directo de producción más margen comercial: PVP = (Materiales + Merma + Energía/Desgaste + Mano de obra + Embalaje) / (1 - % Margen deseado - % Comisiones). Si prefieres trabajar con multiplicador sobre coste total real (incluyendo tu sueldo por hora), un margen saludable en personalización bajo demanda se sitúa entre el 35 % y el 50 %."
+      ]
+    },
+    {
+      "id": "tabla-desglose-camisetas-y-tazas",
+      "heading": "Tabla de costes reales y PVP recomendado: camiseta vs taza",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla muestra un ejemplo realista en euros para tres escenarios habituales de taller, valorando la mano de obra a 18 €/hora (0,30 €/minuto) e incluyendo amortización de maquinaria y electricidad:"
+      ],
+      "table": {
+        "caption": "Escandallo orientativo por unidad (costes medios en taller doméstico/profesional)",
+        "headers": [
+          "Concepto de coste",
+          "1 Camiseta (1 color frontal)",
+          "Lote 25 Camisetas (1 color)",
+          "1 Taza cerámica (vinilo adhesivo)"
+        ],
+        "rows": [
+          [
+            "Soporte en blanco (prenda / taza + caja)",
+            "3,20 €",
+            "2,60 € / ud",
+            "2,40 €"
+          ],
+          [
+            "Vinilo consumido + 12 % merma",
+            "1,35 € (25 cm rollo)",
+            "1,05 € / ud (con nesting)",
+            "0,75 € (vinilo + transfer)"
+          ],
+          [
+            "Luz, amortización prensa/plotter y cuchilla",
+            "0,40 €",
+            "0,30 € / ud",
+            "0,25 €"
+          ],
+          [
+            "Mano de obra (18 €/h)",
+            "4,50 € (15 min totales)",
+            "1,80 € / ud (6 min/ud)",
+            "3,00 € (10 min totales)"
+          ],
+          [
+            "Coste total real de taller",
+            "9,45 €",
+            "5,75 € / ud",
+            "6,40 €"
+          ],
+          [
+            "PVP recomendado (margen ~40 %)",
+            "15,50 € - 18,00 €",
+            "9,50 € - 11,50 € / ud",
+            "11,00 € - 13,50 €"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Cuidado con las tazas y el vinilo adhesivo",
+        "text": "Si haces tazas con vinilo adhesivo permanente (no sublimación), incluye en el coste el papel transportador (transfer tape) y advierte por escrito al cliente que no son aptas para lavavajillas intenso ni microondas si usas vinilo metalizado."
+      }
+    },
+    {
+      "id": "como-cobrar-disenos-multicolor",
+      "heading": "Cómo ajustar el precio cuando el diseño lleva 2, 3 o más colores",
+      "level": 2,
+      "paragraphs": [
+        "Añadir un segundo o tercer color de vinilo textil no solo encarece el material: multiplica el tiempo de corte, de pelado y de posicionamiento en la prensa térmica (un ciclo de pre-planchado por cada capa). Si no cobras ese extra, tu margen desaparece.",
+        "Una regla práctica muy fácil de presupuestar al cliente es fijar un suplemento de 1,50 € a 2,50 € por cada color adicional en pedidos unitarios, o de 0,80 € a 1,20 € por prenda en lotes de más de 20 unidades iguales."
+      ],
+      "bullets": [
+        "No regales el diseño gráfico desde cero: si el cliente no trae archivo vectorial limpio y tienes que vectorizarlo o maquetarlo, cobra una tarifa fija de preparación (por ejemplo, 10 € - 20 €) o intégrala en el mínimo de pedido.",
+        "Ten en cuenta las comisiones de pago (TPV, PayPal, Etsy o Wallapop Pro, que suelen rondar entre el 3 % y el 12 % del total)."
+      ]
+    },
+    {
+      "id": "errores-fijacion-precios",
+      "heading": "Tres errores de cálculo que ahogan a los negocios de vinilo",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es olvidar la amortización de la maquinaria: cada corte desgasta tapetes y cuchillas, y cada prensa térmica o plotter tiene una vida útil que debe financiarse dentro de cada trabajo vendido.",
+        "El segundo error es no cobrar el recargo por nombres individuales (dorsales deportivos o camisetas de despedida donde cada unidad cambia de texto). Cambiar archivos, comprobar ortografía uno a uno y pelar nombres distintos triplica el tiempo frente a repetir 25 veces el mismo logotipo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo calculo exactamente lo que me cuesta un trozo de vinilo de un rollo?",
+      "answer": "Divide el precio pagado por el rollo (por ejemplo, 25 €) entre los centímetros de largo que trae (por ejemplo, 500 cm en un rollo de 5 m): te sale a 0,05 € por centímetro lineal. Si tu diseño ocupa 22 cm de alto en fila única, el material cuesta 1,10 €, más un 12 % de merma = 1,23 €."
+    },
+    {
+      "question": "¿Cuánto debo cobrar por añadir un nombre personalizado distinto en cada camiseta?",
+      "answer": "Lo habitual en taller es sumar entre 2,00 € y 3,50 € por prenda cuando cada unidad lleva un nombre o número diferente, ya que exige editar archivos individuales y mayor control de calidad."
+    },
+    {
+      "question": "¿Qué margen mínimo debería dejar cada camiseta para que el negocio sea viable?",
+      "answer": "Una vez pagada la prenda, el vinilo, los gastos fijos y tu propia mano de obra por hora, busca un beneficio neto mínimo del 30 % al 40 % para poder reinvertir en stock, publicidad y renovación de equipos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-iniciacion-emprender-vinilo-amazon",
+    "reglas-alineacion-centrado-camisetas-vinilo",
+    "cuanto-vinilo-textil-necesito-para-10-50-100-camisetas",
+    "mejores-plotters-corte-vinilo-calidad-precio"
+  ]
+}
