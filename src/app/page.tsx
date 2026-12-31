@@ -10,6 +10,7 @@ import { SUBTYPE_LABELS } from "@/lib/types";
 import HeroVinylJunoStage from "@/components/home/HeroVinylJunoStage";
 import CurvedMarqueeDivider from "@/components/home/CurvedMarqueeDivider";
 import VinylMeterageCalculator from "@/components/VinylMeterageCalculator";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import StickyVinylScrollSection from "@/components/home/StickyVinylScrollSection";
 import VinylFormatsLineupShowcase from "@/components/home/VinylFormatsLineupShowcase";
 
@@ -104,6 +105,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Vinyl Meterage, Nesting, Wrapping & Cost Calculator */}
       <VinylMeterageCalculator publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon Creators ES Flagship Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 4. Juno Sticky Vinyl Roll + Flowing White Wave + 4 Alternating Tilted Cards */}
       <StickyVinylScrollSection />
